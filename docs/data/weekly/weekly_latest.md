@@ -1,20 +1,20 @@
-# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W48
+# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W49
 
-**Khoảng thời gian:** 2026-11-23 đến 2026-11-29  
+**Khoảng thời gian:** 2026-11-24 đến 2026-11-30  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-11-29 21:45 (giờ VN)  
+**Tạo lúc:** 2026-11-30 04:14 (giờ VN)  
 
 ---
 
-## 1. Tổng quan thị trường (So sánh W48 vs W48)
+## 1. Tổng quan thị trường (So sánh W49 vs W48)
 
-| Chỉ số quan trắc | Tuần trước (W48) | Tuần này (W48) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
+| Chỉ số quan trắc | Tuần trước (W48) | Tuần này (W49) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 938 | **938** | 0 (0.0%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 972 | **946** | -26 (-2.7%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 938 | **932** | -6 (-0.6%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 946 | **945** | -1 (-0.1%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 2 | **2** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 169 | **168** | -1 (-0.6%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 801 | **776** | -25 (-3.1%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 168 | **168** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 776 | **775** | -1 (-0.1%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -72,10 +72,10 @@
 
 ## 5. Công Nghệ Được Nhắc Nhiều (Tần suất & Tăng trưởng)
 
-| Công nghệ / Phần cứng | Tần suất tuần này (W48) | Tuần trước (W48) | Tăng trưởng (%) | Đánh giá xu thế |
+| Công nghệ / Phần cứng | Tần suất tuần này (W49) | Tuần trước (W48) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **84** | 87 | `-3%` | ➡️ Ổn định |
-| **Sensor** | **28** | 30 | `-7%` | ➡️ Ổn định |
+| **Robotics** | **83** | 84 | `-1%` | ➡️ Ổn định |
+| **Sensor** | **28** | 28 | `0%` | ➡️ Ổn định |
 | **ESP32** | **20** | 20 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
