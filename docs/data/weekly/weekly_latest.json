@@ -1,22 +1,22 @@
 {
   "week": "W49",
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-02",
-  "created_at": "2026-12-02T16:45:27.749673+07:00",
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-03",
+  "created_at": "2026-12-03T21:08:33.996040+07:00",
   "previous_week": "W49",
   "stats": {
+    "total_signals": 888,
+    "total_opportunities": 976,
+    "build_ready": 3,
+    "research": 170,
+    "watch": 803
+  },
+  "prev_stats": {
     "total_signals": 891,
     "total_opportunities": 963,
     "build_ready": 3,
     "research": 172,
     "watch": 788
-  },
-  "prev_stats": {
-    "total_signals": 933,
-    "total_opportunities": 939,
-    "build_ready": 3,
-    "research": 169,
-    "watch": 767
   },
   "top_opportunities": [
     {
@@ -68,16 +68,16 @@
       "url": "https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/"
     },
     {
-      "id": "opp_2026_1120_a235cdc4",
-      "title": "John Deere Orchard Robotics deal signals growing value of actionable farm data, says ag robotics OG",
+      "id": "opp_2026_1130_ff9092d3",
+      "title": "Aqura raises £2.1 million for AI robot to monitor aquaculture waters",
       "total": 8,
       "stage": "research",
       "signal_type": [
         "price_shift",
         "tech_cheap"
       ],
-      "summary_vi": "Ứng dụng robot tự hành và công nghệ điều khiển thông minh: John Deere Orchard Ro",
-      "url": "https://agfundernews.com/john-deere-orchard-robotics-deal-signals-growing-value-of-actionable-farm-data-says-ag-robotics-og"
+      "summary_vi": "Đổi mới công nghệ và xu hướng thị trường nuôi trồng thủy sản",
+      "url": "https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters"
     }
   ],
   "funding_deals": [
@@ -92,7 +92,7 @@
     {
       "title": "jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System",
       "type": "Gọi vốn",
-      "amount": "$40M",
+      "amount": "£2.1M",
       "sector": "aquatech",
       "sector_vi": "Thủy sản & Nước",
       "url": "https://github.com/jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System"
@@ -192,9 +192,9 @@
   },
   "tech_frequency": {
     "ESP32": {
-      "count": 21,
-      "prev_week": 20,
-      "change_pct": 5
+      "count": 20,
+      "prev_week": 21,
+      "change_pct": -5
     },
     "TinyML": {
       "count": 15,
@@ -252,25 +252,25 @@
       "change_pct": 0
     },
     "Robotics": {
-      "count": 78,
-      "prev_week": 75,
-      "change_pct": 4
+      "count": 77,
+      "prev_week": 78,
+      "change_pct": -1
     },
     "Sensor": {
-      "count": 28,
-      "prev_week": 30,
-      "change_pct": -7
+      "count": 27,
+      "prev_week": 28,
+      "change_pct": -4
     }
   },
   "new_terms": [
     "SaaS",
     "OpenAI",
-    "GR8_TECH",
+    "ChatGPT",
     "AutoModerator",
     "LR2021",
-    "ChatGPT",
     "SoftBank",
-    "LatAm"
+    "GR8_TECH",
+    "GamCare"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",

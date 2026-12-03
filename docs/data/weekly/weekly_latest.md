@@ -1,8 +1,8 @@
 # Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W49
 
-**Khoảng thời gian:** 2026-11-26 đến 2026-12-02  
+**Khoảng thời gian:** 2026-11-27 đến 2026-12-03  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-02 16:45 (giờ VN)  
+**Tạo lúc:** 2026-12-03 21:08 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W49) | Tuần này (W49) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 933 | **891** | -42 (-4.5%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 939 | **963** | +24 (+2.6%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 891 | **888** | -3 (-0.3%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 963 | **976** | +13 (+1.3%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 3 | **3** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 169 | **172** | +3 (+1.8%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 767 | **788** | +21 (+2.7%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 172 | **170** | -2 (-1.2%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 788 | **803** | +15 (+1.9%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -26,7 +26,7 @@
 | 2 | [jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System](https://github.com/jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
 | 3 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
 | 4 | [Connected Mining IoT Deployments to Double to 3.1 Million by 2030](https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: Connected Mining IoT Deployments to Double to |
-| 5 | [John Deere Orchard Robotics deal signals growing value of actionable farm data, says ag robotics OG](https://agfundernews.com/john-deere-orchard-robotics-deal-signals-growing-value-of-actionable-farm-data-says-ag-robotics-og) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: John Deere Orchard Ro |
+| 5 | [Aqura raises £2.1 million for AI robot to monitor aquaculture waters](https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Đổi mới công nghệ và xu hướng thị trường nuôi trồng thủy sản |
 
 ---
 
@@ -35,7 +35,7 @@
 | Thương vụ / Doanh nghiệp | Hình thức | Giá trị | Ngành chuẩn hóa | Chi tiết định hướng |
 |---|:---:|:---:|---|---|
 | [zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture](https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture) | **Gọi vốn** | **$28M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
-| [jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System](https://github.com/jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System) | **Gọi vốn** | **$40M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
+| [jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System](https://github.com/jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Connected Mining IoT Deployments to Double to 3.1 Million by 2030](https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/) | **Xu hướng** | **$3.1M** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Aqura raises £2.1 million for AI robot to monitor aquaculture waters](https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
@@ -74,9 +74,9 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W49) | Tuần trước (W49) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **78** | 75 | `+4%` | 📈 Tăng nhẹ |
-| **Sensor** | **28** | 30 | `-7%` | ➡️ Ổn định |
-| **ESP32** | **21** | 20 | `+5%` | 📈 Tăng nhẹ |
+| **Robotics** | **77** | 78 | `-1%` | ➡️ Ổn định |
+| **Sensor** | **27** | 28 | `-4%` | ➡️ Ổn định |
+| **ESP32** | **20** | 21 | `-5%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
 | **Humanoid** | **15** | 15 | `0%` | ➡️ Ổn định |
@@ -95,12 +95,12 @@
 
 - **`SaaS`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`OpenAI`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`GR8_TECH`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`SoftBank`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`LatAm`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`GR8_TECH`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`GamCare`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 

@@ -40,20 +40,14 @@
       "ESP32": 8
     }
   },
-  "Raspberry Pi": {
-    "type": "Hardware",
-    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 14,
+  "Drone": {
+    "type": "Robotics",
+    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
+    "mentions_this_week": 15,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
-    "co_occurs_with": {
-      "RP2040": 4,
-      "RP2350": 4,
-      "LoRaWAN": 1,
-      "LoRA": 1,
-      "ESP32": 1
-    }
+    "co_occurs_with": {}
   },
   "LoRaWAN": {
     "type": "Protocol",
@@ -80,19 +74,25 @@
       "ROS2": 5
     }
   },
-  "Drone": {
-    "type": "Robotics",
-    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
+  "Raspberry Pi": {
+    "type": "Hardware",
+    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
     "mentions_this_week": 13,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
-    "co_occurs_with": {}
+    "co_occurs_with": {
+      "RP2040": 4,
+      "RP2350": 4,
+      "LoRaWAN": 1,
+      "LoRA": 1,
+      "ESP32": 1
+    }
   },
   "Arduino": {
     "type": "Hardware",
     "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
-    "mentions_this_week": 12,
+    "mentions_this_week": 11,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -253,17 +253,6 @@
       "Ultrasonic": 2
     }
   },
-  "LiDAR": {
-    "type": "Sensor",
-    "description_vi": "Cảm biến quét laser đo khoảng cách tạo bản đồ không gian 3D cho xe tự hành và robot",
-    "mentions_this_week": 3,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "ROS2": 4
-    }
-  },
   "Actuator": {
     "type": "Hardware",
     "description_vi": "Cơ cấu chấp hành (động cơ servo, van điện từ, relay) thực hiện hành vi vật lý",
@@ -273,6 +262,18 @@
     "trend": "new",
     "co_occurs_with": {
       "Ultrasonic": 2
+    }
+  },
+  "STM32": {
+    "type": "Hardware",
+    "description_vi": "Dòng vi điều khiển công nghiệp ARM Cortex-M hiệu năng cao từ STMicroelectronics",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 1,
+    "change_pct": 100,
+    "trend": "rising",
+    "co_occurs_with": {
+      "NB-IoT": 1,
+      "Zephyr": 1
     }
   },
   "BLE": {
@@ -315,16 +316,15 @@
       "LoRaWAN": 5
     }
   },
-  "STM32": {
-    "type": "Hardware",
-    "description_vi": "Dòng vi điều khiển công nghiệp ARM Cortex-M hiệu năng cao từ STMicroelectronics",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 1,
-    "change_pct": 0,
-    "trend": "stable",
+  "LiDAR": {
+    "type": "Sensor",
+    "description_vi": "Cảm biến quét laser đo khoảng cách tạo bản đồ không gian 3D cho xe tự hành và robot",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
     "co_occurs_with": {
-      "NB-IoT": 1,
-      "Zephyr": 1
+      "ROS2": 4
     }
   },
   "Jetson": {
@@ -341,6 +341,15 @@
   "FPGA": {
     "type": "Hardware",
     "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
+    "mentions_this_week": 1,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
+  "Coral": {
+    "type": "Hardware",
+    "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -416,15 +425,6 @@
   "ESP32-C6": {
     "type": "Hardware",
     "description_vi": "Vi điều khiển RISC-V hỗ trợ WiFi 6, Zigbee, Thread và Matter",
-    "mentions_this_week": 0,
-    "mentions_prev_week": 0,
-    "change_pct": 0,
-    "trend": "stable",
-    "co_occurs_with": {}
-  },
-  "Coral": {
-    "type": "Hardware",
-    "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
     "mentions_this_week": 0,
     "mentions_prev_week": 0,
     "change_pct": 0,
