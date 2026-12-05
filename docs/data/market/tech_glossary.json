@@ -273,18 +273,6 @@
       "Ultrasonic": 2
     }
   },
-  "STM32": {
-    "type": "Hardware",
-    "description_vi": "Dòng vi điều khiển công nghiệp ARM Cortex-M hiệu năng cao từ STMicroelectronics",
-    "mentions_this_week": 2,
-    "mentions_prev_week": 1,
-    "change_pct": 100,
-    "trend": "rising",
-    "co_occurs_with": {
-      "NB-IoT": 1,
-      "Zephyr": 1
-    }
-  },
   "BLE": {
     "type": "Protocol",
     "description_vi": "Bluetooth năng lượng thấp (Bluetooth Low Energy) kết nối tầm gần tiết kiệm pin",
@@ -334,6 +322,18 @@
     "trend": "new",
     "co_occurs_with": {
       "ROS2": 4
+    }
+  },
+  "STM32": {
+    "type": "Hardware",
+    "description_vi": "Dòng vi điều khiển công nghiệp ARM Cortex-M hiệu năng cao từ STMicroelectronics",
+    "mentions_this_week": 1,
+    "mentions_prev_week": 1,
+    "change_pct": 0,
+    "trend": "stable",
+    "co_occurs_with": {
+      "NB-IoT": 1,
+      "Zephyr": 1
     }
   },
   "Jetson": {
