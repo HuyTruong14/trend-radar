@@ -40,6 +40,15 @@
       "ESP32": 8
     }
   },
+  "Drone": {
+    "type": "Robotics",
+    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
+    "mentions_this_week": 15,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "LoRaWAN": {
     "type": "Protocol",
     "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
@@ -64,15 +73,6 @@
     "co_occurs_with": {
       "ROS2": 5
     }
-  },
-  "Drone": {
-    "type": "Robotics",
-    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
-    "mentions_this_week": 13,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
   },
   "Arduino": {
     "type": "Hardware",
@@ -262,6 +262,17 @@
       "Ultrasonic": 2
     }
   },
+  "LiDAR": {
+    "type": "Sensor",
+    "description_vi": "Cảm biến quét laser đo khoảng cách tạo bản đồ không gian 3D cho xe tự hành và robot",
+    "mentions_this_week": 3,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "ROS2": 4
+    }
+  },
   "Actuator": {
     "type": "Hardware",
     "description_vi": "Cơ cấu chấp hành (động cơ servo, van điện từ, relay) thực hiện hành vi vật lý",
@@ -311,17 +322,6 @@
     "trend": "new",
     "co_occurs_with": {
       "LoRaWAN": 5
-    }
-  },
-  "LiDAR": {
-    "type": "Sensor",
-    "description_vi": "Cảm biến quét laser đo khoảng cách tạo bản đồ không gian 3D cho xe tự hành và robot",
-    "mentions_this_week": 2,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "ROS2": 4
     }
   },
   "STM32": {
