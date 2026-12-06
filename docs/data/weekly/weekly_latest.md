@@ -1,20 +1,20 @@
-# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W49
+# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W50
 
-**Khoảng thời gian:** 2026-11-30 đến 2026-12-06  
+**Khoảng thời gian:** 2026-12-01 đến 2026-12-07  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-06 21:53 (giờ VN)  
+**Tạo lúc:** 2026-12-07 04:11 (giờ VN)  
 
 ---
 
-## 1. Tổng quan thị trường (So sánh W49 vs W49)
+## 1. Tổng quan thị trường (So sánh W50 vs W49)
 
-| Chỉ số quan trắc | Tuần trước (W49) | Tuần này (W49) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
+| Chỉ số quan trắc | Tuần trước (W49) | Tuần này (W50) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 927 | **932** | +5 (+0.5%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 961 | **947** | -14 (-1.5%) | Chất lượng cơ hội ổn định |
-| 🔴 **Build-ready (9/9)** | 2 | **2** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 155 | **152** | -3 (-1.9%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 804 | **793** | -11 (-1.4%) | Dòng tín hiệu thị trường rộng |
+| **Tổng tín hiệu đầu vào** | 932 | **961** | +29 (+3.1%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 947 | **952** | +5 (+0.5%) | Chất lượng cơ hội ổn định |
+| 🔴 **Build-ready (9/9)** | 2 | **5** | +3 (+150.0%) | Đúng ngách IoT & cảm biến nước |
+| 🟡 **Research (7–8/9)** | 152 | **152** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 793 | **795** | +2 (+0.3%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -22,11 +22,11 @@
 
 | # | Tiêu đề dự án / Repo | Điểm | Stage | Loại tín hiệu | Tóm tắt cơ hội (summary_vi) |
 |---|---|:---:|:---:|---|---|
-| 1 | [rifatmilon/iot-smart-aquaculture-dataset](https://github.com/rifatmilon/iot-smart-aquaculture-dataset) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 2 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 3 | [Connected Mining IoT Deployments to Double to 3.1 Million by 2030](https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: Connected Mining IoT Deployments to Double to |
-| 4 | [Aqura raises £2.1 million for AI robot to monitor aquaculture waters](https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Đổi mới công nghệ và xu hướng thị trường nuôi trồng thủy sản |
-| 5 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway |
+| 1 | [nazaa-arch/agritech-aquaculture-iot-copilot](https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Copilot AI tư vấn kỹ thuật và kiểm soát ao nuôi thủy sản |
+| 2 | [rifatmilon/iot-smart-aquaculture-dataset](https://github.com/rifatmilon/iot-smart-aquaculture-dataset) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
+| 3 | [zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture](https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
+| 4 | [jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System](https://github.com/jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
+| 5 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
 
 ---
 
@@ -34,7 +34,7 @@
 
 | Thương vụ / Doanh nghiệp | Hình thức | Giá trị | Ngành chuẩn hóa | Chi tiết định hướng |
 |---|:---:|:---:|---|---|
-| [rifatmilon/iot-smart-aquaculture-dataset](https://github.com/rifatmilon/iot-smart-aquaculture-dataset) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
+| [jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System](https://github.com/jagadeeshsrikakolapu03/Aquaculture-Health-Monitoring-System) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Connected Mining IoT Deployments to Double to 3.1 Million by 2030](https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/) | **Xu hướng** | **$3.1M** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Aqura raises £2.1 million for AI robot to monitor aquaculture waters](https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
@@ -72,15 +72,15 @@
 
 ## 5. Công Nghệ Được Nhắc Nhiều (Tần suất & Tăng trưởng)
 
-| Công nghệ / Phần cứng | Tần suất tuần này (W49) | Tuần trước (W49) | Tăng trưởng (%) | Đánh giá xu thế |
+| Công nghệ / Phần cứng | Tần suất tuần này (W50) | Tuần trước (W49) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **67** | 72 | `-7%` | ➡️ Ổn định |
+| **Robotics** | **67** | 67 | `0%` | ➡️ Ổn định |
 | **Sensor** | **28** | 28 | `0%` | ➡️ Ổn định |
 | **ESP32** | **21** | 21 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
 | **LoRaWAN** | **14** | 14 | `0%` | ➡️ Ổn định |
-| **Humanoid** | **14** | 15 | `-7%` | ➡️ Ổn định |
+| **Humanoid** | **14** | 14 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
@@ -98,9 +98,9 @@
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`DeepMind`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`GR8_TECH`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`BetMGM`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`BeagleBoard`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 
