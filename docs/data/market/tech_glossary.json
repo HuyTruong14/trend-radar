@@ -66,9 +66,9 @@
   "Humanoid": {
     "type": "Robotics",
     "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 13,
+    "mentions_this_week": 12,
     "mentions_prev_week": 7,
-    "change_pct": 86,
+    "change_pct": 71,
     "trend": "rising",
     "co_occurs_with": {
       "ROS2": 5
@@ -88,10 +88,21 @@
       "ROS2": 1
     }
   },
+  "RISC-V": {
+    "type": "Hardware",
+    "description_vi": "Kiến trúc tập lệnh (ISA) mở cho phép tự do thiết kế chip không phụ thuộc bản quyền",
+    "mentions_this_week": 11,
+    "mentions_prev_week": 8,
+    "change_pct": 38,
+    "trend": "rising",
+    "co_occurs_with": {
+      "BLE": 2
+    }
+  },
   "Raspberry Pi": {
     "type": "Hardware",
     "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 11,
+    "mentions_this_week": 10,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -103,16 +114,14 @@
       "ESP32": 1
     }
   },
-  "RISC-V": {
-    "type": "Hardware",
-    "description_vi": "Kiến trúc tập lệnh (ISA) mở cho phép tự do thiết kế chip không phụ thuộc bản quyền",
-    "mentions_this_week": 11,
-    "mentions_prev_week": 8,
-    "change_pct": 38,
-    "trend": "rising",
-    "co_occurs_with": {
-      "BLE": 2
-    }
+  "LLM": {
+    "type": "AI/ML",
+    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
+    "mentions_this_week": 9,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "ROS2": {
     "type": "Platform",
@@ -139,15 +148,6 @@
       "Raspberry Pi": 4,
       "ESP32": 1
     }
-  },
-  "LLM": {
-    "type": "AI/ML",
-    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 8,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
   },
   "MQTT": {
     "type": "Protocol",
