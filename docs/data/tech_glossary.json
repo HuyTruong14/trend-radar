@@ -40,6 +40,21 @@
       "ESP32": 8
     }
   },
+  "Raspberry Pi": {
+    "type": "Hardware",
+    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
+    "mentions_this_week": 14,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "RP2040": 4,
+      "RP2350": 4,
+      "LoRaWAN": 1,
+      "LoRA": 1,
+      "ESP32": 1
+    }
+  },
   "LoRaWAN": {
     "type": "Protocol",
     "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
@@ -62,21 +77,6 @@
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {}
-  },
-  "Raspberry Pi": {
-    "type": "Hardware",
-    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 12,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "RP2040": 4,
-      "RP2350": 4,
-      "LoRaWAN": 1,
-      "LoRA": 1,
-      "ESP32": 1
-    }
   },
   "Humanoid": {
     "type": "Robotics",
@@ -117,7 +117,7 @@
   "LLM": {
     "type": "AI/ML",
     "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 9,
+    "mentions_this_week": 10,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -239,6 +239,15 @@
       "Actuator": 2
     }
   },
+  "Transformers": {
+    "type": "AI/ML",
+    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
+    "mentions_this_week": 3,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "Turbidity": {
     "type": "Sensor",
     "description_vi": "Cảm biến quang học đo độ đục của nước để đánh giá chất lượng và phù sa lơ lửng",
@@ -274,6 +283,15 @@
     "co_occurs_with": {
       "Ultrasonic": 2
     }
+  },
+  "FPGA": {
+    "type": "Hardware",
+    "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "BLE": {
     "type": "Protocol",
@@ -338,15 +356,6 @@
       "Arduino": 1
     }
   },
-  "FPGA": {
-    "type": "Hardware",
-    "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "Coral": {
     "type": "Hardware",
     "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
@@ -359,15 +368,6 @@
   "Nordic nRF52": {
     "type": "Hardware",
     "description_vi": "Vi điều khiển Bluetooth Low Energy công suất cực thấp cho thiết bị đeo và beacon",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "Transformers": {
-    "type": "AI/ML",
-    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,

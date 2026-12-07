@@ -1,22 +1,22 @@
 {
   "week": "W50",
-  "start_date": "2026-12-01",
-  "end_date": "2026-12-07",
-  "created_at": "2026-12-07T12:06:55.927326+07:00",
-  "previous_week": "W49",
+  "start_date": "2026-12-02",
+  "end_date": "2026-12-08",
+  "created_at": "2026-12-08T00:52:37.028111+07:00",
+  "previous_week": "W50",
   "stats": {
+    "total_signals": 935,
+    "total_opportunities": 946,
+    "build_ready": 2,
+    "research": 150,
+    "watch": 794
+  },
+  "prev_stats": {
     "total_signals": 884,
     "total_opportunities": 932,
     "build_ready": 2,
     "research": 148,
     "watch": 782
-  },
-  "prev_stats": {
-    "total_signals": 932,
-    "total_opportunities": 947,
-    "build_ready": 2,
-    "research": 152,
-    "watch": 793
   },
   "top_opportunities": [
     {
@@ -44,18 +44,6 @@
       "url": "https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT"
     },
     {
-      "id": "opp_2026_1124_f0fe7f5d",
-      "title": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Cơ hội công nghệ và giải pháp mới: Connected Mining IoT Deployments to Double to",
-      "url": "https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/"
-    },
-    {
       "id": "opp_2026_1130_ff9092d3",
       "title": "Aqura raises £2.1 million for AI robot to monitor aquaculture waters",
       "total": 8,
@@ -78,6 +66,18 @@
       ],
       "summary_vi": "Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway",
       "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
+    },
+    {
+      "id": "opp_2026_1124_f0fe7f5d",
+      "title": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030",
+      "total": 8,
+      "stage": "research",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Cơ hội công nghệ và giải pháp mới: Connected Mining IoT Deployments to Double to",
+      "url": "https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/"
     }
   ],
   "funding_deals": [
@@ -98,14 +98,6 @@
       "url": "https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT"
     },
     {
-      "title": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030",
-      "type": "Xu hướng",
-      "amount": "$3.1M",
-      "sector": "hardware",
-      "sector_vi": "Phần cứng & IoT",
-      "url": "https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/"
-    },
-    {
       "title": "Aqura raises £2.1 million for AI robot to monitor aquaculture waters",
       "type": "Gọi vốn",
       "amount": "£2.1M",
@@ -120,6 +112,14 @@
       "sector": "hardware",
       "sector_vi": "Phần cứng & IoT",
       "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
+    },
+    {
+      "title": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030",
+      "type": "Xu hướng",
+      "amount": "$3.1M",
+      "sector": "hardware",
+      "sector_vi": "Phần cứng & IoT",
+      "url": "https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/"
     }
   ],
   "hot_topics": {
@@ -192,9 +192,9 @@
   },
   "tech_frequency": {
     "ESP32": {
-      "count": 20,
-      "prev_week": 21,
-      "change_pct": -5
+      "count": 21,
+      "prev_week": 20,
+      "change_pct": 5
     },
     "TinyML": {
       "count": 15,
@@ -252,9 +252,9 @@
       "change_pct": 0
     },
     "Robotics": {
-      "count": 65,
-      "prev_week": 67,
-      "change_pct": -3
+      "count": 64,
+      "prev_week": 65,
+      "change_pct": -2
     },
     "Sensor": {
       "count": 28,
@@ -265,12 +265,12 @@
   "new_terms": [
     "SaaS",
     "OpenAI",
-    "AutoModerator",
     "ChatGPT",
+    "AutoModerator",
     "LR2021",
     "CM5",
     "GR8_TECH",
-    "BetMGM"
+    "StereoViT"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",
