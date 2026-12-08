@@ -54,7 +54,19 @@
     "role": "ai"
   },
   {
-    "repo": "tetherto/qvac",
+    "repo": "invoke-ai/InvokeAI",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "Edge AI"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán InvokeAI",
+    "role": "ai"
+  },
+  {
+    "repo": "earendil-works/pi",
     "stars": 540,
     "stars_prev_week": 460,
     "velocity": 80,
@@ -63,33 +75,8 @@
       "IoT",
       "Open Source"
     ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho qvac",
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho pi",
     "role": "platform"
-  },
-  {
-    "repo": "langchain-ai/langchain",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "Edge AI",
-      "LangChain"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán langchain",
-    "role": "ai"
-  },
-  {
-    "repo": "paperclipai/paperclip",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "Edge AI"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán paperclip",
-    "role": "ai"
   },
   {
     "repo": "OpenHands/OpenHands",
@@ -118,7 +105,7 @@
     "role": "platform"
   },
   {
-    "repo": "invoke-ai/InvokeAI",
+    "repo": "paperclipai/paperclip",
     "stars": 540,
     "stars_prev_week": 460,
     "velocity": 80,
@@ -126,11 +113,11 @@
     "tags": [
       "Edge AI"
     ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán InvokeAI",
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán paperclip",
     "role": "ai"
   },
   {
-    "repo": "earendil-works/pi",
+    "repo": "tetherto/qvac",
     "stars": 540,
     "stars_prev_week": 460,
     "velocity": 80,
@@ -139,8 +126,21 @@
       "IoT",
       "Open Source"
     ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho pi",
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho qvac",
     "role": "platform"
+  },
+  {
+    "repo": "langchain-ai/langchain",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "Edge AI",
+      "LangChain"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán langchain",
+    "role": "ai"
   },
   {
     "repo": "ZeroLu/awesome-seedance",
@@ -182,6 +182,32 @@
     "role": "ai"
   },
   {
+    "repo": "rknightion/meraki-dashboard-ha",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "TypeScript",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Tích hợp dashboard quản lý thiết bị mạng và cảm biến IoT",
+    "role": "platform"
+  },
+  {
+    "repo": "ibh4/uniknect-water-quality",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "Aquaculture",
+      "Water Quality"
+    ],
+    "summary_vi": "Hệ thống quan trắc chất lượng nước đa thông số qua IoT",
+    "role": "platform"
+  },
+  {
     "repo": "AnantMutalik/mini-project-1st-sem-",
     "stars": 540,
     "stars_prev_week": 460,
@@ -206,19 +232,6 @@
       "Water Quality"
     ],
     "summary_vi": "Hệ thống quan trắc chất lượng nước đa thông số qua IoT",
-    "role": "platform"
-  },
-  {
-    "repo": "rknightion/meraki-dashboard-ha",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "TypeScript",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Tích hợp dashboard quản lý thiết bị mạng và cảm biến IoT",
     "role": "platform"
   },
   {
@@ -251,30 +264,6 @@
     "role": "platform"
   },
   {
-    "repo": "huggingface/lerobot",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "Robotics"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho lerobot",
-    "role": "platform"
-  },
-  {
-    "repo": "Genesis-Embodied-AI/genesis-world",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "Edge AI"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán genesis world",
-    "role": "ai"
-  },
-  {
     "repo": "questdb/questdb",
     "stars": 540,
     "stars_prev_week": 460,
@@ -301,17 +290,28 @@
     "role": "platform"
   },
   {
-    "repo": "google-deepmind/mujoco",
+    "repo": "huggingface/lerobot",
     "stars": 540,
     "stars_prev_week": 460,
     "velocity": 80,
     "language": "Python",
     "tags": [
-      "IoT",
-      "Open Source"
+      "Robotics"
     ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho mujoco",
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho lerobot",
     "role": "platform"
+  },
+  {
+    "repo": "commaai/openpilot",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "Edge AI"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán openpilot",
+    "role": "ai"
   },
   {
     "repo": "harvard-edge/cs249r_book",
@@ -327,7 +327,20 @@
     "role": "platform"
   },
   {
-    "repo": "commaai/openpilot",
+    "repo": "google-deepmind/mujoco",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho mujoco",
+    "role": "platform"
+  },
+  {
+    "repo": "Genesis-Embodied-AI/genesis-world",
     "stars": 540,
     "stars_prev_week": 460,
     "velocity": 80,
@@ -335,8 +348,59 @@
     "tags": [
       "Edge AI"
     ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán openpilot",
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán genesis world",
     "role": "ai"
+  },
+  {
+    "repo": "JuliusBrussee/caveman",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho caveman",
+    "role": "platform"
+  },
+  {
+    "repo": "HBAI-Ltd/Toonflow-app",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "Edge AI"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán Toonflow app",
+    "role": "ai"
+  },
+  {
+    "repo": "PurpleDoubleD/locally-uncensored",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho locally uncensored",
+    "role": "platform"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho ECC",
+    "role": "platform"
   },
   {
     "repo": "browser-use/browser-use",
@@ -365,19 +429,6 @@
     "role": "platform"
   },
   {
-    "repo": "PurpleDoubleD/locally-uncensored",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho locally uncensored",
-    "role": "platform"
-  },
-  {
     "repo": "Anil-matcha/Open-Generative-AI",
     "stars": 492,
     "stars_prev_week": 419,
@@ -388,32 +439,6 @@
     ],
     "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán Open Generative AI",
     "role": "ai"
-  },
-  {
-    "repo": "affaan-m/ECC",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho ECC",
-    "role": "platform"
-  },
-  {
-    "repo": "JuliusBrussee/caveman",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho caveman",
-    "role": "platform"
   },
   {
     "repo": "czg86389-hub/muse2api",
@@ -516,18 +541,6 @@
     ],
     "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho Jellyfish",
     "role": "platform"
-  },
-  {
-    "repo": "HBAI-Ltd/Toonflow-app",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "Edge AI"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán Toonflow app",
-    "role": "ai"
   },
   {
     "repo": "flatkey-ai/flatkey-cli",
@@ -842,19 +855,6 @@
     "role": "platform"
   },
   {
-    "repo": "frostalces/aquasense",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: aquasense",
-    "role": "platform"
-  },
-  {
     "repo": "gathanega/aerofish",
     "stars": 492,
     "stars_prev_week": 419,
@@ -946,18 +946,6 @@
     "role": "platform"
   },
   {
-    "repo": "pollen-robotics/microduck",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "Robotics"
-    ],
-    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: microduck",
-    "role": "platform"
-  },
-  {
     "repo": "zauberzeug/nicegui",
     "stars": 492,
     "stars_prev_week": 419,
@@ -969,31 +957,6 @@
     ],
     "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho nicegui",
     "role": "platform"
-  },
-  {
-    "repo": "Developer-Y/cs-video-courses",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho cs video courses",
-    "role": "platform"
-  },
-  {
-    "repo": "NaiboWang/EasySpider",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "Edge AI"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán EasySpider",
-    "role": "ai"
   },
   {
     "repo": "huggingface/datasets",
@@ -1019,6 +982,43 @@
       "Robotics"
     ],
     "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán PythonRobotics",
+    "role": "ai"
+  },
+  {
+    "repo": "pollen-robotics/microduck",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "Robotics"
+    ],
+    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: microduck",
+    "role": "platform"
+  },
+  {
+    "repo": "Developer-Y/cs-video-courses",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho cs video courses",
+    "role": "platform"
+  },
+  {
+    "repo": "NaiboWang/EasySpider",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "Edge AI"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán EasySpider",
     "role": "ai"
   },
   {
@@ -1064,6 +1064,48 @@
     "role": "ai"
   },
   {
+    "repo": "shivang2006sharma-cmyk/Machine-Learning-Models-for-Real-Time-Water-Quality-and-Potability-Prediction-Using-Sensor-Fusion",
+    "stars": 120,
+    "stars_prev_week": 73,
+    "velocity": 47,
+    "language": "C++",
+    "tags": [
+      "Aquaculture",
+      "Edge AI",
+      "IoT",
+      "Water Quality"
+    ],
+    "summary_vi": "Dự đoán chất lượng nước thời gian thực bằng IoT và máy học",
+    "role": "ai"
+  },
+  {
+    "repo": "LlvallVeiz/water-quality-monitoring-system",
+    "stars": 120,
+    "stars_prev_week": 73,
+    "velocity": 47,
+    "language": "Python",
+    "tags": [
+      "Aquaculture",
+      "IoT",
+      "Water Quality"
+    ],
+    "summary_vi": "Hệ thống quan trắc chất lượng nước đa thông số qua IoT",
+    "role": "platform"
+  },
+  {
+    "repo": "mohith0324-mohi/AQUASENSE-iot-adbms",
+    "stars": 120,
+    "stars_prev_week": 73,
+    "velocity": 47,
+    "language": "Python",
+    "tags": [
+      "Edge AI",
+      "IoT"
+    ],
+    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: AQUASENSE iot adbms",
+    "role": "ai"
+  },
+  {
     "repo": "harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT",
     "stars": 120,
     "stars_prev_week": 73,
@@ -1077,21 +1119,6 @@
       "Water Quality"
     ],
     "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
-    "role": "ai"
-  },
-  {
-    "repo": "shivang2006sharma-cmyk/Machine-Learning-Models-for-Real-Time-Water-Quality-and-Potability-Prediction-Using-Sensor-Fusion",
-    "stars": 120,
-    "stars_prev_week": 73,
-    "velocity": 47,
-    "language": "C++",
-    "tags": [
-      "Aquaculture",
-      "Edge AI",
-      "IoT",
-      "Water Quality"
-    ],
-    "summary_vi": "Dự đoán chất lượng nước thời gian thực bằng IoT và máy học",
     "role": "ai"
   },
   {
@@ -1109,18 +1136,19 @@
     "role": "hardware"
   },
   {
-    "repo": "LlvallVeiz/water-quality-monitoring-system",
+    "repo": "Muhammadkaif88/Smart-Water-Quality-Monitoring-Boat",
     "stars": 120,
     "stars_prev_week": 73,
     "velocity": 47,
     "language": "Python",
     "tags": [
       "Aquaculture",
+      "Edge AI",
       "IoT",
       "Water Quality"
     ],
     "summary_vi": "Hệ thống quan trắc chất lượng nước đa thông số qua IoT",
-    "role": "platform"
+    "role": "ai"
   },
   {
     "repo": "ritikmr1001/Water-Quality-Monitoring-system",
@@ -1148,34 +1176,6 @@
       "IoT"
     ],
     "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: IoT based pearl farm health regulator",
-    "role": "ai"
-  },
-  {
-    "repo": "mohith0324-mohi/AQUASENSE-iot-adbms",
-    "stars": 120,
-    "stars_prev_week": 73,
-    "velocity": 47,
-    "language": "Python",
-    "tags": [
-      "Edge AI",
-      "IoT"
-    ],
-    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: AQUASENSE iot adbms",
-    "role": "ai"
-  },
-  {
-    "repo": "Muhammadkaif88/Smart-Water-Quality-Monitoring-Boat",
-    "stars": 120,
-    "stars_prev_week": 73,
-    "velocity": 47,
-    "language": "Python",
-    "tags": [
-      "Aquaculture",
-      "Edge AI",
-      "IoT",
-      "Water Quality"
-    ],
-    "summary_vi": "Hệ thống quan trắc chất lượng nước đa thông số qua IoT",
     "role": "ai"
   },
   {
@@ -1563,18 +1563,6 @@
       "Open Source"
     ],
     "summary_vi": "Bộ API kết nối và chuẩn hóa dữ liệu nuôi tôm công nghiệp",
-    "role": "platform"
-  },
-  {
-    "repo": "Leamon-Lee/Design-of-Enterprise-IoT-design",
-    "stars": 120,
-    "stars_prev_week": 95,
-    "velocity": 25,
-    "language": "Python",
-    "tags": [
-      "IoT"
-    ],
-    "summary_vi": "Thiết kế kiến trúc hệ thống IoT cho quy mô trang trại lớn",
     "role": "platform"
   },
   {
