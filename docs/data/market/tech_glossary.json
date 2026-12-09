@@ -36,6 +36,31 @@
     "trend": "new",
     "co_occurs_with": {}
   },
+  "Humanoid": {
+    "type": "Robotics",
+    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+    "mentions_this_week": 16,
+    "mentions_prev_week": 7,
+    "change_pct": 129,
+    "trend": "rising",
+    "co_occurs_with": {
+      "ROS2": 5
+    }
+  },
+  "LoRaWAN": {
+    "type": "Protocol",
+    "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
+    "mentions_this_week": 15,
+    "mentions_prev_week": 9,
+    "change_pct": 67,
+    "trend": "rising",
+    "co_occurs_with": {
+      "LoRA": 8,
+      "ESP32": 6,
+      "DO (Dissolved Oxygen)": 5,
+      "Raspberry Pi": 1
+    }
+  },
   "TinyML": {
     "type": "AI/ML",
     "description_vi": "Kỹ thuật chạy mô hình máy học trực tiếp trên vi điều khiển không cần điện toán đám mây",
@@ -48,35 +73,19 @@
       "ESP32": 8
     }
   },
-  "LoRaWAN": {
-    "type": "Protocol",
-    "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
-    "mentions_this_week": 14,
-    "mentions_prev_week": 9,
-    "change_pct": 56,
-    "trend": "rising",
-    "co_occurs_with": {
-      "LoRA": 6,
-      "ESP32": 6,
-      "DO (Dissolved Oxygen)": 5,
-      "Raspberry Pi": 1
-    }
-  },
-  "Humanoid": {
-    "type": "Robotics",
-    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 14,
-    "mentions_prev_week": 7,
+  "LLM": {
+    "type": "AI/ML",
+    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
+    "mentions_this_week": 13,
+    "mentions_prev_week": 0,
     "change_pct": 100,
-    "trend": "rising",
-    "co_occurs_with": {
-      "ROS2": 5
-    }
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "Raspberry Pi": {
     "type": "Hardware",
     "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 13,
+    "mentions_this_week": 12,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -86,15 +95,6 @@
       "LoRaWAN": 1,
       "LoRA": 1
     }
-  },
-  "LLM": {
-    "type": "AI/ML",
-    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 12,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
   },
   "Arduino": {
     "type": "Hardware",
@@ -146,6 +146,18 @@
       "Raspberry Pi": 4
     }
   },
+  "LoRA": {
+    "type": "AI/ML",
+    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
+    "mentions_this_week": 8,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "LoRaWAN": 8,
+      "Raspberry Pi": 1
+    }
+  },
   "MQTT": {
     "type": "Protocol",
     "description_vi": "Giao thức truyền tin publish/subscribe nhẹ tối ưu cho mạng IoT băng thông thấp",
@@ -159,18 +171,6 @@
       "Turbidity": 2,
       "Ultrasonic": 2,
       "Arduino": 1
-    }
-  },
-  "LoRA": {
-    "type": "AI/ML",
-    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
-    "mentions_this_week": 6,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "LoRaWAN": 6,
-      "Raspberry Pi": 1
     }
   },
   "ESP32-S3": {
@@ -235,15 +235,6 @@
       "Raspberry Pi": 3
     }
   },
-  "Transformers": {
-    "type": "AI/ML",
-    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
-    "mentions_this_week": 3,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "Turbidity": {
     "type": "Sensor",
     "description_vi": "Cảm biến quang học đo độ đục của nước để đánh giá chất lượng và phù sa lơ lửng",
@@ -296,6 +287,15 @@
     "mentions_prev_week": 1,
     "change_pct": 100,
     "trend": "rising",
+    "co_occurs_with": {}
+  },
+  "Transformers": {
+    "type": "AI/ML",
+    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
     "co_occurs_with": {}
   },
   "MicroPython": {
@@ -373,15 +373,6 @@
   "Nordic nRF52": {
     "type": "Hardware",
     "description_vi": "Vi điều khiển Bluetooth Low Energy công suất cực thấp cho thiết bị đeo và beacon",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "RAG": {
-    "type": "AI/ML",
-    "description_vi": "Kỹ thuật kết hợp truy xuất tri thức ngoài (Retrieval) với mô hình tạo sinh (Generation)",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -475,6 +466,15 @@
   "WebSockets": {
     "type": "Protocol",
     "description_vi": "Kênh liên lạc song công thời gian thực giữa máy chủ và trình duyệt hoặc gateway",
+    "mentions_this_week": 0,
+    "mentions_prev_week": 0,
+    "change_pct": 0,
+    "trend": "stable",
+    "co_occurs_with": {}
+  },
+  "RAG": {
+    "type": "AI/ML",
+    "description_vi": "Kỹ thuật kết hợp truy xuất tri thức ngoài (Retrieval) với mô hình tạo sinh (Generation)",
     "mentions_this_week": 0,
     "mentions_prev_week": 0,
     "change_pct": 0,
