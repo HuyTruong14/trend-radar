@@ -1,35 +1,35 @@
 {
   "week": "W50",
-  "start_date": "2026-12-03",
-  "end_date": "2026-12-09",
-  "created_at": "2026-12-09T10:03:39.431941+07:00",
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-10",
+  "created_at": "2026-12-10T02:40:07.162999+07:00",
   "previous_week": "W50",
   "stats": {
+    "total_signals": 935,
+    "total_opportunities": 990,
+    "build_ready": 2,
+    "research": 158,
+    "watch": 830
+  },
+  "prev_stats": {
     "total_signals": 934,
     "total_opportunities": 973,
     "build_ready": 2,
     "research": 153,
     "watch": 818
   },
-  "prev_stats": {
-    "total_signals": 934,
-    "total_opportunities": 952,
-    "build_ready": 2,
-    "research": 151,
-    "watch": 799
-  },
   "top_opportunities": [
     {
-      "id": "opp_2026_1206_03a424c4",
-      "title": "nazaa-arch/agritech-aquaculture-iot-copilot",
+      "id": "opp_2026_1130_2fc166c2",
+      "title": "zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture",
       "total": 9,
       "stage": "build_ready",
       "signal_type": [
         "price_shift",
         "tech_cheap"
       ],
-      "summary_vi": "Copilot AI tư vấn kỹ thuật và kiểm soát ao nuôi thủy sản",
-      "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
+      "summary_vi": "Hệ thống tự động hóa quản lý và cho cá ăn thông minh",
+      "url": "https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture"
     },
     {
       "id": "opp_2026_1118_788864f8",
@@ -82,12 +82,12 @@
   ],
   "funding_deals": [
     {
-      "title": "nazaa-arch/agritech-aquaculture-iot-copilot",
+      "title": "zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture",
       "type": "Gọi vốn",
       "amount": "£2.1M",
       "sector": "aquatech",
       "sector_vi": "Thủy sản & Nước",
-      "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
+      "url": "https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture"
     },
     {
       "title": "Aqura raises £2.1 million for AI robot to monitor aquaculture waters",
@@ -192,9 +192,9 @@
   },
   "tech_frequency": {
     "ESP32": {
-      "count": 20,
+      "count": 19,
       "prev_week": 20,
-      "change_pct": 0
+      "change_pct": -5
     },
     "TinyML": {
       "count": 15,
@@ -203,8 +203,8 @@
     },
     "LoRaWAN": {
       "count": 10,
-      "prev_week": 14,
-      "change_pct": -29
+      "prev_week": 10,
+      "change_pct": 0
     },
     "RP2350": {
       "count": 8,
@@ -247,30 +247,30 @@
       "change_pct": 0
     },
     "Humanoid": {
-      "count": 19,
-      "prev_week": 16,
-      "change_pct": 19
+      "count": 17,
+      "prev_week": 19,
+      "change_pct": -11
     },
     "Robotics": {
-      "count": 68,
-      "prev_week": 69,
+      "count": 67,
+      "prev_week": 68,
       "change_pct": -1
     },
     "Sensor": {
       "count": 26,
-      "prev_week": 28,
-      "change_pct": -7
+      "prev_week": 26,
+      "change_pct": 0
     }
   },
   "new_terms": [
     "SaaS",
     "OpenAI",
     "AutoModerator",
+    "BetConstruct",
     "LR2021",
     "ChatGPT",
-    "BetConstruct",
-    "CM5",
-    "GR8_TECH"
+    "GR8_TECH",
+    "GeoCompass"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",
