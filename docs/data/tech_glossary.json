@@ -36,20 +36,6 @@
     "trend": "new",
     "co_occurs_with": {}
   },
-  "LoRaWAN": {
-    "type": "Protocol",
-    "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
-    "mentions_this_week": 15,
-    "mentions_prev_week": 9,
-    "change_pct": 67,
-    "trend": "rising",
-    "co_occurs_with": {
-      "LoRA": 8,
-      "ESP32": 6,
-      "DO (Dissolved Oxygen)": 5,
-      "Raspberry Pi": 1
-    }
-  },
   "TinyML": {
     "type": "AI/ML",
     "description_vi": "Kỹ thuật chạy mô hình máy học trực tiếp trên vi điều khiển không cần điện toán đám mây",
@@ -62,12 +48,35 @@
       "ESP32": 8
     }
   },
+  "LoRaWAN": {
+    "type": "Protocol",
+    "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
+    "mentions_this_week": 14,
+    "mentions_prev_week": 9,
+    "change_pct": 56,
+    "trend": "rising",
+    "co_occurs_with": {
+      "LoRA": 7,
+      "ESP32": 6,
+      "DO (Dissolved Oxygen)": 5,
+      "Raspberry Pi": 1
+    }
+  },
+  "LLM": {
+    "type": "AI/ML",
+    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
+    "mentions_this_week": 14,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "Humanoid": {
     "type": "Robotics",
     "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 15,
+    "mentions_this_week": 14,
     "mentions_prev_week": 7,
-    "change_pct": 114,
+    "change_pct": 100,
     "trend": "rising",
     "co_occurs_with": {
       "ROS2": 5
@@ -86,15 +95,6 @@
       "LoRaWAN": 1,
       "LoRA": 1
     }
-  },
-  "LLM": {
-    "type": "AI/ML",
-    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 12,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
   },
   "Arduino": {
     "type": "Hardware",
@@ -146,18 +146,6 @@
       "Raspberry Pi": 4
     }
   },
-  "LoRA": {
-    "type": "AI/ML",
-    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
-    "mentions_this_week": 8,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "LoRaWAN": 8,
-      "Raspberry Pi": 1
-    }
-  },
   "MQTT": {
     "type": "Protocol",
     "description_vi": "Giao thức truyền tin publish/subscribe nhẹ tối ưu cho mạng IoT băng thông thấp",
@@ -171,6 +159,18 @@
       "Turbidity": 2,
       "Ultrasonic": 2,
       "Arduino": 1
+    }
+  },
+  "LoRA": {
+    "type": "AI/ML",
+    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
+    "mentions_this_week": 7,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "LoRaWAN": 7,
+      "Raspberry Pi": 1
     }
   },
   "NB-IoT": {
@@ -199,15 +199,6 @@
       "Ultrasonic": 2
     }
   },
-  "Matter": {
-    "type": "Protocol",
-    "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
-    "mentions_this_week": 4,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "Ultrasonic": {
     "type": "Sensor",
     "description_vi": "Cảm biến sóng siêu âm đo khoảng cách và mực nước bồn chứa/ao nuôi không tiếp xúc",
@@ -234,6 +225,15 @@
       "RP2350": 4,
       "Raspberry Pi": 3
     }
+  },
+  "Matter": {
+    "type": "Protocol",
+    "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
+    "mentions_this_week": 3,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "Turbidity": {
     "type": "Sensor",
@@ -292,15 +292,6 @@
   "Transformers": {
     "type": "AI/ML",
     "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
-    "mentions_this_week": 2,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "MicroPython": {
-    "type": "Platform",
-    "description_vi": "Bản triển khai ngôn ngữ Python 3 tối giản chạy trực tiếp trên vi điều khiển trần",
     "mentions_this_week": 2,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -417,6 +408,15 @@
       "STM32": 1,
       "NB-IoT": 1
     }
+  },
+  "MicroPython": {
+    "type": "Platform",
+    "description_vi": "Bản triển khai ngôn ngữ Python 3 tối giản chạy trực tiếp trên vi điều khiển trần",
+    "mentions_this_week": 1,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "Docker": {
     "type": "Platform",
