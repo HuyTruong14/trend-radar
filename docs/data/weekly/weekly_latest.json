@@ -1,24 +1,36 @@
 {
   "week": "W50",
-  "start_date": "2026-12-05",
-  "end_date": "2026-12-11",
-  "created_at": "2026-12-11T12:15:54.321895+07:00",
+  "start_date": "2026-12-06",
+  "end_date": "2026-12-12",
+  "created_at": "2026-12-12T05:40:52.076949+07:00",
   "previous_week": "W50",
   "stats": {
+    "total_signals": 932,
+    "total_opportunities": 995,
+    "build_ready": 5,
+    "research": 156,
+    "watch": 834
+  },
+  "prev_stats": {
     "total_signals": 934,
     "total_opportunities": 980,
     "build_ready": 3,
     "research": 155,
     "watch": 822
   },
-  "prev_stats": {
-    "total_signals": 936,
-    "total_opportunities": 990,
-    "build_ready": 2,
-    "research": 157,
-    "watch": 831
-  },
   "top_opportunities": [
+    {
+      "id": "opp_2026_1211_0e7757db",
+      "title": "OmarWaled21/aquaculture-iot-control-suite",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
+      "url": "https://github.com/OmarWaled21/aquaculture-iot-control-suite"
+    },
     {
       "id": "opp_2026_1130_2fc166c2",
       "title": "zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture",
@@ -44,6 +56,18 @@
       "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
     },
     {
+      "id": "opp_2026_1205_06fc8b0d",
+      "title": "rifatmilon/iot-smart-aquaculture-dataset",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
+      "url": "https://github.com/rifatmilon/iot-smart-aquaculture-dataset"
+    },
+    {
       "id": "opp_2026_1118_788864f8",
       "title": "harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT",
       "total": 9,
@@ -54,41 +78,9 @@
       ],
       "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
       "url": "https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT"
-    },
-    {
-      "id": "opp_2026_1209_2b24fd71",
-      "title": "Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Startup Burro gọi $30m phát triển robot nông nghiệp tự hành",
-      "url": "https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background"
-    },
-    {
-      "id": "opp_2026_1130_ff9092d3",
-      "title": "Aqura raises £2.1 million for AI robot to monitor aquaculture waters",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Đổi mới công nghệ và xu hướng thị trường nuôi trồng thủy sản",
-      "url": "https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters"
     }
   ],
   "funding_deals": [
-    {
-      "title": "nazaa-arch/agritech-aquaculture-iot-copilot",
-      "type": "Gọi vốn",
-      "amount": "£2.1M",
-      "sector": "aquatech",
-      "sector_vi": "Thủy sản & Nước",
-      "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
-    },
     {
       "title": "Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’",
       "type": "Gọi vốn",
@@ -120,6 +112,14 @@
       "sector": "hardware",
       "sector_vi": "Phần cứng & IoT",
       "url": "https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/"
+    },
+    {
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "type": "M&A",
+      "amount": "N/A",
+      "sector": "robotics",
+      "sector_vi": "Robotics",
+      "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"
     }
   ],
   "hot_topics": {
@@ -193,8 +193,8 @@
   "tech_frequency": {
     "ESP32": {
       "count": 16,
-      "prev_week": 18,
-      "change_pct": -11
+      "prev_week": 16,
+      "change_pct": 0
     },
     "TinyML": {
       "count": 15,
@@ -232,14 +232,14 @@
       "change_pct": 0
     },
     "Computer Vision": {
-      "count": 1,
+      "count": 3,
       "prev_week": 1,
-      "change_pct": 0
+      "change_pct": 200
     },
     "BLE": {
       "count": 2,
-      "prev_week": 0,
-      "change_pct": 200
+      "prev_week": 2,
+      "change_pct": 0
     },
     "MQTT": {
       "count": 5,
@@ -252,25 +252,25 @@
       "change_pct": 0
     },
     "Robotics": {
-      "count": 67,
-      "prev_week": 64,
-      "change_pct": 5
+      "count": 66,
+      "prev_week": 67,
+      "change_pct": -1
     },
     "Sensor": {
       "count": 24,
-      "prev_week": 26,
-      "change_pct": -8
+      "prev_week": 24,
+      "change_pct": 0
     }
   },
   "new_terms": [
     "SaaS",
     "OpenAI",
-    "GR8_TECH",
     "AutoModerator",
     "LR2021",
-    "LatAm",
+    "GR8_TECH",
+    "DeepMind",
     "ChatGPT",
-    "BRL29"
+    "AgriFood"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",

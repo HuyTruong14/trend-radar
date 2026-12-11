@@ -54,6 +54,19 @@
     "role": "ai"
   },
   {
+    "repo": "earendil-works/pi",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho pi",
+    "role": "platform"
+  },
+  {
     "repo": "paperclipai/paperclip",
     "stars": 540,
     "stars_prev_week": 460,
@@ -63,6 +76,18 @@
       "Edge AI"
     ],
     "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán paperclip",
+    "role": "ai"
+  },
+  {
+    "repo": "invoke-ai/InvokeAI",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "Edge AI"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán InvokeAI",
     "role": "ai"
   },
   {
@@ -92,17 +117,17 @@
     "role": "platform"
   },
   {
-    "repo": "earendil-works/pi",
+    "repo": "langchain-ai/langchain",
     "stars": 540,
     "stars_prev_week": 460,
     "velocity": 80,
     "language": "Python",
     "tags": [
-      "IoT",
-      "Open Source"
+      "Edge AI",
+      "LangChain"
     ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho pi",
-    "role": "platform"
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán langchain",
+    "role": "ai"
   },
   {
     "repo": "tt-a1i/archify",
@@ -130,18 +155,6 @@
     "role": "ai"
   },
   {
-    "repo": "invoke-ai/InvokeAI",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "Edge AI"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán InvokeAI",
-    "role": "ai"
-  },
-  {
     "repo": "ZeroLu/awesome-seedance",
     "stars": 540,
     "stars_prev_week": 460,
@@ -152,32 +165,6 @@
       "Open Source"
     ],
     "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho awesome seedance",
-    "role": "platform"
-  },
-  {
-    "repo": "langchain-ai/langchain",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "Edge AI",
-      "LangChain"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán langchain",
-    "role": "ai"
-  },
-  {
-    "repo": "aqm857886159/Nomi",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho Nomi",
     "role": "platform"
   },
   {
@@ -316,19 +303,6 @@
     "role": "platform"
   },
   {
-    "repo": "harvard-edge/cs249r_book",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho cs249r book",
-    "role": "platform"
-  },
-  {
     "repo": "questdb/questdb",
     "stars": 540,
     "stars_prev_week": 460,
@@ -353,30 +327,6 @@
     ],
     "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho text to cad",
     "role": "platform"
-  },
-  {
-    "repo": "huggingface/lerobot",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "Robotics"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho lerobot",
-    "role": "platform"
-  },
-  {
-    "repo": "commaai/openpilot",
-    "stars": 540,
-    "stars_prev_week": 460,
-    "velocity": 80,
-    "language": "Python",
-    "tags": [
-      "Edge AI"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán openpilot",
-    "role": "ai"
   },
   {
     "repo": "google-deepmind/mujoco",
@@ -404,16 +354,41 @@
     "role": "ai"
   },
   {
-    "repo": "DataTalksClub/production-ai-agents-for-media-generation",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
+    "repo": "huggingface/lerobot",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "Robotics"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho lerobot",
+    "role": "platform"
+  },
+  {
+    "repo": "commaai/openpilot",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
     "language": "Python",
     "tags": [
       "Edge AI"
     ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán production ai agents for media generation",
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán openpilot",
     "role": "ai"
+  },
+  {
+    "repo": "harvard-edge/cs249r_book",
+    "stars": 540,
+    "stars_prev_week": 460,
+    "velocity": 80,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho cs249r book",
+    "role": "platform"
   },
   {
     "repo": "PurpleDoubleD/locally-uncensored",
@@ -427,6 +402,81 @@
     ],
     "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho locally uncensored",
     "role": "platform"
+  },
+  {
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "LLM"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán awesome llm apps",
+    "role": "ai"
+  },
+  {
+    "repo": "browser-use/browser-use",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho browser use",
+    "role": "platform"
+  },
+  {
+    "repo": "YILS-LIN/short-video-factory",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho short video factory",
+    "role": "platform"
+  },
+  {
+    "repo": "Anil-matcha/Open-Generative-AI",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "Edge AI"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán Open Generative AI",
+    "role": "ai"
+  },
+  {
+    "repo": "HKUSTDial/DataMagic",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho DataMagic",
+    "role": "platform"
+  },
+  {
+    "repo": "DataTalksClub/production-ai-agents-for-media-generation",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "Edge AI"
+    ],
+    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán production ai agents for media generation",
+    "role": "ai"
   },
   {
     "repo": "Aseiel/VideoHighlighter",
@@ -455,18 +505,6 @@
     "role": "platform"
   },
   {
-    "repo": "Anil-matcha/Open-Generative-AI",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "Edge AI"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán Open Generative AI",
-    "role": "ai"
-  },
-  {
     "repo": "affaan-m/ECC",
     "stars": 492,
     "stars_prev_week": 419,
@@ -477,19 +515,6 @@
       "Open Source"
     ],
     "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho ECC",
-    "role": "platform"
-  },
-  {
-    "repo": "browser-use/browser-use",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho browser use",
     "role": "platform"
   },
   {
@@ -518,18 +543,6 @@
     "role": "ai"
   },
   {
-    "repo": "Shubhamsaboo/awesome-llm-apps",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "LLM"
-    ],
-    "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán awesome llm apps",
-    "role": "ai"
-  },
-  {
     "repo": "JuliusBrussee/caveman",
     "stars": 492,
     "stars_prev_week": 419,
@@ -540,19 +553,6 @@
       "Open Source"
     ],
     "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho caveman",
-    "role": "platform"
-  },
-  {
-    "repo": "YILS-LIN/short-video-factory",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho short video factory",
     "role": "platform"
   },
   {
@@ -706,6 +706,34 @@
     "role": "platform"
   },
   {
+    "repo": "ZeroOutsider/adaptive-water-sensor",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "C++",
+    "tags": [
+      "Aquaculture",
+      "IoT",
+      "Water Quality"
+    ],
+    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: adaptive water sensor",
+    "role": "hardware"
+  },
+  {
+    "repo": "OmarWaled21/aquaculture-iot-control-suite",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "TypeScript",
+    "tags": [
+      "Aquaculture",
+      "IoT",
+      "Water Quality"
+    ],
+    "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
+    "role": "platform"
+  },
+  {
     "repo": "AyeshaBanoo/SensorAI",
     "stars": 492,
     "stars_prev_week": 419,
@@ -798,20 +826,6 @@
     ],
     "summary_vi": "Hệ thống quan trắc chất lượng nước đa thông số qua IoT",
     "role": "platform"
-  },
-  {
-    "repo": "ZeroOutsider/adaptive-water-sensor",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "C++",
-    "tags": [
-      "Aquaculture",
-      "IoT",
-      "Water Quality"
-    ],
-    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: adaptive water sensor",
-    "role": "hardware"
   },
   {
     "repo": "Sunday-Samuel/AquaGuard-AI",
@@ -922,16 +936,15 @@
     "role": "platform"
   },
   {
-    "repo": "ArduPilot/ardupilot",
+    "repo": "pollen-robotics/microduck",
     "stars": 492,
     "stars_prev_week": 419,
     "velocity": 73,
     "language": "Python",
     "tags": [
-      "IoT",
-      "Open Source"
+      "Robotics"
     ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho ardupilot",
+    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: microduck",
     "role": "platform"
   },
   {
@@ -948,15 +961,29 @@
     "role": "platform"
   },
   {
-    "repo": "pollen-robotics/microduck",
+    "repo": "DLR-RM/stable-baselines3",
     "stars": 492,
     "stars_prev_week": 419,
     "velocity": 73,
     "language": "Python",
     "tags": [
-      "Robotics"
+      "IoT",
+      "Open Source"
     ],
-    "summary_vi": "Ứng dụng mã nguồn mở IoT và AI: microduck",
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho stable baselines3",
+    "role": "platform"
+  },
+  {
+    "repo": "ArduPilot/ardupilot",
+    "stars": 492,
+    "stars_prev_week": 419,
+    "velocity": 73,
+    "language": "Python",
+    "tags": [
+      "IoT",
+      "Open Source"
+    ],
+    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho ardupilot",
     "role": "platform"
   },
   {
@@ -1009,19 +1036,6 @@
     ],
     "summary_vi": "Mô hình AI và thuật toán phân tích dự đoán PythonRobotics",
     "role": "ai"
-  },
-  {
-    "repo": "DLR-RM/stable-baselines3",
-    "stars": 492,
-    "stars_prev_week": 419,
-    "velocity": 73,
-    "language": "Python",
-    "tags": [
-      "IoT",
-      "Open Source"
-    ],
-    "summary_vi": "Giao diện điều khiển và nền tảng quản trị trung tâm cho stable baselines3",
-    "role": "platform"
   },
   {
     "repo": "shivang2006sharma-cmyk/water-quality-sensor-fusion",
