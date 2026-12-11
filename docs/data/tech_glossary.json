@@ -30,11 +30,25 @@
   "Drone": {
     "type": "Robotics",
     "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
-    "mentions_this_week": 17,
+    "mentions_this_week": 16,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {}
+  },
+  "Raspberry Pi": {
+    "type": "Hardware",
+    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
+    "mentions_this_week": 15,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "RP2350": 4,
+      "RP2040": 3,
+      "LoRaWAN": 1,
+      "LoRA": 1
+    }
   },
   "TinyML": {
     "type": "AI/ML",
@@ -62,15 +76,6 @@
       "Raspberry Pi": 1
     }
   },
-  "LLM": {
-    "type": "AI/ML",
-    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 14,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "Humanoid": {
     "type": "Robotics",
     "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
@@ -80,34 +85,6 @@
     "trend": "rising",
     "co_occurs_with": {
       "ROS2": 5
-    }
-  },
-  "Raspberry Pi": {
-    "type": "Hardware",
-    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 13,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "RP2350": 4,
-      "RP2040": 3,
-      "LoRaWAN": 1,
-      "LoRA": 1
-    }
-  },
-  "Arduino": {
-    "type": "Hardware",
-    "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
-    "mentions_this_week": 11,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "ESP32": 1,
-      "MQTT": 1,
-      "Jetson": 1,
-      "ROS2": 1
     }
   },
   "RISC-V": {
@@ -121,6 +98,28 @@
       "BLE": 2
     }
   },
+  "LLM": {
+    "type": "AI/ML",
+    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
+    "mentions_this_week": 11,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
+  "Arduino": {
+    "type": "Hardware",
+    "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
+    "mentions_this_week": 10,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "ESP32": 1,
+      "MQTT": 1,
+      "Jetson": 1
+    }
+  },
   "ROS2": {
     "type": "Platform",
     "description_vi": "Hệ điều hành robot thế hệ 2 có tính phân tán, bảo mật và hỗ trợ thời gian thực",
@@ -130,8 +129,7 @@
     "trend": "stable",
     "co_occurs_with": {
       "Humanoid": 5,
-      "LiDAR": 4,
-      "Arduino": 1
+      "LiDAR": 4
     }
   },
   "RP2350": {
@@ -173,18 +171,6 @@
       "Raspberry Pi": 1
     }
   },
-  "NB-IoT": {
-    "type": "Protocol",
-    "description_vi": "Mạng di động băng hẹp chuẩn 3GPP cho truyền dữ liệu cảm biến ngầm và pin lâu",
-    "mentions_this_week": 6,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "STM32": 1,
-      "Zephyr": 1
-    }
-  },
   "ESP32-S3": {
     "type": "Hardware",
     "description_vi": "Chip ESP32 chuyên xử lý AI tăng tốc vector và giao tiếp camera/màn hình",
@@ -198,6 +184,26 @@
       "Turbidity": 2,
       "Ultrasonic": 2
     }
+  },
+  "BLE": {
+    "type": "Protocol",
+    "description_vi": "Bluetooth năng lượng thấp (Bluetooth Low Energy) kết nối tầm gần tiết kiệm pin",
+    "mentions_this_week": 4,
+    "mentions_prev_week": 1,
+    "change_pct": 300,
+    "trend": "rising",
+    "co_occurs_with": {
+      "RISC-V": 2
+    }
+  },
+  "NB-IoT": {
+    "type": "Protocol",
+    "description_vi": "Mạng di động băng hẹp chuẩn 3GPP cho truyền dữ liệu cảm biến ngầm và pin lâu",
+    "mentions_this_week": 4,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "Ultrasonic": {
     "type": "Sensor",
@@ -260,17 +266,6 @@
       "Ultrasonic": 2
     }
   },
-  "BLE": {
-    "type": "Protocol",
-    "description_vi": "Bluetooth năng lượng thấp (Bluetooth Low Energy) kết nối tầm gần tiết kiệm pin",
-    "mentions_this_week": 2,
-    "mentions_prev_week": 1,
-    "change_pct": 100,
-    "trend": "rising",
-    "co_occurs_with": {
-      "RISC-V": 2
-    }
-  },
   "Modbus": {
     "type": "Protocol",
     "description_vi": "Giao thức truyền thông công nghiệp chuẩn mực nối PLC, cảm biến và thiết bị đo",
@@ -287,15 +282,6 @@
     "mentions_prev_week": 1,
     "change_pct": 100,
     "trend": "rising",
-    "co_occurs_with": {}
-  },
-  "Transformers": {
-    "type": "AI/ML",
-    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
-    "mentions_this_week": 2,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
     "co_occurs_with": {}
   },
   "DO (Dissolved Oxygen)": {
@@ -318,18 +304,6 @@
     "trend": "new",
     "co_occurs_with": {
       "ROS2": 4
-    }
-  },
-  "STM32": {
-    "type": "Hardware",
-    "description_vi": "Dòng vi điều khiển công nghiệp ARM Cortex-M hiệu năng cao từ STMicroelectronics",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 1,
-    "change_pct": 0,
-    "trend": "stable",
-    "co_occurs_with": {
-      "NB-IoT": 1,
-      "Zephyr": 1
     }
   },
   "Jetson": {
@@ -370,9 +344,27 @@
     "trend": "new",
     "co_occurs_with": {}
   },
+  "Zigbee": {
+    "type": "Protocol",
+    "description_vi": "Tiêu chuẩn mạng lưới không dây (mesh) bảo mật cao cho tự động hóa gia đình",
+    "mentions_this_week": 1,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "SLM": {
     "type": "AI/ML",
     "description_vi": "Mô hình ngôn ngữ nhỏ (<7B tham số) tối ưu để chạy offline trên máy tính cá nhân hoặc chip biên",
+    "mentions_this_week": 1,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
+  "Transformers": {
+    "type": "AI/ML",
+    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -391,27 +383,6 @@
   "FreeRTOS": {
     "type": "Platform",
     "description_vi": "Hệ điều hành thời gian thực (RTOS) siêu nhẹ và phổ biến nhất cho vi điều khiển",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "Zephyr": {
-    "type": "Platform",
-    "description_vi": "Hệ điều hành RTOS bảo mật mã nguồn mở của Linux Foundation hỗ trợ đa kiến trúc",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "STM32": 1,
-      "NB-IoT": 1
-    }
-  },
-  "MicroPython": {
-    "type": "Platform",
-    "description_vi": "Bản triển khai ngôn ngữ Python 3 tối giản chạy trực tiếp trên vi điều khiển trần",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -445,13 +416,13 @@
     "trend": "stable",
     "co_occurs_with": {}
   },
-  "Zigbee": {
-    "type": "Protocol",
-    "description_vi": "Tiêu chuẩn mạng lưới không dây (mesh) bảo mật cao cho tự động hóa gia đình",
+  "STM32": {
+    "type": "Hardware",
+    "description_vi": "Dòng vi điều khiển công nghiệp ARM Cortex-M hiệu năng cao từ STMicroelectronics",
     "mentions_this_week": 0,
-    "mentions_prev_week": 0,
-    "change_pct": 0,
-    "trend": "stable",
+    "mentions_prev_week": 1,
+    "change_pct": -100,
+    "trend": "fading",
     "co_occurs_with": {}
   },
   "CAN bus": {
@@ -547,6 +518,24 @@
   "PlatformIO": {
     "type": "Platform",
     "description_vi": "Môi trường phát triển và quản lý thư viện chuyên nghiệp cho lập trình vi điều khiển",
+    "mentions_this_week": 0,
+    "mentions_prev_week": 0,
+    "change_pct": 0,
+    "trend": "stable",
+    "co_occurs_with": {}
+  },
+  "Zephyr": {
+    "type": "Platform",
+    "description_vi": "Hệ điều hành RTOS bảo mật mã nguồn mở của Linux Foundation hỗ trợ đa kiến trúc",
+    "mentions_this_week": 0,
+    "mentions_prev_week": 0,
+    "change_pct": 0,
+    "trend": "stable",
+    "co_occurs_with": {}
+  },
+  "MicroPython": {
+    "type": "Platform",
+    "description_vi": "Bản triển khai ngôn ngữ Python 3 tối giản chạy trực tiếp trên vi điều khiển trần",
     "mentions_this_week": 0,
     "mentions_prev_week": 0,
     "change_pct": 0,

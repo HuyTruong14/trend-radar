@@ -1,22 +1,22 @@
 {
   "week": "W50",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-10",
-  "created_at": "2026-12-10T18:59:53.098996+07:00",
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-11",
+  "created_at": "2026-12-11T12:15:54.321895+07:00",
   "previous_week": "W50",
   "stats": {
+    "total_signals": 934,
+    "total_opportunities": 980,
+    "build_ready": 3,
+    "research": 155,
+    "watch": 822
+  },
+  "prev_stats": {
     "total_signals": 936,
     "total_opportunities": 990,
     "build_ready": 2,
     "research": 157,
     "watch": 831
-  },
-  "prev_stats": {
-    "total_signals": 934,
-    "total_opportunities": 973,
-    "build_ready": 2,
-    "research": 153,
-    "watch": 818
   },
   "top_opportunities": [
     {
@@ -28,8 +28,20 @@
         "price_shift",
         "tech_cheap"
       ],
-      "summary_vi": "Hệ thống tự động hóa quản lý và cho cá ăn thông minh",
+      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
       "url": "https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture"
+    },
+    {
+      "id": "opp_2026_1206_03a424c4",
+      "title": "nazaa-arch/agritech-aquaculture-iot-copilot",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Copilot AI tư vấn kỹ thuật và kiểm soát ao nuôi thủy sản",
+      "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
     },
     {
       "id": "opp_2026_1118_788864f8",
@@ -44,6 +56,18 @@
       "url": "https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT"
     },
     {
+      "id": "opp_2026_1209_2b24fd71",
+      "title": "Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’",
+      "total": 8,
+      "stage": "research",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Startup Burro gọi $30m phát triển robot nông nghiệp tự hành",
+      "url": "https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background"
+    },
+    {
       "id": "opp_2026_1130_ff9092d3",
       "title": "Aqura raises £2.1 million for AI robot to monitor aquaculture waters",
       "total": 8,
@@ -54,40 +78,24 @@
       ],
       "summary_vi": "Đổi mới công nghệ và xu hướng thị trường nuôi trồng thủy sản",
       "url": "https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters"
-    },
-    {
-      "id": "opp_2026_1024_55c0af0b",
-      "title": "How we bootstrapped our hardware IoT gateway to $20k MRR without VC",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway",
-      "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
-    },
-    {
-      "id": "opp_2026_1124_f0fe7f5d",
-      "title": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Cơ hội công nghệ và giải pháp mới: Connected Mining IoT Deployments to Double to",
-      "url": "https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/"
     }
   ],
   "funding_deals": [
     {
-      "title": "zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture",
+      "title": "nazaa-arch/agritech-aquaculture-iot-copilot",
       "type": "Gọi vốn",
       "amount": "£2.1M",
       "sector": "aquatech",
       "sector_vi": "Thủy sản & Nước",
-      "url": "https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture"
+      "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
+    },
+    {
+      "title": "Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’",
+      "type": "Gọi vốn",
+      "amount": "$30M",
+      "sector": "agtech",
+      "sector_vi": "Nông nghiệp",
+      "url": "https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background"
     },
     {
       "title": "Aqura raises £2.1 million for AI robot to monitor aquaculture waters",
@@ -112,14 +120,6 @@
       "sector": "hardware",
       "sector_vi": "Phần cứng & IoT",
       "url": "https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/"
-    },
-    {
-      "title": "AMD acquires robotics simulation developer Robotec.ai",
-      "type": "M&A",
-      "amount": "N/A",
-      "sector": "robotics",
-      "sector_vi": "Robotics",
-      "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"
     }
   ],
   "hot_topics": {
@@ -192,9 +192,9 @@
   },
   "tech_frequency": {
     "ESP32": {
-      "count": 18,
-      "prev_week": 20,
-      "change_pct": -10
+      "count": 16,
+      "prev_week": 18,
+      "change_pct": -11
     },
     "TinyML": {
       "count": 15,
@@ -237,9 +237,9 @@
       "change_pct": 0
     },
     "BLE": {
-      "count": 0,
+      "count": 2,
       "prev_week": 0,
-      "change_pct": 0
+      "change_pct": 200
     },
     "MQTT": {
       "count": 5,
@@ -248,18 +248,18 @@
     },
     "Humanoid": {
       "count": 16,
-      "prev_week": 19,
-      "change_pct": -16
+      "prev_week": 16,
+      "change_pct": 0
     },
     "Robotics": {
-      "count": 64,
-      "prev_week": 68,
-      "change_pct": -6
+      "count": 67,
+      "prev_week": 64,
+      "change_pct": 5
     },
     "Sensor": {
-      "count": 26,
+      "count": 24,
       "prev_week": 26,
-      "change_pct": 0
+      "change_pct": -8
     }
   },
   "new_terms": [
@@ -268,9 +268,9 @@
     "GR8_TECH",
     "AutoModerator",
     "LR2021",
-    "ChatGPT",
     "LatAm",
-    "BeagleBoard"
+    "ChatGPT",
+    "BRL29"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",
