@@ -1,8 +1,8 @@
 # Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W50
 
-**Khoảng thời gian:** 2026-12-06 đến 2026-12-12  
+**Khoảng thời gian:** 2026-12-07 đến 2026-12-13  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-12 19:56 (giờ VN)  
+**Tạo lúc:** 2026-12-13 14:13 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W50) | Tuần này (W50) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 934 | **935** | +1 (+0.1%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 980 | **962** | -18 (-1.8%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 935 | **933** | -2 (-0.2%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 962 | **932** | -30 (-3.1%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 3 | **3** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 155 | **149** | -6 (-3.9%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 822 | **810** | -12 (-1.5%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 149 | **143** | -6 (-4.0%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 810 | **786** | -24 (-3.0%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -25,8 +25,8 @@
 | 1 | [OmarWaled21/aquaculture-iot-control-suite](https://github.com/OmarWaled21/aquaculture-iot-control-suite) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
 | 2 | [zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture](https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Hệ thống tự động hóa quản lý và cho cá ăn thông minh |
 | 3 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 4 | [Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’](https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Startup Burro gọi $30m phát triển robot nông nghiệp tự hành |
-| 5 | [Aqura raises £2.1 million for AI robot to monitor aquaculture waters](https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Đổi mới công nghệ và xu hướng thị trường nuôi trồng thủy sản |
+| 4 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues |
+| 5 | [Reservoir Opens Yuma Robotics Hub With More Than Seven Resident Startups](https://igrownews.com/reservoir-latest-news/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: Reservoir Opens Yuma |
 
 ---
 
@@ -35,10 +35,10 @@
 | Thương vụ / Doanh nghiệp | Hình thức | Giá trị | Ngành chuẩn hóa | Chi tiết định hướng |
 |---|:---:|:---:|---|---|
 | [zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture](https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
+| [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **Gọi vốn** | **$1.8B** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’](https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background) | **Gọi vốn** | **$30M** | Nông nghiệp | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Aqura raises £2.1 million for AI robot to monitor aquaculture waters](https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **Gọi vốn** | **$20K** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
-| [Connected Mining IoT Deployments to Double to 3.1 Million by 2030](https://iotbusinessnews.com/2026/11/24/connected-mining-iot-deployments-to-double-to-3-1-million-by-2030/) | **Xu hướng** | **$3.1M** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 
 ---
 
@@ -74,19 +74,19 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W50) | Tuần trước (W50) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **61** | 67 | `-9%` | ➡️ Ổn định |
-| **Sensor** | **24** | 24 | `0%` | ➡️ Ổn định |
-| **ESP32** | **23** | 16 | `+44%` | 🚀 Tăng mạnh |
+| **Robotics** | **59** | 61 | `-3%` | ➡️ Ổn định |
+| **ESP32** | **23** | 23 | `0%` | ➡️ Ổn định |
+| **Sensor** | **22** | 24 | `-8%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
-| **Humanoid** | **12** | 16 | `-25%` | ➡️ Ổn định |
+| **Humanoid** | **12** | 12 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
 | **LoRaWAN** | **10** | 10 | `0%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
 | **MQTT** | **5** | 5 | `0%` | ➡️ Ổn định |
-| **Computer Vision** | **3** | 1 | `+200%` | 🚀 Tăng mạnh |
-| **BLE** | **2** | 2 | `0%` | ➡️ Ổn định |
+| **Computer Vision** | **3** | 3 | `0%` | ➡️ Ổn định |
+| **BLE** | **1** | 2 | `-50%` | ➡️ Ổn định |
 | **STM32** | **0** | 0 | `0%` | ➡️ Ổn định |
 
 ---
