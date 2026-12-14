@@ -1,24 +1,36 @@
 {
-  "week": "W50",
-  "start_date": "2026-12-07",
-  "end_date": "2026-12-13",
-  "created_at": "2026-12-13T14:13:43.821104+07:00",
+  "week": "W51",
+  "start_date": "2026-12-08",
+  "end_date": "2026-12-14",
+  "created_at": "2026-12-14T09:54:52.668156+07:00",
   "previous_week": "W50",
   "stats": {
+    "total_signals": 923,
+    "total_opportunities": 910,
+    "build_ready": 3,
+    "research": 142,
+    "watch": 765
+  },
+  "prev_stats": {
     "total_signals": 933,
     "total_opportunities": 932,
     "build_ready": 3,
     "research": 143,
     "watch": 786
   },
-  "prev_stats": {
-    "total_signals": 935,
-    "total_opportunities": 962,
-    "build_ready": 3,
-    "research": 149,
-    "watch": 810
-  },
   "top_opportunities": [
+    {
+      "id": "opp_2026_1214_bf198339",
+      "title": "sfc-gh-jasvestis/aws-vietnam-aquaculture-feed",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
+      "url": "https://github.com/sfc-gh-jasvestis/aws-vietnam-aquaculture-feed"
+    },
     {
       "id": "opp_2026_1211_0e7757db",
       "title": "OmarWaled21/aquaculture-iot-control-suite",
@@ -30,18 +42,6 @@
       ],
       "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
       "url": "https://github.com/OmarWaled21/aquaculture-iot-control-suite"
-    },
-    {
-      "id": "opp_2026_1130_2fc166c2",
-      "title": "zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture",
-      "total": 9,
-      "stage": "build_ready",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Hệ thống tự động hóa quản lý và cho cá ăn thông minh",
-      "url": "https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture"
     },
     {
       "id": "opp_2026_1118_788864f8",
@@ -82,12 +82,12 @@
   ],
   "funding_deals": [
     {
-      "title": "zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture",
+      "title": "OmarWaled21/aquaculture-iot-control-suite",
       "type": "Gọi vốn",
       "amount": "£2.1M",
       "sector": "aquatech",
       "sector_vi": "Thủy sản & Nước",
-      "url": "https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture"
+      "url": "https://github.com/OmarWaled21/aquaculture-iot-control-suite"
     },
     {
       "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
@@ -238,8 +238,8 @@
     },
     "BLE": {
       "count": 1,
-      "prev_week": 2,
-      "change_pct": -50
+      "prev_week": 1,
+      "change_pct": 0
     },
     "MQTT": {
       "count": 5,
@@ -253,13 +253,13 @@
     },
     "Robotics": {
       "count": 59,
-      "prev_week": 61,
-      "change_pct": -3
+      "prev_week": 59,
+      "change_pct": 0
     },
     "Sensor": {
       "count": 22,
-      "prev_week": 24,
-      "change_pct": -8
+      "prev_week": 22,
+      "change_pct": 0
     }
   },
   "new_terms": [
@@ -267,10 +267,10 @@
     "OpenAI",
     "AutoModerator",
     "LR2021",
-    "GR8_TECH",
     "ChatGPT",
     "AgriFood",
-    "BeagleBoard"
+    "BeagleBoard",
+    "PocketBeagle"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",

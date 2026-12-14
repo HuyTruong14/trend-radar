@@ -1,20 +1,20 @@
-# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W50
+# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W51
 
-**Khoảng thời gian:** 2026-12-07 đến 2026-12-13  
+**Khoảng thời gian:** 2026-12-08 đến 2026-12-14  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-13 14:13 (giờ VN)  
+**Tạo lúc:** 2026-12-14 09:54 (giờ VN)  
 
 ---
 
-## 1. Tổng quan thị trường (So sánh W50 vs W50)
+## 1. Tổng quan thị trường (So sánh W51 vs W50)
 
-| Chỉ số quan trắc | Tuần trước (W50) | Tuần này (W50) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
+| Chỉ số quan trắc | Tuần trước (W50) | Tuần này (W51) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 935 | **933** | -2 (-0.2%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 962 | **932** | -30 (-3.1%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 933 | **923** | -10 (-1.1%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 932 | **910** | -22 (-2.4%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 3 | **3** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 149 | **143** | -6 (-4.0%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 810 | **786** | -24 (-3.0%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 143 | **142** | -1 (-0.7%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 786 | **765** | -21 (-2.7%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -22,8 +22,8 @@
 
 | # | Tiêu đề dự án / Repo | Điểm | Stage | Loại tín hiệu | Tóm tắt cơ hội (summary_vi) |
 |---|---|:---:|:---:|---|---|
-| 1 | [OmarWaled21/aquaculture-iot-control-suite](https://github.com/OmarWaled21/aquaculture-iot-control-suite) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 2 | [zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture](https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Hệ thống tự động hóa quản lý và cho cá ăn thông minh |
+| 1 | [sfc-gh-jasvestis/aws-vietnam-aquaculture-feed](https://github.com/sfc-gh-jasvestis/aws-vietnam-aquaculture-feed) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
+| 2 | [OmarWaled21/aquaculture-iot-control-suite](https://github.com/OmarWaled21/aquaculture-iot-control-suite) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
 | 3 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
 | 4 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues |
 | 5 | [Reservoir Opens Yuma Robotics Hub With More Than Seven Resident Startups](https://igrownews.com/reservoir-latest-news/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: Reservoir Opens Yuma |
@@ -34,7 +34,7 @@
 
 | Thương vụ / Doanh nghiệp | Hình thức | Giá trị | Ngành chuẩn hóa | Chi tiết định hướng |
 |---|:---:|:---:|---|---|
-| [zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture](https://github.com/zureehanzul/IOT-Based-Smart-Monitoring-and-Feeding-System-for-Aquaculture) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
+| [OmarWaled21/aquaculture-iot-control-suite](https://github.com/OmarWaled21/aquaculture-iot-control-suite) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **Gọi vốn** | **$1.8B** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’](https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background) | **Gọi vốn** | **$30M** | Nông nghiệp | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Aqura raises £2.1 million for AI robot to monitor aquaculture waters](https://thefishsite.com/articles/aqura-raises-2-1-million-for-ai-robot-to-monitor-aquaculture-waters) | **Gọi vốn** | **£2.1M** | Thủy sản & Nước | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
@@ -72,11 +72,11 @@
 
 ## 5. Công Nghệ Được Nhắc Nhiều (Tần suất & Tăng trưởng)
 
-| Công nghệ / Phần cứng | Tần suất tuần này (W50) | Tuần trước (W50) | Tăng trưởng (%) | Đánh giá xu thế |
+| Công nghệ / Phần cứng | Tần suất tuần này (W51) | Tuần trước (W50) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **59** | 61 | `-3%` | ➡️ Ổn định |
+| **Robotics** | **59** | 59 | `0%` | ➡️ Ổn định |
 | **ESP32** | **23** | 23 | `0%` | ➡️ Ổn định |
-| **Sensor** | **22** | 24 | `-8%` | ➡️ Ổn định |
+| **Sensor** | **22** | 22 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
 | **Humanoid** | **12** | 12 | `0%` | ➡️ Ổn định |
@@ -86,7 +86,7 @@
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
 | **MQTT** | **5** | 5 | `0%` | ➡️ Ổn định |
 | **Computer Vision** | **3** | 3 | `0%` | ➡️ Ổn định |
-| **BLE** | **1** | 2 | `-50%` | ➡️ Ổn định |
+| **BLE** | **1** | 1 | `0%` | ➡️ Ổn định |
 | **STM32** | **0** | 0 | `0%` | ➡️ Ổn định |
 
 ---
@@ -97,10 +97,10 @@
 - **`OpenAI`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`GR8_TECH`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`AgriFood`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`BeagleBoard`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`PocketBeagle`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 
