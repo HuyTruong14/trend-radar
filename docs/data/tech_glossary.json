@@ -12,8 +12,7 @@
       "LoRaWAN": 6,
       "ESP32-S3": 4,
       "Turbidity": 3,
-      "Ultrasonic": 2,
-      "Arduino": 1
+      "Ultrasonic": 2
     }
   },
   "Raspberry Pi": {
@@ -44,12 +43,12 @@
   "Drone": {
     "type": "Robotics",
     "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
-    "mentions_this_week": 19,
+    "mentions_this_week": 16,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {
-      "Computer Vision": 2
+      "Computer Vision": 1
     }
   },
   "TinyML": {
@@ -92,7 +91,7 @@
   "LLM": {
     "type": "AI/ML",
     "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 11,
+    "mentions_this_week": 10,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -101,9 +100,9 @@
   "Humanoid": {
     "type": "Robotics",
     "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 11,
+    "mentions_this_week": 10,
     "mentions_prev_week": 7,
-    "change_pct": 57,
+    "change_pct": 43,
     "trend": "rising",
     "co_occurs_with": {
       "ROS2": 5
@@ -136,13 +135,11 @@
   "Arduino": {
     "type": "Hardware",
     "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
-    "mentions_this_week": 8,
+    "mentions_this_week": 7,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {
-      "ESP32": 1,
-      "MQTT": 1,
       "Jetson": 1
     }
   },
@@ -157,8 +154,7 @@
       "ESP32": 15,
       "ESP32-S3": 4,
       "Turbidity": 2,
-      "Ultrasonic": 2,
-      "Arduino": 1
+      "Ultrasonic": 2
     }
   },
   "LoRA": {
@@ -234,6 +230,17 @@
       "Raspberry Pi": 3
     }
   },
+  "Jetson": {
+    "type": "Hardware",
+    "description_vi": "Nền tảng máy tính nhúng tăng tốc GPU của NVIDIA cho AI thị giác và robot",
+    "mentions_this_week": 3,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "Arduino": 1
+    }
+  },
   "Matter": {
     "type": "Protocol",
     "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
@@ -242,17 +249,6 @@
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {}
-  },
-  "Computer Vision": {
-    "type": "AI/ML",
-    "description_vi": "Thị giác máy tính trích xuất thông tin, nhận dạng vật thể và hành vi từ hình ảnh/video",
-    "mentions_this_week": 3,
-    "mentions_prev_week": 1,
-    "change_pct": 200,
-    "trend": "rising",
-    "co_occurs_with": {
-      "Drone": 2
-    }
   },
   "Turbidity": {
     "type": "Sensor",
@@ -288,6 +284,17 @@
     "trend": "new",
     "co_occurs_with": {}
   },
+  "Computer Vision": {
+    "type": "AI/ML",
+    "description_vi": "Thị giác máy tính trích xuất thông tin, nhận dạng vật thể và hành vi từ hình ảnh/video",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 1,
+    "change_pct": 100,
+    "trend": "rising",
+    "co_occurs_with": {
+      "Drone": 1
+    }
+  },
   "Transformers": {
     "type": "AI/ML",
     "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
@@ -306,17 +313,6 @@
     "trend": "new",
     "co_occurs_with": {
       "LoRaWAN": 5
-    }
-  },
-  "Jetson": {
-    "type": "Hardware",
-    "description_vi": "Nền tảng máy tính nhúng tăng tốc GPU của NVIDIA cho AI thị giác và robot",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "Arduino": 1
     }
   },
   "FPGA": {
