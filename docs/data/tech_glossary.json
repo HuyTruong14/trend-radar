@@ -29,7 +29,7 @@
   "Raspberry Pi": {
     "type": "Hardware",
     "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 17,
+    "mentions_this_week": 16,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -77,6 +77,17 @@
       "Raspberry Pi": 1
     }
   },
+  "Humanoid": {
+    "type": "Robotics",
+    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+    "mentions_this_week": 12,
+    "mentions_prev_week": 7,
+    "change_pct": 71,
+    "trend": "rising",
+    "co_occurs_with": {
+      "ROS2": 5
+    }
+  },
   "RISC-V": {
     "type": "Hardware",
     "description_vi": "Kiến trúc tập lệnh (ISA) mở cho phép tự do thiết kế chip không phụ thuộc bản quyền",
@@ -96,17 +107,6 @@
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {}
-  },
-  "Humanoid": {
-    "type": "Robotics",
-    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 10,
-    "mentions_prev_week": 7,
-    "change_pct": 43,
-    "trend": "rising",
-    "co_occurs_with": {
-      "ROS2": 5
-    }
   },
   "ROS2": {
     "type": "Platform",
@@ -203,6 +203,15 @@
       "Ultrasonic": 2
     }
   },
+  "Transformers": {
+    "type": "AI/ML",
+    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
+    "mentions_this_week": 4,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "Ultrasonic": {
     "type": "Sensor",
     "description_vi": "Cảm biến sóng siêu âm đo khoảng cách và mực nước bồn chứa/ao nuôi không tiếp xúc",
@@ -250,15 +259,6 @@
     "trend": "new",
     "co_occurs_with": {}
   },
-  "Transformers": {
-    "type": "AI/ML",
-    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
-    "mentions_this_week": 3,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "Turbidity": {
     "type": "Sensor",
     "description_vi": "Cảm biến quang học đo độ đục của nước để đánh giá chất lượng và phù sa lơ lửng",
@@ -283,6 +283,15 @@
     "co_occurs_with": {
       "Ultrasonic": 2
     }
+  },
+  "FPGA": {
+    "type": "Hardware",
+    "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "Modbus": {
     "type": "Protocol",
@@ -314,15 +323,6 @@
     "co_occurs_with": {
       "LoRaWAN": 5
     }
-  },
-  "FPGA": {
-    "type": "Hardware",
-    "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
   },
   "SLM": {
     "type": "AI/ML",
