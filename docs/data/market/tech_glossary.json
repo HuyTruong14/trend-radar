@@ -15,20 +15,6 @@
       "Ultrasonic": 2
     }
   },
-  "Raspberry Pi": {
-    "type": "Hardware",
-    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 19,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "RP2350": 4,
-      "RP2040": 3,
-      "LoRaWAN": 1,
-      "LoRA": 1
-    }
-  },
   "Edge AI": {
     "type": "AI/ML",
     "description_vi": "Trí tuệ nhân tạo xử lý trực tiếp tại thiết bị biên (on-device) giảm độ trễ và bảo mật",
@@ -38,6 +24,20 @@
     "trend": "rising",
     "co_occurs_with": {
       "TinyML": 9
+    }
+  },
+  "Raspberry Pi": {
+    "type": "Hardware",
+    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
+    "mentions_this_week": 17,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "RP2350": 4,
+      "RP2040": 3,
+      "LoRaWAN": 1,
+      "LoRA": 1
     }
   },
   "Drone": {
@@ -250,6 +250,15 @@
     "trend": "new",
     "co_occurs_with": {}
   },
+  "Transformers": {
+    "type": "AI/ML",
+    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
+    "mentions_this_week": 3,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "Turbidity": {
     "type": "Sensor",
     "description_vi": "Cảm biến quang học đo độ đục của nước để đánh giá chất lượng và phù sa lơ lửng",
@@ -295,15 +304,6 @@
       "Drone": 1
     }
   },
-  "Transformers": {
-    "type": "AI/ML",
-    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
-    "mentions_this_week": 2,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "DO (Dissolved Oxygen)": {
     "type": "Sensor",
     "description_vi": "Cảm biến oxy hòa tan (quang học hoặc galvanic) giám sát mức dưỡng khí trong nước ao",
@@ -318,15 +318,6 @@
   "FPGA": {
     "type": "Hardware",
     "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "Coral": {
-    "type": "Hardware",
-    "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -405,6 +396,15 @@
     "mentions_prev_week": 1,
     "change_pct": -100,
     "trend": "fading",
+    "co_occurs_with": {}
+  },
+  "Coral": {
+    "type": "Hardware",
+    "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
+    "mentions_this_week": 0,
+    "mentions_prev_week": 0,
+    "change_pct": 0,
+    "trend": "stable",
     "co_occurs_with": {}
   },
   "Nordic nRF52": {
