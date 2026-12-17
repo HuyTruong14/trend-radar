@@ -91,7 +91,7 @@
   "LLM": {
     "type": "AI/ML",
     "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 11,
+    "mentions_this_week": 10,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -203,6 +203,15 @@
       "Ultrasonic": 2
     }
   },
+  "Matter": {
+    "type": "Protocol",
+    "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
+    "mentions_this_week": 4,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "Ultrasonic": {
     "type": "Sensor",
     "description_vi": "Cảm biến sóng siêu âm đo khoảng cách và mực nước bồn chứa/ao nuôi không tiếp xúc",
@@ -240,15 +249,6 @@
     "co_occurs_with": {
       "Arduino": 1
     }
-  },
-  "Matter": {
-    "type": "Protocol",
-    "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
-    "mentions_this_week": 3,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
   },
   "Transformers": {
     "type": "AI/ML",
@@ -324,6 +324,17 @@
       "LoRaWAN": 5
     }
   },
+  "LiDAR": {
+    "type": "Sensor",
+    "description_vi": "Cảm biến quét laser đo khoảng cách tạo bản đồ không gian 3D cho xe tự hành và robot",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "ROS2": 4
+    }
+  },
   "SLM": {
     "type": "AI/ML",
     "description_vi": "Mô hình ngôn ngữ nhỏ (<7B tham số) tối ưu để chạy offline trên máy tính cá nhân hoặc chip biên",
@@ -359,17 +370,6 @@
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {}
-  },
-  "LiDAR": {
-    "type": "Sensor",
-    "description_vi": "Cảm biến quét laser đo khoảng cách tạo bản đồ không gian 3D cho xe tự hành và robot",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "ROS2": 4
-    }
   },
   "AMR": {
     "type": "Robotics",
