@@ -1,22 +1,22 @@
 {
   "week": "W51",
-  "start_date": "2026-12-11",
-  "end_date": "2026-12-17",
-  "created_at": "2026-12-17T19:05:57.510303+07:00",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-18",
+  "created_at": "2026-12-18T04:39:11.270401+07:00",
   "previous_week": "W51",
   "stats": {
+    "total_signals": 878,
+    "total_opportunities": 983,
+    "build_ready": 5,
+    "research": 151,
+    "watch": 827
+  },
+  "prev_stats": {
     "total_signals": 913,
     "total_opportunities": 973,
     "build_ready": 2,
     "research": 151,
     "watch": 820
-  },
-  "prev_stats": {
-    "total_signals": 911,
-    "total_opportunities": 944,
-    "build_ready": 2,
-    "research": 147,
-    "watch": 795
   },
   "top_opportunities": [
     {
@@ -32,6 +32,42 @@
       "url": "https://github.com/gatbyte/eztank-smart-aquaculture"
     },
     {
+      "id": "opp_2026_1214_8f301eb4",
+      "title": "yunus-kunduz/esp32-aquaculture-iot",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
+      "url": "https://github.com/yunus-kunduz/esp32-aquaculture-iot"
+    },
+    {
+      "id": "opp_2026_1214_bf198339",
+      "title": "sfc-gh-jasvestis/aws-vietnam-aquaculture-feed",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
+      "url": "https://github.com/sfc-gh-jasvestis/aws-vietnam-aquaculture-feed"
+    },
+    {
+      "id": "opp_2026_1211_0e7757db",
+      "title": "OmarWaled21/aquaculture-iot-control-suite",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
+      "url": "https://github.com/OmarWaled21/aquaculture-iot-control-suite"
+    },
+    {
       "id": "opp_2026_1118_788864f8",
       "title": "harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT",
       "total": 9,
@@ -42,53 +78,9 @@
       ],
       "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
       "url": "https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT"
-    },
-    {
-      "id": "opp_2026_1211_519a44d3",
-      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues",
-      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
-    },
-    {
-      "id": "opp_2026_1024_55c0af0b",
-      "title": "How we bootstrapped our hardware IoT gateway to $20k MRR without VC",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway",
-      "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
-    },
-    {
-      "id": "opp_2026_1209_2b24fd71",
-      "title": "Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Startup Burro gọi $30m phát triển robot nông nghiệp tự hành",
-      "url": "https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background"
     }
   ],
   "funding_deals": [
-    {
-      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
-      "type": "Gọi vốn",
-      "amount": "$1.8B",
-      "sector": "hardware",
-      "sector_vi": "Phần cứng & IoT",
-      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
-    },
     {
       "title": "How we bootstrapped our hardware IoT gateway to $20k MRR without VC",
       "type": "Gọi vốn",
@@ -96,6 +88,14 @@
       "sector": "hardware",
       "sector_vi": "Phần cứng & IoT",
       "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
+    },
+    {
+      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
+      "type": "Gọi vốn",
+      "amount": "$1.8B",
+      "sector": "hardware",
+      "sector_vi": "Phần cứng & IoT",
+      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
     },
     {
       "title": "Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’",
@@ -202,9 +202,9 @@
       "change_pct": 0
     },
     "LoRaWAN": {
-      "count": 10,
+      "count": 8,
       "prev_week": 10,
-      "change_pct": 0
+      "change_pct": -20
     },
     "RP2350": {
       "count": 8,
@@ -237,9 +237,9 @@
       "change_pct": 0
     },
     "BLE": {
-      "count": 4,
+      "count": 2,
       "prev_week": 4,
-      "change_pct": 0
+      "change_pct": -50
     },
     "MQTT": {
       "count": 4,
@@ -247,14 +247,14 @@
       "change_pct": 0
     },
     "Humanoid": {
-      "count": 11,
-      "prev_week": 9,
-      "change_pct": 22
+      "count": 9,
+      "prev_week": 11,
+      "change_pct": -18
     },
     "Robotics": {
-      "count": 60,
-      "prev_week": 48,
-      "change_pct": 25
+      "count": 49,
+      "prev_week": 60,
+      "change_pct": -18
     },
     "Sensor": {
       "count": 21,
@@ -267,10 +267,10 @@
     "OpenAI",
     "AutoModerator",
     "LR2021",
+    "DeepMind",
     "ChatGPT",
     "StrictlyVC",
-    "WrathFire",
-    "AgriFood"
+    "WrathFire"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",
