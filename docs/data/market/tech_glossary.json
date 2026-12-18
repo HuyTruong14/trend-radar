@@ -26,6 +26,17 @@
       "TinyML": 9
     }
   },
+  "Drone": {
+    "type": "Robotics",
+    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
+    "mentions_this_week": 18,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "Computer Vision": 1
+    }
+  },
   "Raspberry Pi": {
     "type": "Hardware",
     "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
@@ -40,15 +51,18 @@
       "LoRA": 1
     }
   },
-  "Drone": {
-    "type": "Robotics",
-    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
-    "mentions_this_week": 16,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
+  "LoRaWAN": {
+    "type": "Protocol",
+    "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
+    "mentions_this_week": 15,
+    "mentions_prev_week": 9,
+    "change_pct": 67,
+    "trend": "rising",
     "co_occurs_with": {
-      "Computer Vision": 1
+      "LoRA": 8,
+      "ESP32": 6,
+      "DO (Dissolved Oxygen)": 5,
+      "Raspberry Pi": 1
     }
   },
   "TinyML": {
@@ -61,20 +75,6 @@
     "co_occurs_with": {
       "Edge AI": 9,
       "ESP32": 8
-    }
-  },
-  "LoRaWAN": {
-    "type": "Protocol",
-    "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
-    "mentions_this_week": 14,
-    "mentions_prev_week": 9,
-    "change_pct": 56,
-    "trend": "rising",
-    "co_occurs_with": {
-      "LoRA": 7,
-      "ESP32": 6,
-      "DO (Dissolved Oxygen)": 5,
-      "Raspberry Pi": 1
     }
   },
   "RISC-V": {
@@ -143,6 +143,18 @@
       "Raspberry Pi": 4
     }
   },
+  "LoRA": {
+    "type": "AI/ML",
+    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
+    "mentions_this_week": 8,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "LoRaWAN": 8,
+      "Raspberry Pi": 1
+    }
+  },
   "MQTT": {
     "type": "Protocol",
     "description_vi": "Giao thức truyền tin publish/subscribe nhẹ tối ưu cho mạng IoT băng thông thấp",
@@ -155,18 +167,6 @@
       "ESP32-S3": 4,
       "Turbidity": 2,
       "Ultrasonic": 2
-    }
-  },
-  "LoRA": {
-    "type": "AI/ML",
-    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
-    "mentions_this_week": 7,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "LoRaWAN": 7,
-      "Raspberry Pi": 1
     }
   },
   "NB-IoT": {
@@ -315,15 +315,6 @@
       "LoRaWAN": 5
     }
   },
-  "FPGA": {
-    "type": "Hardware",
-    "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "LangChain": {
     "type": "AI/ML",
     "description_vi": "Framework kết nối LLM với cơ sở dữ liệu ngoài, công cụ thực thi và chuỗi tác vụ AI",
@@ -387,6 +378,15 @@
     "mentions_prev_week": 1,
     "change_pct": -100,
     "trend": "fading",
+    "co_occurs_with": {}
+  },
+  "FPGA": {
+    "type": "Hardware",
+    "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
+    "mentions_this_week": 0,
+    "mentions_prev_week": 0,
+    "change_pct": 0,
+    "trend": "stable",
     "co_occurs_with": {}
   },
   "Coral": {
