@@ -2,7 +2,7 @@
 
 **Khoảng thời gian:** 2026-12-13 đến 2026-12-19  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-19 10:04 (giờ VN)  
+**Tạo lúc:** 2026-12-19 18:15 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W51) | Tuần này (W51) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 911 | **882** | -29 (-3.2%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng tín hiệu đầu vào** | 911 | **939** | +28 (+3.1%) | Nguồn dữ liệu mở rộng đều đặn |
 | **Tổng số cơ hội lọc được** | 982 | **963** | -19 (-1.9%) | Chất lượng cơ hội ổn định |
-| 🔴 **Build-ready (9/9)** | 2 | **4** | +2 (+100.0%) | Đúng ngách IoT & cảm biến nước |
+| 🔴 **Build-ready (9/9)** | 2 | **1** | -1 (-50.0%) | Đúng ngách IoT & cảm biến nước |
 | 🟡 **Research (7–8/9)** | 148 | **143** | -5 (-3.4%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 832 | **816** | -16 (-1.9%) | Dòng tín hiệu thị trường rộng |
+| ⚪ **Watch (4–6/9)** | 832 | **819** | -13 (-1.6%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -22,11 +22,11 @@
 
 | # | Tiêu đề dự án / Repo | Điểm | Stage | Loại tín hiệu | Tóm tắt cơ hội (summary_vi) |
 |---|---|:---:|:---:|---|---|
-| 1 | [gatbyte/eztank-smart-aquaculture](https://github.com/gatbyte/eztank-smart-aquaculture) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 2 | [yunus-kunduz/esp32-aquaculture-iot](https://github.com/yunus-kunduz/esp32-aquaculture-iot) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 3 | [sfc-gh-jasvestis/aws-vietnam-aquaculture-feed](https://github.com/sfc-gh-jasvestis/aws-vietnam-aquaculture-feed) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 4 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 5 | [The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: The best of times, th |
+| 1 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
+| 2 | [The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: The best of times, th |
+| 3 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues |
+| 4 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway |
+| 5 | [Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’](https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Startup Burro gọi $30m phát triển robot nông nghiệp tự hành |
 
 ---
 
@@ -94,13 +94,13 @@
 ## 6. Thuật Ngữ Mới Xuất Hiện Trong Tuần
 
 - **`SaaS`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`OpenAI`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`DeepMind`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`OpenAI`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`AgriFood`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`StrictlyVC`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`BeagleBoard`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 
