@@ -2,7 +2,7 @@
 
 **Khoảng thời gian:** 2026-12-15 đến 2026-12-21  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-21 00:40 (giờ VN)  
+**Tạo lúc:** 2026-12-21 03:56 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W51) | Tuần này (W52) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 937 | **936** | -1 (-0.1%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 952 | **952** | 0 (0.0%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 937 | **937** | 0 (0.0%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 952 | **953** | +1 (+0.1%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 1 | **1** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
 | 🟡 **Research (7–8/9)** | 144 | **144** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 807 | **807** | 0 (0.0%) | Dòng tín hiệu thị trường rộng |
+| ⚪ **Watch (4–6/9)** | 807 | **808** | +1 (+0.1%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
