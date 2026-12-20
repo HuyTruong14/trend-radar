@@ -1,20 +1,20 @@
-# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W51
+# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W52
 
-**Khoảng thời gian:** 2026-12-14 đến 2026-12-20  
+**Khoảng thời gian:** 2026-12-15 đến 2026-12-21  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-20 23:31 (giờ VN)  
+**Tạo lúc:** 2026-12-21 00:40 (giờ VN)  
 
 ---
 
-## 1. Tổng quan thị trường (So sánh W51 vs W51)
+## 1. Tổng quan thị trường (So sánh W52 vs W51)
 
-| Chỉ số quan trắc | Tuần trước (W51) | Tuần này (W51) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
+| Chỉ số quan trắc | Tuần trước (W51) | Tuần này (W52) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 939 | **937** | -2 (-0.2%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 966 | **952** | -14 (-1.4%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 937 | **936** | -1 (-0.1%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 952 | **952** | 0 (0.0%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 1 | **1** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 143 | **144** | +1 (+0.7%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 822 | **807** | -15 (-1.8%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 144 | **144** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 807 | **807** | 0 (0.0%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -72,7 +72,7 @@
 
 ## 5. Công Nghệ Được Nhắc Nhiều (Tần suất & Tăng trưởng)
 
-| Công nghệ / Phần cứng | Tần suất tuần này (W51) | Tuần trước (W51) | Tăng trưởng (%) | Đánh giá xu thế |
+| Công nghệ / Phần cứng | Tần suất tuần này (W52) | Tuần trước (W51) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
 | **Robotics** | **64** | 64 | `0%` | ➡️ Ổn định |
 | **Sensor** | **34** | 34 | `0%` | ➡️ Ổn định |
