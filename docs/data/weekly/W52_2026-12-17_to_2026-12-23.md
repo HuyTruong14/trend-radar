@@ -2,7 +2,7 @@
 
 **Khoảng thời gian:** 2026-12-17 đến 2026-12-23  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-23 05:39 (giờ VN)  
+**Tạo lúc:** 2026-12-23 10:59 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W52) | Tuần này (W52) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 911 | **913** | +2 (+0.2%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 956 | **962** | +6 (+0.6%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 911 | **915** | +4 (+0.4%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 956 | **963** | +7 (+0.7%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 4 | **1** | -3 (-75.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 144 | **145** | +1 (+0.7%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 808 | **816** | +8 (+1.0%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 144 | **143** | -1 (-0.7%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 808 | **819** | +11 (+1.4%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -37,8 +37,8 @@
 | [Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows](https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows) | **Gọi vốn** | **$251M** | Nông nghiệp | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **Gọi vốn** | **$1.8B** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **Gọi vốn** | **$20K** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
-| [Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’](https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background) | **Gọi vốn** | **$30M** | Nông nghiệp | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Black Forest Labs acquires mimic robotics](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/) | **M&A** | **N/A** | Robotics | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
+| [Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/) | **Gọi vốn** | **$183M** | Robotics | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 
 ---
 
@@ -74,13 +74,13 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W52) | Tuần trước (W52) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **49** | 48 | `+2%` | 📈 Tăng nhẹ |
+| **Robotics** | **48** | 48 | `0%` | ➡️ Ổn định |
 | **Sensor** | **22** | 22 | `0%` | ➡️ Ổn định |
 | **ESP32** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
-| **Humanoid** | **12** | 12 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
+| **Humanoid** | **10** | 12 | `-17%` | ➡️ Ổn định |
 | **LoRaWAN** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
@@ -98,9 +98,9 @@
 - **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`LatAm`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`DraftKings`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`RegTech`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`StrictlyVC`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`BeagleBoard`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 

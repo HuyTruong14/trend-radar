@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:39:24.498275+00:00",
+  "updated": "2026-12-23T03:59:50.978482+00:00",
   "week": "W51",
   "positions": [
     {
@@ -765,8 +765,8 @@
           "trend": "rising",
           "evidence": "Các giải pháp AIOps (Datadog Bits AI, Dynatrace) tự gom cụm root-cause từ log",
           "description_vi": "Phân tích log, metrics CPU/RAM và kích hoạt cảnh báo thông minh",
-          "demand_mentions": 12,
-          "growth_pct": 24,
+          "demand_mentions": 17,
+          "growth_pct": 30,
           "related_positions": [
             "DevOps / SRE Engineer"
           ],
@@ -785,7 +785,13 @@
               "url": "https://prometheus.io"
             }
           ],
-          "related_signals": []
+          "related_signals": [
+            {
+              "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+              "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+              "date": "4h"
+            }
+          ]
         },
         {
           "name": "Ứng cứu sự cố hạ tầng khẩn cấp (Incident Response)",
