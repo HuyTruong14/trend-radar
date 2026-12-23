@@ -29,12 +29,12 @@
   "LoRaWAN": {
     "type": "Protocol",
     "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
-    "mentions_this_week": 17,
+    "mentions_this_week": 16,
     "mentions_prev_week": 9,
-    "change_pct": 89,
+    "change_pct": 78,
     "trend": "rising",
     "co_occurs_with": {
-      "LoRA": 10,
+      "LoRA": 9,
       "ESP32": 6,
       "DO (Dissolved Oxygen)": 5,
       "Raspberry Pi": 1
@@ -97,16 +97,15 @@
     "trend": "new",
     "co_occurs_with": {}
   },
-  "LoRA": {
-    "type": "AI/ML",
-    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
+  "Arduino": {
+    "type": "Hardware",
+    "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
     "mentions_this_week": 10,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {
-      "LoRaWAN": 10,
-      "Raspberry Pi": 1
+      "Jetson": 1
     }
   },
   "Humanoid": {
@@ -118,6 +117,18 @@
     "trend": "rising",
     "co_occurs_with": {
       "ROS2": 5
+    }
+  },
+  "LoRA": {
+    "type": "AI/ML",
+    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
+    "mentions_this_week": 9,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "LoRaWAN": 9,
+      "Raspberry Pi": 1
     }
   },
   "ROS2": {
@@ -142,17 +153,6 @@
     "co_occurs_with": {
       "RP2040": 4,
       "Raspberry Pi": 4
-    }
-  },
-  "Arduino": {
-    "type": "Hardware",
-    "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
-    "mentions_this_week": 8,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "Jetson": 1
     }
   },
   "MQTT": {

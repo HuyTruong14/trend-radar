@@ -1,8 +1,8 @@
 # Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W52
 
-**Khoảng thời gian:** 2026-12-17 đến 2026-12-23  
+**Khoảng thời gian:** 2026-12-18 đến 2026-12-24  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-23 19:53 (giờ VN)  
+**Tạo lúc:** 2026-12-24 05:26 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W52) | Tuần này (W52) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 911 | **917** | +6 (+0.7%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 956 | **971** | +15 (+1.6%) | Chất lượng cơ hội ổn định |
-| 🔴 **Build-ready (9/9)** | 4 | **1** | -3 (-75.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 144 | **144** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 808 | **826** | +18 (+2.2%) | Dòng tín hiệu thị trường rộng |
+| **Tổng tín hiệu đầu vào** | 917 | **900** | -17 (-1.9%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 971 | **977** | +6 (+0.6%) | Chất lượng cơ hội ổn định |
+| 🔴 **Build-ready (9/9)** | 1 | **1** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
+| 🟡 **Research (7–8/9)** | 144 | **145** | +1 (+0.7%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 826 | **831** | +5 (+0.6%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -74,13 +74,13 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W52) | Tuần trước (W52) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **47** | 48 | `-2%` | ➡️ Ổn định |
+| **Robotics** | **50** | 47 | `+6%` | 📈 Tăng nhẹ |
 | **Sensor** | **22** | 22 | `0%` | ➡️ Ổn định |
-| **ESP32** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
+| **ESP32** | **18** | 19 | `-5%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
-| **Humanoid** | **10** | 12 | `-17%` | ➡️ Ổn định |
+| **Humanoid** | **10** | 10 | `0%` | ➡️ Ổn định |
 | **LoRaWAN** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
