@@ -1,22 +1,22 @@
 {
   "week": "W52",
-  "start_date": "2026-12-18",
-  "end_date": "2026-12-24",
-  "created_at": "2026-12-24T19:58:29.892978+07:00",
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-25",
+  "created_at": "2026-12-25T05:22:01.474753+07:00",
   "previous_week": "W52",
   "stats": {
+    "total_signals": 914,
+    "total_opportunities": 964,
+    "build_ready": 1,
+    "research": 142,
+    "watch": 821
+  },
+  "prev_stats": {
     "total_signals": 916,
     "total_opportunities": 961,
     "build_ready": 1,
     "research": 142,
     "watch": 818
-  },
-  "prev_stats": {
-    "total_signals": 917,
-    "total_opportunities": 971,
-    "build_ready": 1,
-    "research": 144,
-    "watch": 826
   },
   "top_opportunities": [
     {
@@ -44,18 +44,6 @@
       "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows"
     },
     {
-      "id": "opp_2026_1211_519a44d3",
-      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues",
-      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
-    },
-    {
       "id": "opp_2026_1024_55c0af0b",
       "title": "How we bootstrapped our hardware IoT gateway to $20k MRR without VC",
       "total": 8,
@@ -66,6 +54,18 @@
       ],
       "summary_vi": "Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway",
       "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
+    },
+    {
+      "id": "opp_2026_1211_519a44d3",
+      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
+      "total": 8,
+      "stage": "research",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues",
+      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
     },
     {
       "id": "opp_2026_1217_1c08b8d6",
@@ -90,20 +90,20 @@
       "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows"
     },
     {
-      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
-      "type": "Gọi vốn",
-      "amount": "$1.8B",
-      "sector": "hardware",
-      "sector_vi": "Phần cứng & IoT",
-      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
-    },
-    {
       "title": "How we bootstrapped our hardware IoT gateway to $20k MRR without VC",
       "type": "Gọi vốn",
       "amount": "$20K",
       "sector": "hardware",
       "sector_vi": "Phần cứng & IoT",
       "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
+    },
+    {
+      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
+      "type": "Gọi vốn",
+      "amount": "$1.8B",
+      "sector": "hardware",
+      "sector_vi": "Phần cứng & IoT",
+      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
     },
     {
       "title": "Black Forest Labs acquires mimic robotics",
@@ -193,8 +193,8 @@
   "tech_frequency": {
     "ESP32": {
       "count": 17,
-      "prev_week": 19,
-      "change_pct": -11
+      "prev_week": 17,
+      "change_pct": 0
     },
     "TinyML": {
       "count": 15,
@@ -247,14 +247,14 @@
       "change_pct": 0
     },
     "Humanoid": {
-      "count": 10,
+      "count": 12,
       "prev_week": 10,
-      "change_pct": 0
+      "change_pct": 20
     },
     "Robotics": {
-      "count": 49,
-      "prev_week": 47,
-      "change_pct": 4
+      "count": 48,
+      "prev_week": 49,
+      "change_pct": -2
     },
     "Sensor": {
       "count": 22,

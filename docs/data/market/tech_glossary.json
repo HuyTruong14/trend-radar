@@ -77,6 +77,17 @@
       "LoRA": 1
     }
   },
+  "Humanoid": {
+    "type": "Robotics",
+    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+    "mentions_this_week": 12,
+    "mentions_prev_week": 7,
+    "change_pct": 71,
+    "trend": "rising",
+    "co_occurs_with": {
+      "ROS2": 5
+    }
+  },
   "RISC-V": {
     "type": "Hardware",
     "description_vi": "Kiến trúc tập lệnh (ISA) mở cho phép tự do thiết kế chip không phụ thuộc bản quyền",
@@ -118,17 +129,6 @@
     "co_occurs_with": {
       "LoRaWAN": 9,
       "Raspberry Pi": 1
-    }
-  },
-  "Humanoid": {
-    "type": "Robotics",
-    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 10,
-    "mentions_prev_week": 7,
-    "change_pct": 43,
-    "trend": "rising",
-    "co_occurs_with": {
-      "ROS2": 5
     }
   },
   "ROS2": {
@@ -315,6 +315,15 @@
       "LoRaWAN": 5
     }
   },
+  "Coral": {
+    "type": "Hardware",
+    "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
+    "mentions_this_week": 1,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "LangChain": {
     "type": "AI/ML",
     "description_vi": "Framework kết nối LLM với cơ sở dữ liệu ngoài, công cụ thực thi và chuỗi tác vụ AI",
@@ -392,15 +401,6 @@
   "FPGA": {
     "type": "Hardware",
     "description_vi": "Mạch logic khả trình có độ trễ cực thấp cho xử lý tín hiệu và tăng tốc phần cứng",
-    "mentions_this_week": 0,
-    "mentions_prev_week": 0,
-    "change_pct": 0,
-    "trend": "stable",
-    "co_occurs_with": {}
-  },
-  "Coral": {
-    "type": "Hardware",
-    "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
     "mentions_this_week": 0,
     "mentions_prev_week": 0,
     "change_pct": 0,
