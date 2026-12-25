@@ -52,15 +52,15 @@
       "ESP32": 8
     }
   },
-  "Humanoid": {
+  "Drone": {
     "type": "Robotics",
-    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
     "mentions_this_week": 15,
-    "mentions_prev_week": 7,
-    "change_pct": 114,
-    "trend": "rising",
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
     "co_occurs_with": {
-      "ROS2": 5
+      "Computer Vision": 1
     }
   },
   "Raspberry Pi": {
@@ -84,17 +84,19 @@
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
-    "co_occurs_with": {}
-  },
-  "Drone": {
-    "type": "Robotics",
-    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
-    "mentions_this_week": 14,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
     "co_occurs_with": {
-      "Computer Vision": 1
+      "Transformers": 1
+    }
+  },
+  "Humanoid": {
+    "type": "Robotics",
+    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+    "mentions_this_week": 13,
+    "mentions_prev_week": 7,
+    "change_pct": 86,
+    "trend": "rising",
+    "co_occurs_with": {
+      "ROS2": 5
     }
   },
   "RISC-V": {
@@ -189,6 +191,17 @@
     "trend": "new",
     "co_occurs_with": {}
   },
+  "Transformers": {
+    "type": "AI/ML",
+    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
+    "mentions_this_week": 5,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "LLM": 1
+    }
+  },
   "ESP32-S3": {
     "type": "Hardware",
     "description_vi": "Chip ESP32 chuyên xử lý AI tăng tốc vector và giao tiếp camera/màn hình",
@@ -232,15 +245,6 @@
   "Matter": {
     "type": "Protocol",
     "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
-    "mentions_this_week": 3,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "Transformers": {
-    "type": "AI/ML",
-    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
     "mentions_this_week": 3,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -304,6 +308,15 @@
       "Drone": 1
     }
   },
+  "LangChain": {
+    "type": "AI/ML",
+    "description_vi": "Framework kết nối LLM với cơ sở dữ liệu ngoài, công cụ thực thi và chuỗi tác vụ AI",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "DO (Dissolved Oxygen)": {
     "type": "Sensor",
     "description_vi": "Cảm biến oxy hòa tan (quang học hoặc galvanic) giám sát mức dưỡng khí trong nước ao",
@@ -318,15 +331,6 @@
   "Coral": {
     "type": "Hardware",
     "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "LangChain": {
-    "type": "AI/ML",
-    "description_vi": "Framework kết nối LLM với cơ sở dữ liệu ngoài, công cụ thực thi và chuỗi tác vụ AI",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,
