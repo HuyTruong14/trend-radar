@@ -52,15 +52,15 @@
       "ESP32": 8
     }
   },
-  "Drone": {
+  "Humanoid": {
     "type": "Robotics",
-    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
+    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
     "mentions_this_week": 15,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
+    "mentions_prev_week": 7,
+    "change_pct": 114,
+    "trend": "rising",
     "co_occurs_with": {
-      "Computer Vision": 1
+      "ROS2": 5
     }
   },
   "Raspberry Pi": {
@@ -77,15 +77,24 @@
       "LoRA": 1
     }
   },
-  "Humanoid": {
+  "LLM": {
+    "type": "AI/ML",
+    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
+    "mentions_this_week": 14,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
+  "Drone": {
     "type": "Robotics",
-    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 12,
-    "mentions_prev_week": 7,
-    "change_pct": 71,
-    "trend": "rising",
+    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
+    "mentions_this_week": 14,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
     "co_occurs_with": {
-      "ROS2": 5
+      "Computer Vision": 1
     }
   },
   "RISC-V": {
@@ -98,15 +107,6 @@
     "co_occurs_with": {
       "BLE": 2
     }
-  },
-  "LLM": {
-    "type": "AI/ML",
-    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 11,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
   },
   "Arduino": {
     "type": "Hardware",
@@ -122,7 +122,7 @@
   "LoRA": {
     "type": "AI/ML",
     "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
-    "mentions_this_week": 10,
+    "mentions_this_week": 9,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
