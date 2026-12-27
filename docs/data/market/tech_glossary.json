@@ -29,15 +29,14 @@
   "LoRaWAN": {
     "type": "Protocol",
     "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
-    "mentions_this_week": 16,
+    "mentions_this_week": 15,
     "mentions_prev_week": 9,
-    "change_pct": 78,
+    "change_pct": 67,
     "trend": "rising",
     "co_occurs_with": {
-      "LoRA": 9,
+      "LoRA": 8,
       "ESP32": 6,
-      "DO (Dissolved Oxygen)": 5,
-      "Raspberry Pi": 1
+      "DO (Dissolved Oxygen)": 5
     }
   },
   "TinyML": {
@@ -52,20 +51,6 @@
       "ESP32": 8
     }
   },
-  "Raspberry Pi": {
-    "type": "Hardware",
-    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 14,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "RP2350": 4,
-      "RP2040": 2,
-      "LoRaWAN": 1,
-      "LoRA": 1
-    }
-  },
   "Drone": {
     "type": "Robotics",
     "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
@@ -77,15 +62,16 @@
       "Computer Vision": 1
     }
   },
-  "Humanoid": {
-    "type": "Robotics",
-    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+  "Raspberry Pi": {
+    "type": "Hardware",
+    "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
     "mentions_this_week": 13,
-    "mentions_prev_week": 7,
-    "change_pct": 86,
-    "trend": "rising",
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
     "co_occurs_with": {
-      "ROS2": 5
+      "RP2350": 4,
+      "RP2040": 2
     }
   },
   "LLM": {
@@ -99,6 +85,17 @@
       "Transformers": 1
     }
   },
+  "Humanoid": {
+    "type": "Robotics",
+    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+    "mentions_this_week": 12,
+    "mentions_prev_week": 7,
+    "change_pct": 71,
+    "trend": "rising",
+    "co_occurs_with": {
+      "ROS2": 5
+    }
+  },
   "RISC-V": {
     "type": "Hardware",
     "description_vi": "Kiến trúc tập lệnh (ISA) mở cho phép tự do thiết kế chip không phụ thuộc bản quyền",
@@ -108,18 +105,6 @@
     "trend": "rising",
     "co_occurs_with": {
       "BLE": 2
-    }
-  },
-  "LoRA": {
-    "type": "AI/ML",
-    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
-    "mentions_this_week": 9,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "LoRaWAN": 9,
-      "Raspberry Pi": 1
     }
   },
   "ROS2": {
@@ -154,6 +139,17 @@
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {}
+  },
+  "LoRA": {
+    "type": "AI/ML",
+    "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
+    "mentions_this_week": 8,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "LoRaWAN": 8
+    }
   },
   "MQTT": {
     "type": "Protocol",
