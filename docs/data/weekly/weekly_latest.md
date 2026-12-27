@@ -1,20 +1,20 @@
-# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W52
+# Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W53
 
-**Khoảng thời gian:** 2026-12-21 đến 2026-12-27  
+**Khoảng thời gian:** 2026-12-22 đến 2026-12-28  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-27 19:22 (giờ VN)  
+**Tạo lúc:** 2026-12-28 01:26 (giờ VN)  
 
 ---
 
-## 1. Tổng quan thị trường (So sánh W52 vs W52)
+## 1. Tổng quan thị trường (So sánh W53 vs W52)
 
-| Chỉ số quan trắc | Tuần trước (W52) | Tuần này (W52) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
+| Chỉ số quan trắc | Tuần trước (W52) | Tuần này (W53) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 901 | **883** | -18 (-2.0%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 927 | **907** | -20 (-2.2%) | Chất lượng cơ hội ổn định |
-| 🔴 **Build-ready (9/9)** | 1 | **4** | +3 (+300.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 134 | **131** | -3 (-2.2%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 792 | **772** | -20 (-2.5%) | Dòng tín hiệu thị trường rộng |
+| **Tổng tín hiệu đầu vào** | 883 | **907** | +24 (+2.7%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 907 | **906** | -1 (-0.1%) | Chất lượng cơ hội ổn định |
+| 🔴 **Build-ready (9/9)** | 4 | **4** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
+| 🟡 **Research (7–8/9)** | 131 | **131** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 772 | **771** | -1 (-0.1%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -72,20 +72,20 @@
 
 ## 5. Công Nghệ Được Nhắc Nhiều (Tần suất & Tăng trưởng)
 
-| Công nghệ / Phần cứng | Tần suất tuần này (W52) | Tuần trước (W52) | Tăng trưởng (%) | Đánh giá xu thế |
+| Công nghệ / Phần cứng | Tần suất tuần này (W53) | Tuần trước (W52) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **44** | 43 | `+2%` | 📈 Tăng nhẹ |
+| **Robotics** | **43** | 44 | `-2%` | ➡️ Ổn định |
 | **Sensor** | **20** | 20 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
-| **ESP32** | **16** | 17 | `-6%` | ➡️ Ổn định |
+| **ESP32** | **16** | 16 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
-| **LoRaWAN** | **14** | 9 | `+56%` | 🚀 Tăng mạnh |
-| **Humanoid** | **12** | 13 | `-8%` | ➡️ Ổn định |
+| **Humanoid** | **12** | 12 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
+| **LoRaWAN** | **9** | 14 | `-36%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
+| **BLE** | **4** | 2 | `+100%` | 🚀 Tăng mạnh |
 | **MQTT** | **4** | 4 | `0%` | ➡️ Ổn định |
-| **BLE** | **2** | 4 | `-50%` | ➡️ Ổn định |
 | **Computer Vision** | **1** | 1 | `0%` | ➡️ Ổn định |
 | **STM32** | **0** | 0 | `0%` | ➡️ Ổn định |
 

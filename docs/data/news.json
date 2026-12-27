@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:21:56.503878+00:00",
+  "updated": "2026-12-27T18:26:13.913639+00:00",
   "topics": {
     "AI/Tech": {
       "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>Scaling limits in multi-modal LLM reasoning and synthetic data generation</strong> (Score 51) — <em>Researchers discuss whether pre-training scaling laws are plateauing and the emergence of test-time compute reinforcement learning.</em>.<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>Running 70B quantized LLM on consumer GPUs with 4-bit KV cache and vLLM</strong> (Score 51): Community benchmark of sub-4-bit quantization, context window scaling, and local inference throughput on RTX hardware. và <strong>Anthropic and DeepMind autonomous agent benchmarks highlight multi-step tool reliability</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 124 tín hiệu theo dõi. Trong đó có <strong>5 tín hiệu đang bứt phá mạnh (Rising Velocity)</strong>.",
@@ -44,7 +44,7 @@
         {
           "label": "Open",
           "items": [
-            16,
+            17,
             65,
             84,
             90,
@@ -67,7 +67,7 @@
           "items": [
             0,
             1,
-            12,
+            15,
             39
           ]
         }
@@ -80,7 +80,7 @@
           "sources": [
             "reddit"
           ],
-          "time": "1m",
+          "time": "2m",
           "score": 51,
           "velocity": "rising",
           "tag": "signal",
@@ -95,7 +95,7 @@
           "sources": [
             "reddit"
           ],
-          "time": "1m",
+          "time": "2m",
           "score": 51,
           "velocity": "rising",
           "tag": "signal",
@@ -110,7 +110,7 @@
           "sources": [
             "reddit"
           ],
-          "time": "1m",
+          "time": "2m",
           "score": 51,
           "velocity": "rising",
           "tag": "tool",
@@ -125,7 +125,7 @@
           "sources": [
             "reddit"
           ],
-          "time": "1m",
+          "time": "2m",
           "score": 51,
           "velocity": "rising",
           "tag": "signal",
@@ -139,7 +139,7 @@
           "sources": [
             "reddit"
           ],
-          "time": "1m",
+          "time": "2m",
           "score": 51,
           "velocity": "rising",
           "tag": "signal",
@@ -147,52 +147,13 @@
           "subreddit": "r/StableDiffusion"
         },
         {
-          "title": "tt-a1i/archify",
+          "title": "tetherto/qvac",
           "summary": "",
-          "url": "https://github.com/tt-a1i/archify",
+          "url": "https://github.com/tetherto/qvac",
           "sources": [
             "gh"
           ],
-          "time": "6m",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "ZeroLu/awesome-seedance",
-          "summary": "",
-          "url": "https://github.com/ZeroLu/awesome-seedance",
-          "sources": [
-            "gh"
-          ],
-          "time": "11m",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "OpenHands/OpenHands",
-          "summary": "",
-          "url": "https://github.com/OpenHands/OpenHands",
-          "sources": [
-            "gh"
-          ],
-          "time": "18m",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "NousResearch/hermes-agent",
-          "summary": "",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "sources": [
-            "gh"
-          ],
-          "time": "33m",
+          "time": "2m",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -205,7 +166,85 @@
           "sources": [
             "gh"
           ],
-          "time": "46m",
+          "time": "8m",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "invoke-ai/InvokeAI",
+          "summary": "",
+          "url": "https://github.com/invoke-ai/InvokeAI",
+          "sources": [
+            "gh"
+          ],
+          "time": "12m",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "summary": "",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "sources": [
+            "gh"
+          ],
+          "time": "15m",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "tt-a1i/archify",
+          "summary": "",
+          "url": "https://github.com/tt-a1i/archify",
+          "sources": [
+            "gh"
+          ],
+          "time": "1h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "langgenius/dify",
+          "summary": "",
+          "url": "https://github.com/langgenius/dify",
+          "sources": [
+            "gh"
+          ],
+          "time": "1h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "ZeroLu/awesome-seedance",
+          "summary": "",
+          "url": "https://github.com/ZeroLu/awesome-seedance",
+          "sources": [
+            "gh"
+          ],
+          "time": "6h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "OpenHands/OpenHands",
+          "summary": "",
+          "url": "https://github.com/OpenHands/OpenHands",
+          "sources": [
+            "gh"
+          ],
+          "time": "6h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -218,7 +257,7 @@
           "sources": [
             "gh"
           ],
-          "time": "1h",
+          "time": "7h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -231,7 +270,7 @@
           "sources": [
             "gh"
           ],
-          "time": "2h",
+          "time": "8h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -244,7 +283,7 @@
           "sources": [
             "gh"
           ],
-          "time": "3h",
+          "time": "9h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -258,33 +297,7 @@
           "sources": [
             "gh"
           ],
-          "time": "3h",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "invoke-ai/InvokeAI",
-          "summary": "",
-          "url": "https://github.com/invoke-ai/InvokeAI",
-          "sources": [
-            "gh"
-          ],
-          "time": "3h",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "tetherto/qvac",
-          "summary": "",
-          "url": "https://github.com/tetherto/qvac",
-          "sources": [
-            "gh"
-          ],
-          "time": "4h",
+          "time": "9h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -297,20 +310,7 @@
           "sources": [
             "gh"
           ],
-          "time": "4h",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "langgenius/dify",
-          "summary": "",
-          "url": "https://github.com/langgenius/dify",
-          "sources": [
-            "gh"
-          ],
-          "time": "7h",
+          "time": "10h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -323,7 +323,7 @@
           "sources": [
             "gh"
           ],
-          "time": "12h",
+          "time": "18h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -336,7 +336,7 @@
           "sources": [
             "gh"
           ],
-          "time": "12h",
+          "time": "18h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -349,7 +349,7 @@
           "sources": [
             "gh"
           ],
-          "time": "16h",
+          "time": "22h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -362,7 +362,7 @@
           "sources": [
             "gh"
           ],
-          "time": "19h",
+          "time": "1d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -638,7 +638,7 @@
           "sources": [
             "gh"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -690,7 +690,7 @@
           "sources": [
             "gh"
           ],
-          "time": "10d",
+          "time": "11d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -716,7 +716,7 @@
           "sources": [
             "gh"
           ],
-          "time": "12d",
+          "time": "13d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -838,7 +838,7 @@
           "sources": [
             "hn"
           ],
-          "time": "119d",
+          "time": "120d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -919,7 +919,7 @@
           "sources": [
             "hn"
           ],
-          "time": "244d",
+          "time": "245d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -933,7 +933,7 @@
           "sources": [
             "hn"
           ],
-          "time": "265d",
+          "time": "266d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -973,7 +973,7 @@
           "sources": [
             "hn"
           ],
-          "time": "317d",
+          "time": "318d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1001,7 +1001,7 @@
           "sources": [
             "hn"
           ],
-          "time": "319d",
+          "time": "320d",
           "score": 41,
           "velocity": "cooling",
           "tag": "tool",
@@ -1015,7 +1015,7 @@
           "sources": [
             "hn"
           ],
-          "time": "354d",
+          "time": "355d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1029,7 +1029,7 @@
           "sources": [
             "hn"
           ],
-          "time": "355d",
+          "time": "356d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1042,7 +1042,7 @@
           "sources": [
             "hn"
           ],
-          "time": "380d",
+          "time": "381d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1055,7 +1055,7 @@
           "sources": [
             "hn"
           ],
-          "time": "390d",
+          "time": "391d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1095,7 +1095,7 @@
           "sources": [
             "hn"
           ],
-          "time": "464d",
+          "time": "465d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1121,7 +1121,7 @@
           "sources": [
             "hn"
           ],
-          "time": "492d",
+          "time": "493d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1147,7 +1147,7 @@
           "sources": [
             "hn"
           ],
-          "time": "534d",
+          "time": "535d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1160,7 +1160,7 @@
           "sources": [
             "hn"
           ],
-          "time": "543d",
+          "time": "544d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1225,7 +1225,7 @@
           "sources": [
             "hn"
           ],
-          "time": "616d",
+          "time": "617d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1238,7 +1238,7 @@
           "sources": [
             "hn"
           ],
-          "time": "639d",
+          "time": "640d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1290,7 +1290,7 @@
           "sources": [
             "hn"
           ],
-          "time": "740d",
+          "time": "741d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1303,7 +1303,7 @@
           "sources": [
             "hn"
           ],
-          "time": "777d",
+          "time": "778d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1329,7 +1329,7 @@
           "sources": [
             "hn"
           ],
-          "time": "816d",
+          "time": "817d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1342,7 +1342,7 @@
           "sources": [
             "hn"
           ],
-          "time": "918d",
+          "time": "919d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1368,7 +1368,7 @@
           "sources": [
             "hn"
           ],
-          "time": "946d",
+          "time": "947d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1433,7 +1433,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1099d",
+          "time": "1100d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1446,7 +1446,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1111d",
+          "time": "1112d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1459,7 +1459,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1128d",
+          "time": "1129d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1472,7 +1472,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1220d",
+          "time": "1221d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1485,7 +1485,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1242d",
+          "time": "1243d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1498,7 +1498,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1271d",
+          "time": "1272d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1537,7 +1537,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1369d",
+          "time": "1370d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1563,7 +1563,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1401d",
+          "time": "1402d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1576,7 +1576,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1405d",
+          "time": "1406d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1615,7 +1615,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1543d",
+          "time": "1544d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1628,7 +1628,7 @@
           "sources": [
             "hn"
           ],
-          "time": "1549d",
+          "time": "1550d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1667,7 +1667,7 @@
           "sources": [
             "hn"
           ],
-          "time": "2538d",
+          "time": "2539d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1715,49 +1715,61 @@
       ]
     },
     "Funding": {
-      "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>UK confirms August 2027 ban on unlicensed gambling sponsorship</strong> (Score 41).<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>Is AI swinging the pendulum back to gambling’s suppliers?</strong> (Score 41) và <strong>Unlicensed gambling companies banned from sponsoring British sport</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 87 tín hiệu theo dõi. Các tín hiệu duy trì mức lan tỏa và quan tâm ổn định trên các nền tảng.",
+      "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>Video Telematics: Why Edge Computing Matters for Connected Fleets</strong> (Score 45).<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>UK confirms August 2027 ban on unlicensed gambling sponsorship</strong> (Score 41) và <strong>Is AI swinging the pendulum back to gambling’s suppliers?</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 101 tín hiệu theo dõi. Các tín hiệu duy trì mức lan tỏa và quan tâm ổn định trên các nền tảng.",
       "clusters": [
+        {
+          "label": "Reach",
+          "items": [
+            37,
+            52,
+            84
+          ]
+        },
         {
           "label": "Robots",
           "items": [
-            39,
-            77,
-            83,
-            86
+            43,
+            92,
+            98
           ]
         },
         {
           "label": "Sequoia",
           "items": [
-            48,
-            65,
-            68
-          ]
-        },
-        {
-          "label": "Robot Talk Episode",
-          "items": [
-            74,
-            79,
-            86
+            54,
+            76,
+            79
           ]
         },
         {
           "label": "Unlicensed",
           "items": [
-            2,
-            14
+            3,
+            16
           ]
         },
         {
-          "label": "Types",
+          "label": "Funding",
           "items": [
-            7,
-            8
+            9,
+            10
           ]
         }
       ],
       "items": [
+        {
+          "title": "Video Telematics: Why Edge Computing Matters for Connected Fleets",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/27/video-telematics-why-edge-computing-matters-for-connected-fleets/",
+          "sources": [
+            "rss"
+          ],
+          "time": "2h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "IoT Business News"
+        },
         {
           "title": "UK confirms August 2027 ban on unlicensed gambling sponsorship",
           "summary": "",
@@ -1765,7 +1777,7 @@
           "sources": [
             "rss"
           ],
-          "time": "13h",
+          "time": "19h",
           "score": 41,
           "velocity": "cooling",
           "tag": "risk",
@@ -1778,7 +1790,7 @@
           "sources": [
             "rss"
           ],
-          "time": "14h",
+          "time": "20h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1804,11 +1816,24 @@
           "sources": [
             "rss"
           ],
-          "time": "1d",
+          "time": "2d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "iGrow News"
+        },
+        {
+          "title": "Fleet data only pays off when drivers can read it",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/24/fleet-data-only-pays-off-when-drivers-can-read-it/",
+          "sources": [
+            "rss"
+          ],
+          "time": "3d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "How are bookies celebrating Christmas? Coral gets festive while Paddy Power and Betway go to the darts",
@@ -1817,7 +1842,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1830,7 +1855,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -1843,7 +1868,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -1856,7 +1881,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -1869,7 +1894,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -2012,7 +2037,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2025,7 +2050,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2038,7 +2063,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2051,7 +2076,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2064,7 +2089,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2077,7 +2102,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2090,11 +2115,24 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "SBC News"
+        },
+        {
+          "title": "How Connected Vehicle Data Supports OEM Warranty Labor Rate Optimization",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/23/how-connected-vehicle-data-supports-oem-warranty-labor-rate-optimization/",
+          "sources": [
+            "rss"
+          ],
+          "time": "4d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "Austrian operators question EU compatibility of “no payment, no licence” rule",
@@ -2103,7 +2141,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2201,6 +2239,19 @@
           "source": "SBC News"
         },
         {
+          "title": "Latin America and the Caribbean to Reach 12.6 Million Water AMI Endpoints by 2031",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/23/latin-america-and-the-caribbean-to-reach-12-6-million-water-ami-endpoints-by-2031/",
+          "sources": [
+            "rss"
+          ],
+          "time": "4d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "market",
+          "source": "IoT Business News"
+        },
+        {
           "title": "The big deals of 2026: Europe’s gambling giants bulk up as Entain looks to slim down",
           "summary": "",
           "url": "https://igamingbusiness.com/strategy/the-big-deals-of-2026-europes-gambling-giants-bulk-up-as-entain-looks-to-slim-down/",
@@ -2246,7 +2297,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2259,7 +2310,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2272,7 +2323,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2285,11 +2336,24 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "iGB"
+        },
+        {
+          "title": "Connected spinal cord stimulators and the limits of device data",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/22/connected-spinal-cord-stimulators-and-the-limits-of-device-data/",
+          "sources": [
+            "rss"
+          ],
+          "time": "5d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
@@ -2324,7 +2388,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2363,11 +2427,24 @@
           "sources": [
             "rss"
           ],
-          "time": "6d",
+          "time": "7d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "Venture Capital News | TechCrunch"
+        },
+        {
+          "title": "Aftermarket Car Telematics to Reach 138.5 Million Active Devices by 2030",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/20/aftermarket-car-telematics-to-reach-138-5-million-active-devices-by-2030/",
+          "sources": [
+            "rss"
+          ],
+          "time": "7d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "market",
+          "source": "IoT Business News"
         },
         {
           "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -2422,13 +2499,26 @@
           "source": "Crunchbase News"
         },
         {
+          "title": "LoRaWAN Standard Enables Network Switching for Deployed IoT Fleets",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/18/lorawan-standard-enables-network-switching-for-deployed-iot-fleets/",
+          "sources": [
+            "rss"
+          ],
+          "time": "9d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
+        },
+        {
           "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
           "summary": "",
           "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
           "sources": [
             "rss"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2441,11 +2531,37 @@
           "sources": [
             "rss"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "AgFunderNews"
+        },
+        {
+          "title": "Australia and New Zealand Could Reach 3 Million Fleet Management Systems by 2030",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/18/australia-and-new-zealand-could-reach-3-million-fleet-management-systems-by-2030/",
+          "sources": [
+            "rss"
+          ],
+          "time": "9d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "market",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "Missing Remote Monitoring Data Delays Care, Vodafone IoT Survey Finds",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/18/missing-remote-monitoring-data-delays-care-vodafone-iot-survey-finds/",
+          "sources": [
+            "rss"
+          ],
+          "time": "9d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
@@ -2474,6 +2590,19 @@
           "source": "AgFunderNews"
         },
         {
+          "title": "Beyond Location Tracking: How to Turn GPS Data into Better Fleet Operations",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/18/beyond-location-tracking-how-to-turn-gps-data-into-better-fleet-operations/",
+          "sources": [
+            "rss"
+          ],
+          "time": "9d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
+        },
+        {
           "title": "AgriFood Signals: Planet A closes $214m second fund, gas fermentation gets $80m boost",
           "summary": "",
           "url": "https://agfundernews.com/agrifood-signals-planet-a-closes-214m-second-fund-gas-fermentation-gets-80m-boost",
@@ -2498,6 +2627,19 @@
           "velocity": "cooling",
           "tag": "signal",
           "source": "Crunchbase News"
+        },
+        {
+          "title": "From Prototype to Production: What Really Matters for Industrial RAM and SSDs",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/17/from-prototype-to-production-what-really-matters-for-industrial-ram-and-ssds/",
+          "sources": [
+            "rss"
+          ],
+          "time": "10d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "Vivici bets on India to scale precision-fermented dairy proteins",
@@ -2571,7 +2713,7 @@
           "sources": [
             "rss"
           ],
-          "time": "10d",
+          "time": "11d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2584,7 +2726,7 @@
           "sources": [
             "rss"
           ],
-          "time": "10d",
+          "time": "11d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2663,7 +2805,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -2676,7 +2818,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2695,6 +2837,58 @@
           "tag": "market",
           "source": "Crunchbase News",
           "watchlist_matched": "anthropic"
+        },
+        {
+          "title": "Why PPC Agencies Should Own Lead Quality for IoT Vendors",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/15/why-ppc-agencies-should-own-lead-quality-for-iot-vendors/",
+          "sources": [
+            "rss"
+          ],
+          "time": "12d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "European Fleet Management Systems to Reach 32.6 Million by 2030",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/15/european-fleet-management-systems-to-reach-32-6-million-by-2030/",
+          "sources": [
+            "rss"
+          ],
+          "time": "12d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "market",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "Quectel Launches Compact, Low-Power BLE 5.4 Module for IoT Devices",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/14/quectel-launches-compact-low-power-ble-5-4-module-for-iot-devices/",
+          "sources": [
+            "rss"
+          ],
+          "time": "13d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "tool",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "North American Tech Leaders Unite to Shape a Commercially Viable 6G",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/14/north-american-tech-leaders-unite-to-shape-a-commercially-viable-6g/",
+          "sources": [
+            "rss"
+          ],
+          "time": "13d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
@@ -2729,7 +2923,7 @@
           "sources": [
             "rss"
           ],
-          "time": "15d",
+          "time": "16d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2794,7 +2988,7 @@
           "sources": [
             "rss"
           ],
-          "time": "22d",
+          "time": "23d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2833,7 +3027,7 @@
           "sources": [
             "rss"
           ],
-          "time": "25d",
+          "time": "26d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -2846,7 +3040,7 @@
           "sources": [
             "rss"
           ],
-          "time": "25d",
+          "time": "26d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -2877,19 +3071,6 @@
           "velocity": "cooling",
           "tag": "tool",
           "source": "Robohub"
-        },
-        {
-          "title": "Robot Talk Episode 172 – Robots that learn like children, with Leticia Mara Berto",
-          "summary": "",
-          "url": "https://robohub.org/robot-talk-episode-172-robots-that-learn-like-children-with-leticia-mara-berto/",
-          "sources": [
-            "rss"
-          ],
-          "time": "29d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "Robohub"
         }
       ]
     },
@@ -2905,11 +3086,11 @@
           ]
         },
         {
-          "label": "Water",
+          "label": "Quality",
           "items": [
-            20,
-            22,
-            45
+            19,
+            21,
+            44
           ]
         },
         {
@@ -2924,7 +3105,7 @@
           "label": "IoT",
           "items": [
             7,
-            47
+            46
           ]
         },
         {
@@ -2943,7 +3124,7 @@
           "sources": [
             "gh"
           ],
-          "time": "9m",
+          "time": "4h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -2956,7 +3137,7 @@
           "sources": [
             "gh"
           ],
-          "time": "4h",
+          "time": "10h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -3164,7 +3345,7 @@
           "sources": [
             "gh"
           ],
-          "time": "15h",
+          "time": "21h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -3174,19 +3355,6 @@
           "title": "mekala27-45/waterwatch",
           "summary": "",
           "url": "https://github.com/mekala27-45/waterwatch",
-          "sources": [
-            "gh"
-          ],
-          "time": "19h",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "twinklemeziah/flocfish-smart-biofloc",
-          "summary": "",
-          "url": "https://github.com/twinklemeziah/flocfish-smart-biofloc",
           "sources": [
             "gh"
           ],
@@ -3452,7 +3620,7 @@
           "sources": [
             "gh"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -3465,7 +3633,7 @@
           "sources": [
             "gh"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -3615,13 +3783,26 @@
           "source": "GitHub"
         },
         {
+          "title": "subbugangaraju790-cell/iotfarming",
+          "summary": "",
+          "url": "https://github.com/subbugangaraju790-cell/iotfarming",
+          "sources": [
+            "gh"
+          ],
+          "time": "7d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
           "title": "Hazardous-ri/pollutrack-demo",
           "summary": "",
           "url": "https://github.com/Hazardous-ri/pollutrack-demo",
           "sources": [
             "gh"
           ],
-          "time": "7d",
+          "time": "8d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -3634,7 +3815,7 @@
           "sources": [
             "gh"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -3673,7 +3854,7 @@
           "sources": [
             "gh"
           ],
-          "time": "10d",
+          "time": "11d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -3699,7 +3880,7 @@
           "sources": [
             "gh"
           ],
-          "time": "12d",
+          "time": "13d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -3751,7 +3932,7 @@
           "sources": [
             "rss"
           ],
-          "time": "1366d",
+          "time": "1367d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -3816,7 +3997,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -3829,7 +4010,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -4007,7 +4188,7 @@
       ]
     },
     "Social Buzz": {
-      "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>Running 70B quantized LLM on consumer GPUs with 4-bit KV cache and vLLM</strong> (Score 45) — <em>Community benchmark of sub-4-bit quantization, context window scaling, and local inference throughput on RTX hardware.</em>.<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>Best workflows for automated code refactoring and multi-file project architecture in 2026</strong> (Score 45): Developers share prompt templates and custom actions for codebase review, debugging, and systematic test generation. và <strong>Embodied intelligence breakthroughs: From language models to physical world manipulation</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 237 tín hiệu theo dõi. Các tín hiệu duy trì mức lan tỏa và quan tâm ổn định trên các nền tảng.",
+      "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>Running 70B quantized LLM on consumer GPUs with 4-bit KV cache and vLLM</strong> (Score 45) — <em>Community benchmark of sub-4-bit quantization, context window scaling, and local inference throughput on RTX hardware.</em>.<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>Best workflows for automated code refactoring and multi-file project architecture in 2026</strong> (Score 45): Developers share prompt templates and custom actions for codebase review, debugging, and systematic test generation. và <strong>Embodied intelligence breakthroughs: From language models to physical world manipulation</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 233 tín hiệu theo dõi. Các tín hiệu duy trì mức lan tỏa và quan tâm ổn định trên các nền tảng.",
       "clusters": [
         {
           "label": "Google",
@@ -4063,6 +4244,16 @@
           ]
         },
         {
+          "label": "IoT",
+          "items": [
+            13,
+            33,
+            51,
+            213,
+            232
+          ]
+        },
+        {
           "label": "Looking",
           "items": [
             38,
@@ -4070,15 +4261,6 @@
             127,
             175,
             198
-          ]
-        },
-        {
-          "label": "Agent",
-          "items": [
-            8,
-            99,
-            114,
-            127
           ]
         }
       ],
@@ -8139,9 +8321,9 @@
           "engagement": 30
         },
         {
-          "title": "Cuba trending with 1.2M tweets",
-          "summary": "Chủ đề Snape ghi nhận 106K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
-          "url": "https://x.com/search?q=Cuba",
+          "title": "Will Howard trending with 15K+ tweets",
+          "summary": "Chủ đề Will Howard ghi nhận 15K+ bài đăng trên Twitter/X với biến động Ổn định ➡️.",
+          "url": "https://x.com/search?q=Will%20Howard",
           "sources": [
             "x"
           ],
@@ -8154,23 +8336,8 @@
           "engagement": 15000
         },
         {
-          "title": "Christmas trending with 3.9M tweets",
-          "summary": "Chủ đề Christmas ghi nhận 3.9M bài đăng trên Twitter/X với biến động Ổn định ➡️.",
-          "url": "https://x.com/search?q=Christmas",
-          "sources": [
-            "x"
-          ],
-          "time": "today",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "Twitter/X Trending",
-          "date": "2026-12-27",
-          "engagement": 15000
-        },
-        {
-          "title": "frank ocean trending with 24K tweets",
-          "summary": "Chủ đề frank ocean ghi nhận 24K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
+          "title": "frank ocean trending with 96K tweets",
+          "summary": "Chủ đề frank ocean ghi nhận 96K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
           "url": "https://x.com/search?q=frank%20ocean",
           "sources": [
             "x"
@@ -8184,9 +8351,9 @@
           "engagement": 15000
         },
         {
-          "title": "Vikings trending with 56K tweets",
-          "summary": "Chủ đề Vikings ghi nhận 56K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
-          "url": "https://x.com/search?q=Vikings",
+          "title": "Rashford trending with 39K tweets",
+          "summary": "Chủ đề Rashford ghi nhận 39K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
+          "url": "https://x.com/search?q=Rashford",
           "sources": [
             "x"
           ],
@@ -8199,9 +8366,9 @@
           "engagement": 15000
         },
         {
-          "title": "Harry Potter trending with 384K tweets",
-          "summary": "Chủ đề Harry Potter ghi nhận 384K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
-          "url": "https://x.com/search?q=Harry%20Potter",
+          "title": "#HereWeGo trending with 15K+ tweets",
+          "summary": "Chủ đề #HereWeGo ghi nhận 15K+ bài đăng trên Twitter/X với biến động Ổn định ➡️.",
+          "url": "https://x.com/search?q=%23HereWeGo",
           "sources": [
             "x"
           ],
@@ -8214,9 +8381,9 @@
           "engagement": 15000
         },
         {
-          "title": "Kwanzaa trending with 44K tweets",
-          "summary": "Chủ đề Kwanzaa ghi nhận 44K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
-          "url": "https://x.com/search?q=Kwanzaa",
+          "title": "Joao Pedro trending with 98K tweets",
+          "summary": "Chủ đề Joao Pedro ghi nhận 98K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
+          "url": "https://x.com/search?q=Joao%20Pedro",
           "sources": [
             "x"
           ],
@@ -8229,39 +8396,9 @@
           "engagement": 15000
         },
         {
-          "title": "Anthony Richardson trending with 13K tweets",
-          "summary": "Chủ đề Anthony Richardson ghi nhận 13K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
-          "url": "https://x.com/search?q=Anthony%20Richardson",
-          "sources": [
-            "x"
-          ],
-          "time": "today",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "Twitter/X Trending",
-          "date": "2026-12-27",
-          "engagement": 15000
-        },
-        {
-          "title": "#robotics trending with 18K tweets",
-          "summary": "Chủ đề #robotics ghi nhận 18K bài đăng trên Twitter/X với biến động +20%.",
-          "url": "https://x.com/search?q=%23robotics",
-          "sources": [
-            "x"
-          ],
-          "time": "today",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "Twitter/X Trending",
-          "date": "2026-12-27",
-          "engagement": 18000
-        },
-        {
-          "title": "#startup trending with 42K tweets",
+          "title": "#IoT trending with 24K tweets",
           "summary": "Chủ đề #startup ghi nhận 42K bài đăng trên Twitter/X với biến động Ổn định ➡️.",
-          "url": "https://x.com/search?q=%23startup",
+          "url": "https://x.com/search?q=%23IoT",
           "sources": [
             "x"
           ],
@@ -8271,22 +8408,7 @@
           "tag": "signal",
           "source": "Twitter/X Trending",
           "date": "2026-12-27",
-          "engagement": 42000
-        },
-        {
-          "title": "#hardware trending with 16K tweets",
-          "summary": "Chủ đề #hardware ghi nhận 16K bài đăng trên Twitter/X với biến động +15%.",
-          "url": "https://x.com/search?q=%23hardware",
-          "sources": [
-            "x"
-          ],
-          "time": "today",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "Twitter/X Trending",
-          "date": "2026-12-27",
-          "engagement": 16000
+          "engagement": 24000
         }
       ]
     },
@@ -8309,7 +8431,7 @@
           ]
         },
         {
-          "label": "StrictlyVC",
+          "label": "Google",
           "items": [
             26,
             34
@@ -8331,7 +8453,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8344,7 +8466,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8357,7 +8479,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -8370,7 +8492,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8396,7 +8518,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8409,7 +8531,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8422,7 +8544,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8487,7 +8609,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8500,7 +8622,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8513,7 +8635,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8539,7 +8661,7 @@
           "sources": [
             "rss"
           ],
-          "time": "6d",
+          "time": "7d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8591,7 +8713,7 @@
           "sources": [
             "rss"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8604,7 +8726,7 @@
           "sources": [
             "rss"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8617,7 +8739,7 @@
           "sources": [
             "rss"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8682,7 +8804,7 @@
           "sources": [
             "rss"
           ],
-          "time": "10d",
+          "time": "11d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -8827,7 +8949,7 @@
           "sources": [
             "rss"
           ],
-          "time": "25d",
+          "time": "26d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -8849,27 +8971,28 @@
       ]
     },
     "News": {
-      "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>188BET moves its license and operations from Europe to the Philippines - Asia Gaming Brief</strong> (Score 41).<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>OpenAI CEO calls on US to increase oversight of the artificial intelligence industry. - Vietnam.vn</strong> (Score 41) và <strong>AI Act sửa đổi của EU: Tác động và gợi mở đối với Việt Nam - Báo Đại biểu Nhân dân</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 16 tín hiệu theo dõi. Các tín hiệu duy trì mức lan tỏa và quan tâm ổn định trên các nền tảng.",
+      "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>188BET moves its license and operations from Europe to the Philippines - Asia Gaming Brief</strong> (Score 41).<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>OpenAI CEO calls on US to increase oversight of the artificial intelligence industry. - Vietnam.vn</strong> (Score 41) và <strong>The AI ​​Race: Rapid Development, Difficult Control - Báo Nghệ An</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 16 tín hiệu theo dõi. Các tín hiệu duy trì mức lan tỏa và quan tâm ổn định trên các nền tảng.",
       "clusters": [
         {
           "label": "Vietnam",
           "items": [
             1,
-            8,
-            13,
-            14
-          ]
-        },
-        {
-          "label": "LuatVietnam",
-          "items": [
             3,
-            10,
-            13
+            7,
+            14,
+            15
           ]
         },
         {
           "label": "OpenAI",
+          "items": [
+            1,
+            14,
+            15
+          ]
+        },
+        {
+          "label": "OpenAI CEO",
           "items": [
             1,
             14
@@ -8878,12 +9001,12 @@
         {
           "label": "AI Act",
           "items": [
-            2,
-            9
+            4,
+            6
           ]
         },
         {
-          "label": "Standard Chartered",
+          "label": "LuatVietnam",
           "items": [
             5,
             11
@@ -8918,6 +9041,32 @@
           "source": "\"AI regulation\" - Google Tin tức"
         },
         {
+          "title": "The AI ​​Race: Rapid Development, Difficult Control - Báo Nghệ An",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG1uLVZhUEh6dm02b2w5bVI5bllVcmdwLWtwbmFFa2QybDA1TEVWa2dhM3hsRHprR2FmTXBUdFpFV2ItOWNzanpGaXhRWFhNVUxKUE1DWk9fLVphQ3owWFQzbkh3c2poTE1JX3pacTBaWmRyUkNUZDE5MF8yV3BpcmRGakNyVWc?oc=5",
+          "sources": [
+            "rss"
+          ],
+          "time": "19d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "\"AI regulation\" - Google Tin tức"
+        },
+        {
+          "title": "Are humans losing the ability to monitor and control AI? - Vietnam.vn",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHlNTWRtSmVEaEpKSG5PbGtOdlhBb3dFS0JGNFEyQUxsanh3R3F3VGJOYTAwWV9WRzNreTFGcVA4anBfZzE1TzF3Tlg4RnVCdWZrYjJ1TVV4T1gwTlVBNGpjbUJCNTkyN0Q0ajZUOVJKSDc3dXgxS0ppLWt1eGNVOUdkdkVzYlJx?oc=5",
+          "sources": [
+            "rss"
+          ],
+          "time": "4d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "\"AI regulation\" - Google Tin tức"
+        },
+        {
           "title": "AI Act sửa đổi của EU: Tác động và gợi mở đối với Việt Nam - Báo Đại biểu Nhân dân",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjVXaHR0c0ZzTTRpUFJXU1BmbkJLaWNwblpLWGZhTDhLV3FVcWhDbnNrYUhKT2RQQmgyVWtCUmItZktPV1pLMC1MTEt0cnFWZVBVYnRzajBSRGY1TmNZZGRXdURacUZPQzdINTF0QWdMWVlmRVFwZlQxRWNCYWRNdUJma2FOdl9IY2F1MFljTEd3VV8zVW95RzJrUlIwUQ?oc=5",
@@ -8944,71 +9093,6 @@
           "source": "\"AI regulation\" - Google Tin tức"
         },
         {
-          "title": "The AI ​​Race: Rapid Development, Difficult Control - Báo Nghệ An",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG1uLVZhUEh6dm02b2w5bVI5bllVcmdwLWtwbmFFa2QybDA1TEVWa2dhM3hsRHprR2FmTXBUdFpFV2ItOWNzanpGaXhRWFhNVUxKUE1DWk9fLVphQ3owWFQzbkh3c2poTE1JX3pacTBaWmRyUkNUZDE5MF8yV3BpcmRGakNyVWc?oc=5",
-          "sources": [
-            "rss"
-          ],
-          "time": "19d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "\"AI regulation\" - Google Tin tức"
-        },
-        {
-          "title": "Ngân hàng Standard Chartered sẽ cắt hơn 7.000 việc làm khi đẩy mạnh AI - VnExpress",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSnVVM0JmUmYxbHZsWDNQeFBtN2tXY1RSY3M5SkxKWGFYUy1WdFNXbmtQZkcwUjdXTlBXRnd1OGdyN1BiaHM0eG5rUTZtQ1p0NzRqaGxpMkxFWFBDYXIwY0RycHlLTVlXQ3dmb1REWlM2SjMzeklaS3RpdTZPdXZhTUpOdGhsQ2RJVkxJbXhxUXAzenBFRGhBNlExQQ?oc=5",
-          "sources": [
-            "rss"
-          ],
-          "time": "222d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "\"AI regulation\" - Google Tin tức"
-        },
-        {
-          "title": "Trách nhiệm pháp lý và đạo đức trong việc sử dụng AI để tạo nội dung giáo dục trực tuyến - Tạp chí Công Thương",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFBTck8xRm9Fam5TZ0pTeEwtVnJJM1E5VWJTdVhfd0tJU0U3ZUtJT053TVp4UXBzdE1xcmRxY0xfdFVHejZqZ1RFQlBoeGxuWlNjTXRySXVvcW9KQVQ0XzBTdUFzUklJZjBPSmJ2MUozMWpFbFRORUdUTXBfX2ZzS2hvTll1cldleUpUVXA2WVNiNzZsekxlMklNMWtqTGxyeDU4NXgxTm1yVFloUVhpZW5KUWd5dXhISkpESHZTcE1hTnZEd0E?oc=5",
-          "sources": [
-            "rss"
-          ],
-          "time": "305d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "\"AI regulation\" - Google Tin tức"
-        },
-        {
-          "title": "Nghiên cứu của Bitcoin Policy Institute cho thấy AI ưu tiên Bitcoin hơn tiền pháp định - Người Quan Sát",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0oyQkdlY3ZoalhwMm1ZM09kM3FIT2ljQjk3R3k0bng3UjhKN3lGcjNuMGMzVFN0Zy1kRlBDUjd5NGczVDZVekxjTVN0UXBTUTdxOXRMTGdVbThPc3laSmFNc2NYQmUxellQMFhpLUNoeGFkazgzdTJqRHhmYUt5OFlvZXk0UTdHSjJNdS0xaXNZSHpBNHlrbUVBRWhLMktrMk9FQUNEcmtxa2UyTFNYc2RtcEZadml4el8yOVc4WQ?oc=5",
-          "sources": [
-            "rss"
-          ],
-          "time": "73d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "\"AI regulation\" - Google Tin tức"
-        },
-        {
-          "title": "Are humans losing the ability to monitor and control AI? - Vietnam.vn",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHlNTWRtSmVEaEpKSG5PbGtOdlhBb3dFS0JGNFEyQUxsanh3R3F3VGJOYTAwWV9WRzNreTFGcVA4anBfZzE1TzF3Tlg4RnVCdWZrYjJ1TVV4T1gwTlVBNGpjbUJCNTkyN0Q0ajZUOVJKSDc3dXgxS0ppLWt1eGNVOUdkdkVzYlJx?oc=5",
-          "sources": [
-            "rss"
-          ],
-          "time": "3d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "\"AI regulation\" - Google Tin tức"
-        },
-        {
           "title": "AI Act sửa đổi của EU: Từ “luật tiên phong” tới “luật khả thi” - Báo Đại biểu Nhân dân",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjF3TlhlSjEwdmFxZTVaRVRkNzJGUzRvb2FDQ2s2a1lFYlF2TFFnRXplN1lTdXZ4ZmlDMGNaWVpoUUR2RThKSkJtRkZ1dUdIbVZsUTJhZWlaSGlDMFJoNE5ZSGFIXzJJYnR5OFVIWHpCOFBkVFMtdFkydFBwZ255ZVJFT0JXX1JXM3pocHFjS2pkUEJHY283aURseW41UQ?oc=5",
@@ -9016,6 +9100,58 @@
             "rss"
           ],
           "time": "139d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "\"AI regulation\" - Google Tin tức"
+        },
+        {
+          "title": "Global legislation on AI risk control: Tightening AI regulation in public agencies. - Vietnam.vn",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0gyaEpiRVNWVnM2RUl2azM3dmhiR1FlMjFQTEY4OVkyMmVXT1dPamM2aFlOX3BpZzdqZG9VSm85UFBYU1BuM2F5SVBJLTgzQWpmWGs2VFVvTXNtWm1qQ1BKcjNCVUFmMl9LZjFSYXI1SktrNVBFcEZ0WkU1WkYxNGVLN2ZBRENVRGNmRlFYYWJWRXdaS3pDSHlUc2ZFMHRLQkFtdXFCeHpNWURraUoxNl9iYldaWWc?oc=5",
+          "sources": [
+            "rss"
+          ],
+          "time": "6d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "risk",
+          "source": "\"AI regulation\" - Google Tin tức"
+        },
+        {
+          "title": "China is establishing regulations to prevent AI from getting out of human control. - Báo Nghệ An",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLS1ma2tiZjgtQlFzeGt2MjJhblhicUpqdEVtREpWdzlMYk9UbkstY25LLUhrNEVSalV1WUl5bi1sbGhUVThSYjZRdGktcnFiUmVmdEFoVnJEYjNZNHVmWmM0TFlWVkF0TWRyVEtlYkIyTFhkaFk0Snotdll2RHZLME5WWklGUVREb1lrY2tMN21wRERxdUFaN3ktazhtVWtkTWswWEhRWFlDdUtPUVkwUjhR?oc=5",
+          "sources": [
+            "rss"
+          ],
+          "time": "48d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "risk",
+          "source": "\"AI regulation\" - Google Tin tức"
+        },
+        {
+          "title": "Sweden applies new regulations on the use of AI on official computers - Laodong.vn",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjlFU3B2QlNmTVRPcGRZZkpGWmhHaXFmZnpDYnYwcVlhWUhNOWlyY1llTVU5Wm9xVTYzcXk0NG1WMU1RcjJGTU9jS1AyVnNUWklkOXVsamo2RXhadmh4dE1NZjYyX2Y3NXYyZTBuUVlJcTZGX25neFNqS1pPMXBlRVVWVVpKUEJRTkJvRTNZUUpCa01OSGpjSThSckpYRjFvNkZ1ekpRNXlEbzZKNFhUZA?oc=5",
+          "sources": [
+            "rss"
+          ],
+          "time": "62d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "risk",
+          "source": "\"AI regulation\" - Google Tin tức"
+        },
+        {
+          "title": "GTA 6 giá bao nhiêu? Giá bản Standard và Ultimate quy đổi sang tiền Việt - VnReview",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkJjX0NkNEpqVlZqVE5tTTZDMFh2eEdVUjQ5Y3h5ZVJuM2FyQWdSZU03ZWxkdUdoYkJFNUdRaFpnVWhYRXJnZ3BqanN5X0lVd1VITFEyOWZRck1LWlU3RnZTY21Jbkh3S2hvdzVjelFhYlQwOGdRelZmVlB0eGdtRjdDYml5MC1RckQ5WHhEQkNIUHhXS0VRZldFOUFYZk5zMFp6cE5QVk51dw?oc=5",
+          "sources": [
+            "rss"
+          ],
+          "time": "38d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9035,52 +9171,13 @@
           "source": "\"AI regulation\" - Google Tin tức"
         },
         {
-          "title": "Standard Chartered cắt giảm nhân sự nhằm tăng tốc AI và tái định vị tăng trưởng - Tạp chí Doanh nghiệp và Hội nhập",
+          "title": "V-Standard: Mở rộng ứng dụng AI trong chứng nhận và truy xuất nguồn gốc nông sản - VietQ.vn",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZmhKVTZFYm9Gb3RabmxlaHR1cVBwaEFxRXlQS04wa3FDRExQV1ZHRVlGeUxFUm11UVdYTi11VWtfUDJTd25rNUo4N0ExUlEwQ1VEMC1UQi1wNU5XMTVhXzctSHplbHpvVGp3cWlsbWJhT0Njd0FzUTFWN0hvVHo3c2Fvd2h2VU4xbGp4UVZjVDJOWGZIX01wamh4Y19scnBOQnYzMzJMX0F0WE1WR1dKd3FTbi1abkpKNk0yQ2lB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjNrdUFCdnJja3AyalhvcHlKX0h3UjFXZkFIODVEcFE4WGdkNWVMbldzdVo4VEVxUjhVM0xrUlMyRG1mZTU2VUlWUU1NSzFnZHlzZk5iZW1wSzdPcEhXMzB6NHBKZ1ZGS09NY3JWM29CeVp2ZUFvZGpOUmtMMW9iN1hUeU9Wd0xjd0ktdDk4R2xaZTVVYUo5TFNNdDdQUGFBOHB5LXg2M2pLUXFrVzBXZjFWbw?oc=5",
           "sources": [
             "rss"
           ],
-          "time": "222d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "\"AI regulation\" - Google Tin tức"
-        },
-        {
-          "title": "China is establishing regulations to prevent AI from getting out of human control. - Báo Nghệ An",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLS1ma2tiZjgtQlFzeGt2MjJhblhicUpqdEVtREpWdzlMYk9UbkstY25LLUhrNEVSalV1WUl5bi1sbGhUVThSYjZRdGktcnFiUmVmdEFoVnJEYjNZNHVmWmM0TFlWVkF0TWRyVEtlYkIyTFhkaFk0Snotdll2RHZLME5WWklGUVREb1lrY2tMN21wRERxdUFaN3ktazhtVWtkTWswWEhRWFlDdUtPUVkwUjhR?oc=5",
-          "sources": [
-            "rss"
-          ],
-          "time": "48d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "risk",
-          "source": "\"AI regulation\" - Google Tin tức"
-        },
-        {
-          "title": "AI Law lays legal framework for Vietnam’s secure, human-centred digital future - LuatVietnam",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORGxmWk1WZ1o3cnlDVm1HTVpKSFJpcVByajZQc1lDX2xZS0tubFRBLUVMNERuQXlBV1dRUHpnd2lyLW50b2Flc0ZBVGZmV19FSnNvRUtHQm5BbVFEMzlrQlh1QmtsdXdRcGgzNXlESi1ENFJGX3Nqcm9Db1F4Q3FwYm1aMVJZYW9STm1LSWZFSUlQVmRpRzh6aFV4S2x4QXNSZWVKalZkZ29lT3gtZjZkTEYtUzZGV1JtMzY1VkpKaUVydm55U1BVSlpsU3Z6WTNs?oc=5",
-          "sources": [
-            "rss"
-          ],
-          "time": "300d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "tool",
-          "source": "\"AI regulation\" - Google Tin tức"
-        },
-        {
-          "title": "OpenAI halts AI testing after control issue. - Vietnam.vn",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pYXIwdjAtOUpuY2NMYjVBZC14RU9HbnVrM1VldHJ0emRPWlQ4azIxbXcxbmxqSlFjcjFJb3ZwMEZUR1Ytbmxrclk3aWZST0ZXbTBON3BOYUwtU2JoVjdrYWZBbFIwN2I0bW9GZ29uaHV6RTdyZkVNZktMQQ?oc=5",
-          "sources": [
-            "rss"
-          ],
-          "time": "6d",
+          "time": "163d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9097,6 +9194,32 @@
           "score": 41,
           "velocity": "cooling",
           "tag": "risk",
+          "source": "\"AI regulation\" - Google Tin tức"
+        },
+        {
+          "title": "OpenAI CEO warns AI surpasses human capabilities. - Vietnam.vn",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1Q0SzRDWVJlSFVoVVUzSUllQk9naHVQVTQyQ0h1b0JIVW9TRFVmM0JEV0tESFp4NlN5TDVYNk41a04tcTZzOG9JRXpOOVBJLURLYVpkckljTWd4Wm1xWTEzQnhxcWRDamZKY0NHdFpOaWFrN01wTlpBWnZZUVFjenJ3SGtxVDg?oc=5",
+          "sources": [
+            "rss"
+          ],
+          "time": "2d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "\"AI regulation\" - Google Tin tức"
+        },
+        {
+          "title": "OpenAI halts AI testing after control issue. - Vietnam.vn",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pYXIwdjAtOUpuY2NMYjVBZC14RU9HbnVrM1VldHJ0emRPWlQ4azIxbXcxbmxqSlFjcjFJb3ZwMEZUR1Ytbmxrclk3aWZST0ZXbTBON3BOYUwtU2JoVjdrYWZBbFIwN2I0bW9GZ29uaHV6RTdyZkVNZktMQQ?oc=5",
+          "sources": [
+            "rss"
+          ],
+          "time": "6d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
           "source": "\"AI regulation\" - Google Tin tức"
         }
       ]
@@ -9134,7 +9257,7 @@
           "sources": [
             "rss"
           ],
-          "time": "13h",
+          "time": "19h",
           "score": 41,
           "velocity": "cooling",
           "tag": "risk",
@@ -9147,7 +9270,7 @@
           "sources": [
             "rss"
           ],
-          "time": "14h",
+          "time": "20h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9173,7 +9296,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9290,7 +9413,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9303,7 +9426,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9316,7 +9439,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9329,7 +9452,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9342,7 +9465,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9433,7 +9556,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9446,7 +9569,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9498,7 +9621,7 @@
         {
           "label": "Google",
           "items": [
-            15,
+            16,
             35,
             38,
             42,
@@ -9524,7 +9647,7 @@
           "items": [
             0,
             1,
-            27,
+            28,
             99
           ]
         }
@@ -9604,13 +9727,26 @@
           "subreddit": "r/StableDiffusion"
         },
         {
+          "title": "Publishing Git repos with a static site generator",
+          "summary": "",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "sources": [
+            "rss"
+          ],
+          "time": "6h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "Simon Willison"
+        },
+        {
           "title": "Endings and Beginnings",
           "summary": "",
           "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
           "sources": [
             "rss"
           ],
-          "time": "27m",
+          "time": "6h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -9623,7 +9759,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2h",
+          "time": "8h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -9636,9 +9772,9 @@
           "sources": [
             "rss"
           ],
-          "time": "6h",
-          "score": 45,
-          "velocity": "stable",
+          "time": "12h",
+          "score": 41,
+          "velocity": "cooling",
           "tag": "signal",
           "source": "Product Hunt AI"
         },
@@ -9649,7 +9785,7 @@
           "sources": [
             "rss"
           ],
-          "time": "17h",
+          "time": "23h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9728,7 +9864,7 @@
           "sources": [
             "rss"
           ],
-          "time": "1d",
+          "time": "2d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9741,7 +9877,7 @@
           "sources": [
             "rss"
           ],
-          "time": "1d",
+          "time": "2d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9832,7 +9968,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -9931,20 +10067,6 @@
           "source": "Simon Willison"
         },
         {
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "summary": "",
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-          "sources": [
-            "rss"
-          ],
-          "time": "5d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "Simon Willison",
-          "watchlist_matched": "claude"
-        },
-        {
           "title": "GPT-6.2 Cyber",
           "summary": "",
           "url": "https://www.producthunt.com/products/openai",
@@ -9977,7 +10099,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10003,7 +10125,7 @@
           "sources": [
             "rss"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10016,7 +10138,7 @@
           "sources": [
             "rss"
           ],
-          "time": "9d",
+          "time": "10d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10030,7 +10152,7 @@
           "sources": [
             "rss"
           ],
-          "time": "9d",
+          "time": "10d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10043,7 +10165,7 @@
           "sources": [
             "rss"
           ],
-          "time": "9d",
+          "time": "10d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -10056,7 +10178,7 @@
           "sources": [
             "rss"
           ],
-          "time": "9d",
+          "time": "10d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10069,7 +10191,7 @@
           "sources": [
             "rss"
           ],
-          "time": "10d",
+          "time": "11d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10095,7 +10217,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10108,7 +10230,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10121,7 +10243,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10134,7 +10256,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10147,7 +10269,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10160,7 +10282,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -10173,7 +10295,7 @@
           "sources": [
             "rss"
           ],
-          "time": "12d",
+          "time": "13d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10186,7 +10308,7 @@
           "sources": [
             "rss"
           ],
-          "time": "16d",
+          "time": "17d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10199,7 +10321,7 @@
           "sources": [
             "rss"
           ],
-          "time": "16d",
+          "time": "17d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10212,7 +10334,7 @@
           "sources": [
             "rss"
           ],
-          "time": "16d",
+          "time": "17d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10225,7 +10347,7 @@
           "sources": [
             "rss"
           ],
-          "time": "16d",
+          "time": "17d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10251,7 +10373,7 @@
           "sources": [
             "rss"
           ],
-          "time": "18d",
+          "time": "19d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10290,7 +10412,7 @@
           "sources": [
             "rss"
           ],
-          "time": "22d",
+          "time": "23d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10329,7 +10451,7 @@
           "sources": [
             "rss"
           ],
-          "time": "23d",
+          "time": "24d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10342,7 +10464,7 @@
           "sources": [
             "rss"
           ],
-          "time": "23d",
+          "time": "24d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10356,7 +10478,7 @@
           "sources": [
             "rss"
           ],
-          "time": "23d",
+          "time": "24d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10434,7 +10556,7 @@
           "sources": [
             "rss"
           ],
-          "time": "25d",
+          "time": "26d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10512,7 +10634,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10642,7 +10764,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10655,7 +10777,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10695,7 +10817,7 @@
           "sources": [
             "rss"
           ],
-          "time": "9d",
+          "time": "10d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10760,7 +10882,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10773,7 +10895,7 @@
           "sources": [
             "rss"
           ],
-          "time": "11d",
+          "time": "12d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10838,7 +10960,7 @@
           "sources": [
             "rss"
           ],
-          "time": "19d",
+          "time": "20d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10852,7 +10974,7 @@
           "sources": [
             "rss"
           ],
-          "time": "26d",
+          "time": "27d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10865,7 +10987,7 @@
           "sources": [
             "rss"
           ],
-          "time": "33d",
+          "time": "34d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10878,7 +11000,7 @@
           "sources": [
             "rss"
           ],
-          "time": "40d",
+          "time": "41d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10891,7 +11013,7 @@
           "sources": [
             "rss"
           ],
-          "time": "47d",
+          "time": "48d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10904,7 +11026,7 @@
           "sources": [
             "rss"
           ],
-          "time": "54d",
+          "time": "55d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10918,7 +11040,7 @@
           "sources": [
             "rss"
           ],
-          "time": "61d",
+          "time": "62d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10931,7 +11053,7 @@
           "sources": [
             "rss"
           ],
-          "time": "68d",
+          "time": "69d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10944,7 +11066,7 @@
           "sources": [
             "rss"
           ],
-          "time": "75d",
+          "time": "76d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10957,7 +11079,7 @@
           "sources": [
             "rss"
           ],
-          "time": "82d",
+          "time": "83d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10970,7 +11092,7 @@
           "sources": [
             "rss"
           ],
-          "time": "89d",
+          "time": "90d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10983,7 +11105,7 @@
           "sources": [
             "rss"
           ],
-          "time": "96d",
+          "time": "97d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -10996,7 +11118,7 @@
           "sources": [
             "rss"
           ],
-          "time": "110d",
+          "time": "111d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11009,7 +11131,7 @@
           "sources": [
             "rss"
           ],
-          "time": "117d",
+          "time": "118d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11022,7 +11144,7 @@
           "sources": [
             "rss"
           ],
-          "time": "124d",
+          "time": "125d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11031,86 +11153,59 @@
       ]
     },
     "Industry News": {
-      "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>ArduPilot/ardupilot</strong> (Score 45).<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>zauberzeug/nicegui</strong> (Score 45) và <strong>rknightion/meraki-dashboard-ha</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 158 tín hiệu theo dõi. Các tín hiệu duy trì mức lan tỏa và quan tâm ổn định trên các nền tảng.",
+      "briefing": "🌟 <strong>Tiêu điểm dẫn đầu:</strong> <strong>Genesis-Embodied-AI/genesis-world</strong> (Score 45).<br><br>🔥 <strong>Xu hướng nổi bật:</strong> <strong>questdb/questdb</strong> (Score 45) và <strong>Video Telematics: Why Edge Computing Matters for Connected Fleets</strong>.<br><br>📊 <strong>Nhịp đập hôm nay:</strong> Ghi nhận tổng cộng 172 tín hiệu theo dõi. Các tín hiệu duy trì mức lan tỏa và quan tâm ổn định trên các nền tảng.",
       "clusters": [
         {
           "label": "Video Friday",
           "items": [
             38,
-            112,
-            125,
+            119,
+            140,
+            146
+          ]
+        },
+        {
+          "label": "Sea Harvest",
+          "items": [
+            10,
+            15,
+            18
+          ]
+        },
+        {
+          "label": "Quality",
+          "items": [
+            34,
+            39,
+            105
+          ]
+        },
+        {
+          "label": "Reach",
+          "items": [
+            93,
+            116,
             131
           ]
         },
         {
           "label": "Robots",
           "items": [
-            96,
-            129,
-            133,
-            135
-          ]
-        },
-        {
-          "label": "Sea Harvest",
-          "items": [
-            11,
-            16,
-            19
-          ]
-        },
-        {
-          "label": "Water",
-          "items": [
-            34,
-            39,
-            101
-          ]
-        },
-        {
-          "label": "Robot Talk Episode",
-          "items": [
-            126,
-            132,
-            135
+            99,
+            144,
+            148
           ]
         }
       ],
       "items": [
         {
-          "title": "ArduPilot/ardupilot",
+          "title": "Genesis-Embodied-AI/genesis-world",
           "summary": "",
-          "url": "https://github.com/ArduPilot/ardupilot",
+          "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
           "sources": [
             "gh"
           ],
           "time": "5m",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "zauberzeug/nicegui",
-          "summary": "",
-          "url": "https://github.com/zauberzeug/nicegui",
-          "sources": [
-            "gh"
-          ],
-          "time": "7m",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "rknightion/meraki-dashboard-ha",
-          "summary": "",
-          "url": "https://github.com/rknightion/meraki-dashboard-ha",
-          "sources": [
-            "gh"
-          ],
-          "time": "9m",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -11123,11 +11218,24 @@
           "sources": [
             "gh"
           ],
-          "time": "10m",
+          "time": "48m",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
           "source": "GitHub"
+        },
+        {
+          "title": "Video Telematics: Why Edge Computing Matters for Connected Fleets",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/27/video-telematics-why-edge-computing-matters-for-connected-fleets/",
+          "sources": [
+            "rss"
+          ],
+          "time": "2h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "commaai/openpilot",
@@ -11136,7 +11244,46 @@
           "sources": [
             "gh"
           ],
-          "time": "2h",
+          "time": "3h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "rknightion/meraki-dashboard-ha",
+          "summary": "",
+          "url": "https://github.com/rknightion/meraki-dashboard-ha",
+          "sources": [
+            "gh"
+          ],
+          "time": "4h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "ArduPilot/ardupilot",
+          "summary": "",
+          "url": "https://github.com/ArduPilot/ardupilot",
+          "sources": [
+            "gh"
+          ],
+          "time": "5h",
+          "score": 45,
+          "velocity": "stable",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "zauberzeug/nicegui",
+          "summary": "",
+          "url": "https://github.com/zauberzeug/nicegui",
+          "sources": [
+            "gh"
+          ],
+          "time": "6h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -11149,7 +11296,7 @@
           "sources": [
             "gh"
           ],
-          "time": "2h",
+          "time": "8h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -11162,46 +11309,7 @@
           "sources": [
             "gh"
           ],
-          "time": "4h",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "hubotio/hubot",
-          "summary": "",
-          "url": "https://github.com/hubotio/hubot",
-          "sources": [
-            "gh"
-          ],
-          "time": "6h",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "harvard-edge/cs249r_book",
-          "summary": "",
-          "url": "https://github.com/harvard-edge/cs249r_book",
-          "sources": [
-            "gh"
-          ],
-          "time": "6h",
-          "score": 45,
-          "velocity": "stable",
-          "tag": "signal",
-          "source": "GitHub"
-        },
-        {
-          "title": "huggingface/lerobot",
-          "summary": "",
-          "url": "https://github.com/huggingface/lerobot",
-          "sources": [
-            "gh"
-          ],
-          "time": "8h",
+          "time": "10h",
           "score": 45,
           "velocity": "stable",
           "tag": "signal",
@@ -11403,22 +11511,9 @@
           "source": "Engineering News | Aquaculture"
         },
         {
-          "title": "Houston, We Have a Dev Kit",
+          "title": "hubotio/hubot",
           "summary": "",
-          "url": "https://www.hackster.io/news/houston-we-have-a-dev-kit-8c8e15050998",
-          "sources": [
-            "rss"
-          ],
-          "time": "12h",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "Hackster News - Hackster.io"
-        },
-        {
-          "title": "Genesis-Embodied-AI/genesis-world",
-          "summary": "",
-          "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+          "url": "https://github.com/hubotio/hubot",
           "sources": [
             "gh"
           ],
@@ -11429,13 +11524,52 @@
           "source": "GitHub"
         },
         {
+          "title": "harvard-edge/cs249r_book",
+          "summary": "",
+          "url": "https://github.com/harvard-edge/cs249r_book",
+          "sources": [
+            "gh"
+          ],
+          "time": "13h",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "huggingface/lerobot",
+          "summary": "",
+          "url": "https://github.com/huggingface/lerobot",
+          "sources": [
+            "gh"
+          ],
+          "time": "14h",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "Houston, We Have a Dev Kit",
+          "summary": "",
+          "url": "https://www.hackster.io/news/houston-we-have-a-dev-kit-8c8e15050998",
+          "sources": [
+            "rss"
+          ],
+          "time": "18h",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "Hackster News - Hackster.io"
+        },
+        {
           "title": "You Cannot Beat This Air Hockey Robot",
           "summary": "",
           "url": "https://www.hackster.io/news/you-cannot-beat-this-air-hockey-robot-94b6f0490ea1",
           "sources": [
             "rss"
           ],
-          "time": "13h",
+          "time": "19h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11448,7 +11582,7 @@
           "sources": [
             "rss"
           ],
-          "time": "13h",
+          "time": "19h",
           "score": 41,
           "velocity": "cooling",
           "tag": "risk",
@@ -11461,7 +11595,7 @@
           "sources": [
             "rss"
           ],
-          "time": "14h",
+          "time": "20h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11474,7 +11608,7 @@
           "sources": [
             "gh"
           ],
-          "time": "15h",
+          "time": "21h",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11487,7 +11621,7 @@
           "sources": [
             "gh"
           ],
-          "time": "19h",
+          "time": "1d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11500,24 +11634,11 @@
           "sources": [
             "rss"
           ],
-          "time": "22h",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
-          "source": "Hackster News - Hackster.io"
-        },
-        {
-          "title": "twinklemeziah/flocfish-smart-biofloc",
-          "summary": "",
-          "url": "https://github.com/twinklemeziah/flocfish-smart-biofloc",
-          "sources": [
-            "gh"
-          ],
           "time": "1d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
-          "source": "GitHub"
+          "source": "Hackster News - Hackster.io"
         },
         {
           "title": "kanishkt0227/Water-Quality-Monitoring-System",
@@ -11578,7 +11699,7 @@
           "sources": [
             "rss"
           ],
-          "time": "1d",
+          "time": "2d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11827,7 +11948,7 @@
           "sources": [
             "gh"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11840,11 +11961,24 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "Hackster News - Hackster.io"
+        },
+        {
+          "title": "Fleet data only pays off when drivers can read it",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/24/fleet-data-only-pays-off-when-drivers-can-read-it/",
+          "sources": [
+            "rss"
+          ],
+          "time": "3d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "All I Want for Christmas Is a PCB",
@@ -11853,7 +11987,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11866,7 +12000,7 @@
           "sources": [
             "gh"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11879,7 +12013,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11892,7 +12026,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -11905,7 +12039,7 @@
           "sources": [
             "rss"
           ],
-          "time": "2d",
+          "time": "3d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12100,7 +12234,7 @@
           "sources": [
             "gh"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12113,7 +12247,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12126,7 +12260,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12139,7 +12273,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12152,7 +12286,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12165,7 +12299,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12178,11 +12312,24 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "SBC News"
+        },
+        {
+          "title": "How Connected Vehicle Data Supports OEM Warranty Labor Rate Optimization",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/23/how-connected-vehicle-data-supports-oem-warranty-labor-rate-optimization/",
+          "sources": [
+            "rss"
+          ],
+          "time": "4d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "Austrian operators question EU compatibility of “no payment, no licence” rule",
@@ -12191,7 +12338,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12204,7 +12351,7 @@
           "sources": [
             "rss"
           ],
-          "time": "3d",
+          "time": "4d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12261,6 +12408,19 @@
           "velocity": "cooling",
           "tag": "signal",
           "source": "SBC News"
+        },
+        {
+          "title": "Latin America and the Caribbean to Reach 12.6 Million Water AMI Endpoints by 2031",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/23/latin-america-and-the-caribbean-to-reach-12-6-million-water-ami-endpoints-by-2031/",
+          "sources": [
+            "rss"
+          ],
+          "time": "4d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "market",
+          "source": "IoT Business News"
         },
         {
           "title": "Domywork2006/AquaPredict",
@@ -12321,7 +12481,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12334,7 +12494,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12347,11 +12507,24 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "iGB"
+        },
+        {
+          "title": "Connected spinal cord stimulators and the limits of device data",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/22/connected-spinal-cord-stimulators-and-the-limits-of-device-data/",
+          "sources": [
+            "rss"
+          ],
+          "time": "5d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "achmad-rufi/Portable-tool-for-measuring-pH-and-IOT-in-fish-ponds",
@@ -12438,7 +12611,7 @@
           "sources": [
             "gh"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12451,7 +12624,7 @@
           "sources": [
             "rss"
           ],
-          "time": "5d",
+          "time": "6d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12523,9 +12696,9 @@
           "source": "GitHub"
         },
         {
-          "title": "Hazardous-ri/pollutrack-demo",
+          "title": "subbugangaraju790-cell/iotfarming",
           "summary": "",
-          "url": "https://github.com/Hazardous-ri/pollutrack-demo",
+          "url": "https://github.com/subbugangaraju790-cell/iotfarming",
           "sources": [
             "gh"
           ],
@@ -12536,13 +12709,52 @@
           "source": "GitHub"
         },
         {
+          "title": "Aftermarket Car Telematics to Reach 138.5 Million Active Devices by 2030",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/20/aftermarket-car-telematics-to-reach-138-5-million-active-devices-by-2030/",
+          "sources": [
+            "rss"
+          ],
+          "time": "7d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "market",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "Hazardous-ri/pollutrack-demo",
+          "summary": "",
+          "url": "https://github.com/Hazardous-ri/pollutrack-demo",
+          "sources": [
+            "gh"
+          ],
+          "time": "8d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "GitHub"
+        },
+        {
+          "title": "LoRaWAN Standard Enables Network Switching for Deployed IoT Fleets",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/18/lorawan-standard-enables-network-switching-for-deployed-iot-fleets/",
+          "sources": [
+            "rss"
+          ],
+          "time": "9d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
+        },
+        {
           "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
           "summary": "",
           "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
           "sources": [
             "rss"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12555,7 +12767,7 @@
           "sources": [
             "rss"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12568,11 +12780,50 @@
           "sources": [
             "gh"
           ],
-          "time": "8d",
+          "time": "9d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "GitHub"
+        },
+        {
+          "title": "Australia and New Zealand Could Reach 3 Million Fleet Management Systems by 2030",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/18/australia-and-new-zealand-could-reach-3-million-fleet-management-systems-by-2030/",
+          "sources": [
+            "rss"
+          ],
+          "time": "9d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "market",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "Missing Remote Monitoring Data Delays Care, Vodafone IoT Survey Finds",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/18/missing-remote-monitoring-data-delays-care-vodafone-iot-survey-finds/",
+          "sources": [
+            "rss"
+          ],
+          "time": "9d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "Beyond Location Tracking: How to Turn GPS Data into Better Fleet Operations",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/18/beyond-location-tracking-how-to-turn-gps-data-into-better-fleet-operations/",
+          "sources": [
+            "rss"
+          ],
+          "time": "9d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "chlorcale/DACN_IoT_AquaCulture",
@@ -12601,13 +12852,26 @@
           "source": "GitHub"
         },
         {
+          "title": "From Prototype to Production: What Really Matters for Industrial RAM and SSDs",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/17/from-prototype-to-production-what-really-matters-for-industrial-ram-and-ssds/",
+          "sources": [
+            "rss"
+          ],
+          "time": "10d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
+        },
+        {
           "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
           "summary": "",
           "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
           "sources": [
             "rss"
           ],
-          "time": "10d",
+          "time": "11d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12620,11 +12884,37 @@
           "sources": [
             "gh"
           ],
-          "time": "10d",
+          "time": "11d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "GitHub"
+        },
+        {
+          "title": "Why PPC Agencies Should Own Lead Quality for IoT Vendors",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/15/why-ppc-agencies-should-own-lead-quality-for-iot-vendors/",
+          "sources": [
+            "rss"
+          ],
+          "time": "12d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "European Fleet Management Systems to Reach 32.6 Million by 2030",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/15/european-fleet-management-systems-to-reach-32-6-million-by-2030/",
+          "sources": [
+            "rss"
+          ],
+          "time": "12d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "market",
+          "source": "IoT Business News"
         },
         {
           "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -12659,11 +12949,37 @@
           "sources": [
             "gh"
           ],
-          "time": "12d",
+          "time": "13d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
           "source": "GitHub"
+        },
+        {
+          "title": "Quectel Launches Compact, Low-Power BLE 5.4 Module for IoT Devices",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/14/quectel-launches-compact-low-power-ble-5-4-module-for-iot-devices/",
+          "sources": [
+            "rss"
+          ],
+          "time": "13d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "tool",
+          "source": "IoT Business News"
+        },
+        {
+          "title": "North American Tech Leaders Unite to Shape a Commercially Viable 6G",
+          "summary": "",
+          "url": "https://iotbusinessnews.com/2026/12/14/north-american-tech-leaders-unite-to-shape-a-commercially-viable-6g/",
+          "sources": [
+            "rss"
+          ],
+          "time": "13d",
+          "score": 41,
+          "velocity": "cooling",
+          "tag": "signal",
+          "source": "IoT Business News"
         },
         {
           "title": "Call for robot holiday videos 2026",
@@ -12711,7 +13027,7 @@
           "sources": [
             "rss"
           ],
-          "time": "15d",
+          "time": "16d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12724,7 +13040,7 @@
           "sources": [
             "rss"
           ],
-          "time": "15d",
+          "time": "16d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12750,7 +13066,7 @@
           "sources": [
             "rss"
           ],
-          "time": "18d",
+          "time": "19d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12776,7 +13092,7 @@
           "sources": [
             "rss"
           ],
-          "time": "21d",
+          "time": "22d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12789,7 +13105,7 @@
           "sources": [
             "rss"
           ],
-          "time": "22d",
+          "time": "23d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12802,7 +13118,7 @@
           "sources": [
             "rss"
           ],
-          "time": "22d",
+          "time": "23d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12815,7 +13131,7 @@
           "sources": [
             "rss"
           ],
-          "time": "25d",
+          "time": "26d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12832,19 +13148,6 @@
           "score": 41,
           "velocity": "cooling",
           "tag": "tool",
-          "source": "Robohub"
-        },
-        {
-          "title": "Robot Talk Episode 172 – Robots that learn like children, with Leticia Mara Berto",
-          "summary": "",
-          "url": "https://robohub.org/robot-talk-episode-172-robots-that-learn-like-children-with-leticia-mara-berto/",
-          "sources": [
-            "rss"
-          ],
-          "time": "29d",
-          "score": 41,
-          "velocity": "cooling",
-          "tag": "signal",
           "source": "Robohub"
         },
         {
@@ -12880,7 +13183,7 @@
           "sources": [
             "rss"
           ],
-          "time": "1366d",
+          "time": "1367d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",
@@ -12945,7 +13248,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "market",
@@ -12958,7 +13261,7 @@
           "sources": [
             "rss"
           ],
-          "time": "4d",
+          "time": "5d",
           "score": 41,
           "velocity": "cooling",
           "tag": "signal",

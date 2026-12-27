@@ -26,6 +26,19 @@
       "TinyML": 9
     }
   },
+  "LoRaWAN": {
+    "type": "Protocol",
+    "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
+    "mentions_this_week": 15,
+    "mentions_prev_week": 9,
+    "change_pct": 67,
+    "trend": "rising",
+    "co_occurs_with": {
+      "LoRA": 8,
+      "ESP32": 6,
+      "DO (Dissolved Oxygen)": 5
+    }
+  },
   "TinyML": {
     "type": "AI/ML",
     "description_vi": "Kỹ thuật chạy mô hình máy học trực tiếp trên vi điều khiển không cần điện toán đám mây",
@@ -47,19 +60,6 @@
     "trend": "new",
     "co_occurs_with": {
       "Computer Vision": 1
-    }
-  },
-  "LoRaWAN": {
-    "type": "Protocol",
-    "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
-    "mentions_this_week": 14,
-    "mentions_prev_week": 9,
-    "change_pct": 56,
-    "trend": "rising",
-    "co_occurs_with": {
-      "LoRA": 8,
-      "ESP32": 6,
-      "DO (Dissolved Oxygen)": 5
     }
   },
   "LLM": {
@@ -165,6 +165,17 @@
       "Ultrasonic": 2
     }
   },
+  "BLE": {
+    "type": "Protocol",
+    "description_vi": "Bluetooth năng lượng thấp (Bluetooth Low Energy) kết nối tầm gần tiết kiệm pin",
+    "mentions_this_week": 5,
+    "mentions_prev_week": 1,
+    "change_pct": 400,
+    "trend": "rising",
+    "co_occurs_with": {
+      "RISC-V": 2
+    }
+  },
   "Transformers": {
     "type": "AI/ML",
     "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
@@ -188,17 +199,6 @@
       "MQTT": 4,
       "Turbidity": 2,
       "Ultrasonic": 2
-    }
-  },
-  "BLE": {
-    "type": "Protocol",
-    "description_vi": "Bluetooth năng lượng thấp (Bluetooth Low Energy) kết nối tầm gần tiết kiệm pin",
-    "mentions_this_week": 4,
-    "mentions_prev_week": 1,
-    "change_pct": 300,
-    "trend": "rising",
-    "co_occurs_with": {
-      "RISC-V": 2
     }
   },
   "NB-IoT": {
