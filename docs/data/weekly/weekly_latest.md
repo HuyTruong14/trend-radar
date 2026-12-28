@@ -2,7 +2,7 @@
 
 **Khoảng thời gian:** 2026-12-22 đến 2026-12-28  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-28 04:42 (giờ VN)  
+**Tạo lúc:** 2026-12-28 10:52 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W52) | Tuần này (W53) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 883 | **906** | +23 (+2.6%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 907 | **906** | -1 (-0.1%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 883 | **908** | +25 (+2.8%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 907 | **884** | -23 (-2.5%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 4 | **1** | -3 (-75.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 131 | **132** | +1 (+0.8%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 772 | **773** | +1 (+0.1%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 131 | **129** | -2 (-1.5%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 772 | **754** | -18 (-2.3%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -26,7 +26,7 @@
 | 2 | [Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows](https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: Deere paid $251m for |
 | 3 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway |
 | 4 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues |
-| 5 | [The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: The best of times, th |
+| 5 | [Happy holidays robot videos](https://robohub.org/happy-holidays-robot-videos/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: Happy holidays robot videos |
 
 ---
 
@@ -37,8 +37,8 @@
 | [Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows](https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows) | **Gọi vốn** | **$251M** | Nông nghiệp | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **Gọi vốn** | **$20K** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **Gọi vốn** | **$1.8B** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
-| [Black Forest Labs acquires mimic robotics](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/) | **M&A** | **N/A** | Robotics | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
-| [Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/) | **Gọi vốn** | **$183M** | Robotics | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
+| [WSF Odds: €724.5m in turnover – what’s driving the growth of football props?](https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/) | **Gọi vốn** | **€724.5M** | iGaming & Betting | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
+| [The back office stack that actually survived our first year (and what we killed) (I will not promote)](https://www.reddit.com/r/startups/comments/1xp20c6/the_back_office_stack_that_actually_survived_our/) | **Gọi vốn** | **N/A** | Công nghệ & Startup | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 
 ---
 
@@ -74,13 +74,13 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W53) | Tuần trước (W52) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **44** | 44 | `0%` | ➡️ Ổn định |
+| **Robotics** | **42** | 44 | `-5%` | ➡️ Ổn định |
+| **ESP32** | **23** | 16 | `+44%` | 🚀 Tăng mạnh |
 | **Sensor** | **20** | 20 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
-| **ESP32** | **16** | 16 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
-| **Humanoid** | **12** | 12 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
+| **Humanoid** | **11** | 12 | `-8%` | ➡️ Ổn định |
 | **LoRaWAN** | **9** | 14 | `-36%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |

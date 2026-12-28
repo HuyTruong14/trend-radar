@@ -65,7 +65,7 @@
   "Raspberry Pi": {
     "type": "Hardware",
     "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
-    "mentions_this_week": 13,
+    "mentions_this_week": 12,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -85,17 +85,6 @@
       "Transformers": 1
     }
   },
-  "Humanoid": {
-    "type": "Robotics",
-    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 12,
-    "mentions_prev_week": 7,
-    "change_pct": 71,
-    "trend": "rising",
-    "co_occurs_with": {
-      "ROS2": 5
-    }
-  },
   "RISC-V": {
     "type": "Hardware",
     "description_vi": "Kiến trúc tập lệnh (ISA) mở cho phép tự do thiết kế chip không phụ thuộc bản quyền",
@@ -105,6 +94,17 @@
     "trend": "rising",
     "co_occurs_with": {
       "BLE": 2
+    }
+  },
+  "Humanoid": {
+    "type": "Robotics",
+    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+    "mentions_this_week": 11,
+    "mentions_prev_week": 7,
+    "change_pct": 57,
+    "trend": "rising",
+    "co_occurs_with": {
+      "ROS2": 5
     }
   },
   "ROS2": {
@@ -131,15 +131,6 @@
       "Raspberry Pi": 4
     }
   },
-  "Arduino": {
-    "type": "Hardware",
-    "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
-    "mentions_this_week": 8,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "LoRA": {
     "type": "AI/ML",
     "description_vi": "Phương pháp tinh chỉnh mô hình ngôn ngữ bằng ma trận rank thấp siêu tiết kiệm bộ nhớ",
@@ -150,6 +141,15 @@
     "co_occurs_with": {
       "LoRaWAN": 8
     }
+  },
+  "Arduino": {
+    "type": "Hardware",
+    "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
+    "mentions_this_week": 7,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "MQTT": {
     "type": "Protocol",
@@ -243,20 +243,6 @@
     "trend": "new",
     "co_occurs_with": {}
   },
-  "Turbidity": {
-    "type": "Sensor",
-    "description_vi": "Cảm biến quang học đo độ đục của nước để đánh giá chất lượng và phù sa lơ lửng",
-    "mentions_this_week": 3,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "ESP32": 3,
-      "ESP32-S3": 2,
-      "MQTT": 2,
-      "Ultrasonic": 2
-    }
-  },
   "Actuator": {
     "type": "Hardware",
     "description_vi": "Cơ cấu chấp hành (động cơ servo, van điện từ, relay) thực hiện hành vi vật lý",
@@ -309,6 +295,20 @@
     "trend": "new",
     "co_occurs_with": {
       "LoRaWAN": 5
+    }
+  },
+  "Turbidity": {
+    "type": "Sensor",
+    "description_vi": "Cảm biến quang học đo độ đục của nước để đánh giá chất lượng và phù sa lơ lửng",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {
+      "ESP32": 3,
+      "ESP32-S3": 2,
+      "MQTT": 2,
+      "Ultrasonic": 2
     }
   },
   "Coral": {
@@ -366,15 +366,6 @@
     "co_occurs_with": {
       "ROS2": 4
     }
-  },
-  "AMR": {
-    "type": "Robotics",
-    "description_vi": "Robot di động tự hành (Autonomous Mobile Robot) vận chuyển hàng trong kho và trang trại",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
   },
   "ESP32-C6": {
     "type": "Hardware",
@@ -622,6 +613,15 @@
   "Water Level": {
     "type": "Sensor",
     "description_vi": "Cảm biến giám sát mức nước và cảnh báo tràn ngập hoặc cạn ao",
+    "mentions_this_week": 0,
+    "mentions_prev_week": 0,
+    "change_pct": 0,
+    "trend": "stable",
+    "co_occurs_with": {}
+  },
+  "AMR": {
+    "type": "Robotics",
+    "description_vi": "Robot di động tự hành (Autonomous Mobile Robot) vận chuyển hàng trong kho và trang trại",
     "mentions_this_week": 0,
     "mentions_prev_week": 0,
     "change_pct": 0,
