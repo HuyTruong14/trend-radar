@@ -2,7 +2,7 @@
 
 **Khoảng thời gian:** 2026-12-22 đến 2026-12-28  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-28 10:52 (giờ VN)  
+**Tạo lúc:** 2026-12-28 22:06 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W52) | Tuần này (W53) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 883 | **908** | +25 (+2.8%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 907 | **884** | -23 (-2.5%) | Chất lượng cơ hội ổn định |
-| 🔴 **Build-ready (9/9)** | 4 | **1** | -3 (-75.0%) | Đúng ngách IoT & cảm biến nước |
+| **Tổng tín hiệu đầu vào** | 883 | **863** | -20 (-2.3%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 907 | **887** | -20 (-2.2%) | Chất lượng cơ hội ổn định |
+| 🔴 **Build-ready (9/9)** | 4 | **3** | -1 (-25.0%) | Đúng ngách IoT & cảm biến nước |
 | 🟡 **Research (7–8/9)** | 131 | **129** | -2 (-1.5%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 772 | **754** | -18 (-2.3%) | Dòng tín hiệu thị trường rộng |
+| ⚪ **Watch (4–6/9)** | 772 | **755** | -17 (-2.2%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -22,11 +22,11 @@
 
 | # | Tiêu đề dự án / Repo | Điểm | Stage | Loại tín hiệu | Tóm tắt cơ hội (summary_vi) |
 |---|---|:---:|:---:|---|---|
-| 1 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 2 | [Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows](https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: Deere paid $251m for |
-| 3 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway |
-| 4 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues |
-| 5 | [Happy holidays robot videos](https://robohub.org/happy-holidays-robot-videos/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: Happy holidays robot videos |
+| 1 | [nazaa-arch/agritech-aquaculture-iot-copilot](https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Copilot AI tư vấn kỹ thuật và kiểm soát ao nuôi thủy sản |
+| 2 | [gatbyte/eztank-smart-aquaculture](https://github.com/gatbyte/eztank-smart-aquaculture) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
+| 3 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
+| 4 | [Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows](https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: Deere paid $251m for |
+| 5 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway |
 
 ---
 
@@ -74,18 +74,18 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W53) | Tuần trước (W52) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **42** | 44 | `-5%` | ➡️ Ổn định |
+| **Robotics** | **46** | 44 | `+5%` | 📈 Tăng nhẹ |
 | **ESP32** | **23** | 16 | `+44%` | 🚀 Tăng mạnh |
 | **Sensor** | **20** | 20 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
+| **LoRaWAN** | **14** | 14 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
 | **Humanoid** | **11** | 12 | `-8%` | ➡️ Ổn định |
-| **LoRaWAN** | **9** | 14 | `-36%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
-| **BLE** | **4** | 2 | `+100%` | 🚀 Tăng mạnh |
 | **MQTT** | **4** | 4 | `0%` | ➡️ Ổn định |
+| **BLE** | **2** | 2 | `0%` | ➡️ Ổn định |
 | **Computer Vision** | **1** | 1 | `0%` | ➡️ Ổn định |
 | **STM32** | **0** | 0 | `0%` | ➡️ Ổn định |
 
@@ -96,11 +96,11 @@
 - **`SaaS`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`OpenAI`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`DeepMind`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`StrictlyVC`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`BeagleBoard`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`PocketBeagle`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 

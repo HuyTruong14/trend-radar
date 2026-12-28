@@ -2,14 +2,14 @@
   "week": "W53",
   "start_date": "2026-12-22",
   "end_date": "2026-12-28",
-  "created_at": "2026-12-28T10:52:39.023316+07:00",
+  "created_at": "2026-12-28T22:06:03.070598+07:00",
   "previous_week": "W52",
   "stats": {
-    "total_signals": 908,
-    "total_opportunities": 884,
-    "build_ready": 1,
+    "total_signals": 863,
+    "total_opportunities": 887,
+    "build_ready": 3,
     "research": 129,
-    "watch": 754
+    "watch": 755
   },
   "prev_stats": {
     "total_signals": 883,
@@ -19,6 +19,30 @@
     "watch": 772
   },
   "top_opportunities": [
+    {
+      "id": "opp_2026_1206_03a424c4",
+      "title": "nazaa-arch/agritech-aquaculture-iot-copilot",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Copilot AI tư vấn kỹ thuật và kiểm soát ao nuôi thủy sản",
+      "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
+    },
+    {
+      "id": "opp_2026_1216_372b4192",
+      "title": "gatbyte/eztank-smart-aquaculture",
+      "total": 9,
+      "stage": "build_ready",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
+      "url": "https://github.com/gatbyte/eztank-smart-aquaculture"
+    },
     {
       "id": "opp_2026_1118_788864f8",
       "title": "harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT",
@@ -54,30 +78,6 @@
       ],
       "summary_vi": "Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway",
       "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
-    },
-    {
-      "id": "opp_2026_1211_519a44d3",
-      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues",
-      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
-    },
-    {
-      "id": "opp_2026_1223_cb28cc6d",
-      "title": "Happy holidays robot videos",
-      "total": 8,
-      "stage": "research",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Cơ hội công nghệ và giải pháp mới: Happy holidays robot videos",
-      "url": "https://robohub.org/happy-holidays-robot-videos/"
     }
   ],
   "funding_deals": [
@@ -202,9 +202,9 @@
       "change_pct": 0
     },
     "LoRaWAN": {
-      "count": 9,
+      "count": 14,
       "prev_week": 14,
-      "change_pct": -36
+      "change_pct": 0
     },
     "RP2350": {
       "count": 8,
@@ -237,9 +237,9 @@
       "change_pct": 0
     },
     "BLE": {
-      "count": 4,
+      "count": 2,
       "prev_week": 2,
-      "change_pct": 100
+      "change_pct": 0
     },
     "MQTT": {
       "count": 4,
@@ -252,9 +252,9 @@
       "change_pct": -8
     },
     "Robotics": {
-      "count": 42,
+      "count": 46,
       "prev_week": 44,
-      "change_pct": -5
+      "change_pct": 5
     },
     "Sensor": {
       "count": 20,
@@ -266,11 +266,11 @@
     "SaaS",
     "OpenAI",
     "AutoModerator",
-    "ChatGPT",
     "LR2021",
+    "DeepMind",
+    "ChatGPT",
     "StrictlyVC",
-    "BeagleBoard",
-    "PocketBeagle"
+    "BeagleBoard"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",
