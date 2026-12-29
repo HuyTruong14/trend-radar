@@ -1,48 +1,24 @@
 {
   "week": "W53",
-  "start_date": "2026-12-22",
-  "end_date": "2026-12-28",
-  "created_at": "2026-12-28T22:06:03.070598+07:00",
-  "previous_week": "W52",
+  "start_date": "2026-12-23",
+  "end_date": "2026-12-29",
+  "created_at": "2026-12-29T08:24:22.846046+07:00",
+  "previous_week": "W53",
   "stats": {
+    "total_signals": 940,
+    "total_opportunities": 892,
+    "build_ready": 1,
+    "research": 135,
+    "watch": 756
+  },
+  "prev_stats": {
     "total_signals": 863,
     "total_opportunities": 887,
     "build_ready": 3,
     "research": 129,
     "watch": 755
   },
-  "prev_stats": {
-    "total_signals": 883,
-    "total_opportunities": 907,
-    "build_ready": 4,
-    "research": 131,
-    "watch": 772
-  },
   "top_opportunities": [
-    {
-      "id": "opp_2026_1206_03a424c4",
-      "title": "nazaa-arch/agritech-aquaculture-iot-copilot",
-      "total": 9,
-      "stage": "build_ready",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Copilot AI tư vấn kỹ thuật và kiểm soát ao nuôi thủy sản",
-      "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
-    },
-    {
-      "id": "opp_2026_1216_372b4192",
-      "title": "gatbyte/eztank-smart-aquaculture",
-      "total": 9,
-      "stage": "build_ready",
-      "signal_type": [
-        "price_shift",
-        "tech_cheap"
-      ],
-      "summary_vi": "Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản",
-      "url": "https://github.com/gatbyte/eztank-smart-aquaculture"
-    },
     {
       "id": "opp_2026_1118_788864f8",
       "title": "harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT",
@@ -68,6 +44,18 @@
       "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows"
     },
     {
+      "id": "opp_2026_1217_1c08b8d6",
+      "title": "The best of times, the worst of times: robotics investing in 2026",
+      "total": 8,
+      "stage": "research",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Ứng dụng robot tự hành và công nghệ điều khiển thông minh: The best of times, th",
+      "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/"
+    },
+    {
       "id": "opp_2026_1024_55c0af0b",
       "title": "How we bootstrapped our hardware IoT gateway to $20k MRR without VC",
       "total": 8,
@@ -78,6 +66,18 @@
       ],
       "summary_vi": "Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway",
       "url": "https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/"
+    },
+    {
+      "id": "opp_2026_1211_519a44d3",
+      "title": "IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030",
+      "total": 8,
+      "stage": "research",
+      "signal_type": [
+        "price_shift",
+        "tech_cheap"
+      ],
+      "summary_vi": "Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues",
+      "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
     }
   ],
   "funding_deals": [
@@ -106,20 +106,20 @@
       "url": "https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/"
     },
     {
+      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+      "type": "Gọi vốn",
+      "amount": "$183M",
+      "sector": "robotics",
+      "sector_vi": "Robotics",
+      "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/"
+    },
+    {
       "title": "WSF Odds: €724.5m in turnover – what’s driving the growth of football props?",
       "type": "Gọi vốn",
       "amount": "€724.5M",
       "sector": "igaming",
       "sector_vi": "iGaming & Betting",
       "url": "https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/"
-    },
-    {
-      "title": "The back office stack that actually survived our first year (and what we killed) (I will not promote)",
-      "type": "Gọi vốn",
-      "amount": "N/A",
-      "sector": "other",
-      "sector_vi": "Công nghệ & Startup",
-      "url": "https://www.reddit.com/r/startups/comments/1xp20c6/the_back_office_stack_that_actually_survived_our/"
     }
   ],
   "hot_topics": {
@@ -193,8 +193,8 @@
   "tech_frequency": {
     "ESP32": {
       "count": 23,
-      "prev_week": 16,
-      "change_pct": 44
+      "prev_week": 23,
+      "change_pct": 0
     },
     "TinyML": {
       "count": 15,
@@ -202,9 +202,9 @@
       "change_pct": 0
     },
     "LoRaWAN": {
-      "count": 14,
+      "count": 9,
       "prev_week": 14,
-      "change_pct": 0
+      "change_pct": -36
     },
     "RP2350": {
       "count": 8,
@@ -237,9 +237,9 @@
       "change_pct": 0
     },
     "BLE": {
-      "count": 2,
+      "count": 4,
       "prev_week": 2,
-      "change_pct": 0
+      "change_pct": 100
     },
     "MQTT": {
       "count": 4,
@@ -248,13 +248,13 @@
     },
     "Humanoid": {
       "count": 11,
-      "prev_week": 12,
-      "change_pct": -8
+      "prev_week": 11,
+      "change_pct": 0
     },
     "Robotics": {
-      "count": 46,
-      "prev_week": 44,
-      "change_pct": 5
+      "count": 69,
+      "prev_week": 46,
+      "change_pct": 50
     },
     "Sensor": {
       "count": 20,
@@ -267,10 +267,10 @@
     "OpenAI",
     "AutoModerator",
     "LR2021",
-    "DeepMind",
     "ChatGPT",
     "StrictlyVC",
-    "BeagleBoard"
+    "BeagleBoard",
+    "PocketBeagle"
   ],
   "disruption_snapshot": {
     "most_disrupted_skill": "Viết mã Boilerplate CRUD & API cơ bản",
