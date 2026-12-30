@@ -62,26 +62,6 @@
       "ESP32": 8
     }
   },
-  "LLM": {
-    "type": "AI/ML",
-    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
-    "mentions_this_week": 13,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "Humanoid": {
-    "type": "Robotics",
-    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
-    "mentions_this_week": 13,
-    "mentions_prev_week": 7,
-    "change_pct": 86,
-    "trend": "rising",
-    "co_occurs_with": {
-      "ROS2": 5
-    }
-  },
   "Raspberry Pi": {
     "type": "Hardware",
     "description_vi": "Máy tính đơn bo mạch (SBC) Linux đa năng cho gateway IoT và server mini",
@@ -92,6 +72,26 @@
     "co_occurs_with": {
       "RP2350": 4,
       "RP2040": 2
+    }
+  },
+  "LLM": {
+    "type": "AI/ML",
+    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
+    "mentions_this_week": 12,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
+  "Humanoid": {
+    "type": "Robotics",
+    "description_vi": "Robot dạng người có hai chân và cánh tay thao tác vật lý trong môi trường con người",
+    "mentions_this_week": 12,
+    "mentions_prev_week": 7,
+    "change_pct": 71,
+    "trend": "rising",
+    "co_occurs_with": {
+      "ROS2": 5
     }
   },
   "RISC-V": {
@@ -157,7 +157,7 @@
   "Arduino": {
     "type": "Hardware",
     "description_vi": "Nền tảng phần cứng mã nguồn mở thông dụng cho tạo mẫu điện tử nhanh",
-    "mentions_this_week": 6,
+    "mentions_this_week": 5,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
@@ -197,6 +197,15 @@
     "trend": "new",
     "co_occurs_with": {}
   },
+  "Transformers": {
+    "type": "AI/ML",
+    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
+    "mentions_this_week": 4,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
   "Ultrasonic": {
     "type": "Sensor",
     "description_vi": "Cảm biến sóng siêu âm đo khoảng cách và mực nước bồn chứa/ao nuôi không tiếp xúc",
@@ -224,15 +233,6 @@
   "Matter": {
     "type": "Protocol",
     "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
-    "mentions_this_week": 3,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
-  "Transformers": {
-    "type": "AI/ML",
-    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
     "mentions_this_week": 3,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -282,9 +282,9 @@
       "Drone": 1
     }
   },
-  "SLM": {
-    "type": "AI/ML",
-    "description_vi": "Mô hình ngôn ngữ nhỏ (<7B tham số) tối ưu để chạy offline trên máy tính cá nhân hoặc chip biên",
+  "Node-RED": {
+    "type": "Platform",
+    "description_vi": "Công cụ lập trình trực quan luồng dữ liệu dựa trên Node.js cho kết nối thiết bị phần cứng",
     "mentions_this_week": 2,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -319,6 +319,15 @@
   "Coral": {
     "type": "Hardware",
     "description_vi": "Module tăng tốc Edge TPU của Google để suy luận mô hình học sâu tại biên",
+    "mentions_this_week": 1,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
+  "SLM": {
+    "type": "AI/ML",
+    "description_vi": "Mô hình ngôn ngữ nhỏ (<7B tham số) tối ưu để chạy offline trên máy tính cá nhân hoặc chip biên",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -474,15 +483,6 @@
   "TensorFlow Lite": {
     "type": "AI/ML",
     "description_vi": "Bộ thư viện tối ưu hóa suy luận mô hình TensorFlow cho thiết bị di động và nhúng",
-    "mentions_this_week": 0,
-    "mentions_prev_week": 0,
-    "change_pct": 0,
-    "trend": "stable",
-    "co_occurs_with": {}
-  },
-  "Node-RED": {
-    "type": "Platform",
-    "description_vi": "Công cụ lập trình trực quan luồng dữ liệu dựa trên Node.js cho kết nối thiết bị phần cứng",
     "mentions_this_week": 0,
     "mentions_prev_week": 0,
     "change_pct": 0,
