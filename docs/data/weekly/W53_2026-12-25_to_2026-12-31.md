@@ -2,7 +2,7 @@
 
 **Khoảng thời gian:** 2026-12-25 đến 2026-12-31  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-31 11:17 (giờ VN)  
+**Tạo lúc:** 2026-12-31 20:41 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W53) | Tuần này (W53) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 910 | **939** | +29 (+3.2%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 920 | **888** | -32 (-3.5%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 910 | **943** | +33 (+3.6%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 920 | **897** | -23 (-2.5%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 3 | **1** | -2 (-66.7%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 139 | **135** | -4 (-2.9%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 778 | **752** | -26 (-3.3%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 139 | **136** | -3 (-2.2%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 778 | **760** | -18 (-2.3%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -74,12 +74,12 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W53) | Tuần trước (W53) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **70** | 71 | `-1%` | ➡️ Ổn định |
+| **Robotics** | **69** | 71 | `-3%` | ➡️ Ổn định |
+| **Sensor** | **24** | 20 | `+20%` | 📈 Tăng nhẹ |
 | **ESP32** | **23** | 23 | `0%` | ➡️ Ổn định |
-| **Sensor** | **20** | 20 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
-| **Humanoid** | **12** | 12 | `0%` | ➡️ Ổn định |
+| **Humanoid** | **14** | 12 | `+17%` | 📈 Tăng nhẹ |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **LoRaWAN** | **8** | 14 | `-43%` | ➡️ Ổn định |
@@ -98,9 +98,9 @@
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`SinhalaSafe`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`StrictlyVC`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`BeagleBoard`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`PocketBeagle`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 
