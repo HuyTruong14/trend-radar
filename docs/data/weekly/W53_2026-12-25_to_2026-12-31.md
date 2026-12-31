@@ -2,7 +2,7 @@
 
 **Khoảng thời gian:** 2026-12-25 đến 2026-12-31  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-31 06:07 (giờ VN)  
+**Tạo lúc:** 2026-12-31 11:17 (giờ VN)  
 
 ---
 
@@ -11,10 +11,10 @@
 | Chỉ số quan trắc | Tuần trước (W53) | Tuần này (W53) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
 | **Tổng tín hiệu đầu vào** | 910 | **939** | +29 (+3.2%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 920 | **923** | +3 (+0.3%) | Chất lượng cơ hội ổn định |
+| **Tổng số cơ hội lọc được** | 920 | **888** | -32 (-3.5%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 3 | **1** | -2 (-66.7%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 139 | **141** | +2 (+1.4%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 778 | **781** | +3 (+0.4%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 139 | **135** | -4 (-2.9%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 778 | **752** | -26 (-3.3%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -23,10 +23,10 @@
 | # | Tiêu đề dự án / Repo | Điểm | Stage | Loại tín hiệu | Tóm tắt cơ hội (summary_vi) |
 |---|---|:---:|:---:|---|---|
 | 1 | [harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT](https://github.com/harispidy07/IoT-Based-Smart-Aquaculture-Water-Monitoring-Using-KiwisIoT) | **🔴 9/9** | `build_ready` | `price_shift, tech_cheap` | Giải pháp số hóa quản lý ao nuôi và trang trại thủy sản |
-| 2 | [Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows](https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: Deere paid $251m for |
-| 3 | [The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: The best of times, th |
-| 4 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway |
-| 5 | [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: IoT Connectivity Management Platform Revenues |
+| 2 | [10 robotics funding deals worth more than $1B in 2026](https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: 10 robotics funding d |
+| 3 | [Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows](https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: Deere paid $251m for |
+| 4 | [The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Ứng dụng robot tự hành và công nghệ điều khiển thông minh: The best of times, th |
+| 5 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **⚡ 8/9** | `research` | `price_shift, tech_cheap` | Cơ hội công nghệ và giải pháp mới: How we bootstrapped our hardware IoT gateway |
 
 ---
 
@@ -34,11 +34,11 @@
 
 | Thương vụ / Doanh nghiệp | Hình thức | Giá trị | Ngành chuẩn hóa | Chi tiết định hướng |
 |---|:---:|:---:|---|---|
+| [10 robotics funding deals worth more than $1B in 2026](https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/) | **Gọi vốn** | **$1B** | Robotics | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows](https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows) | **Gọi vốn** | **$251M** | Nông nghiệp | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [How we bootstrapped our hardware IoT gateway to $20k MRR without VC](https://www.reddit.com/r/startups/comments/1xe_bootstrap_iot/) | **Gọi vốn** | **$20K** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
-| [IoT Connectivity Management Platform Revenues to Reach $1.8 Billion by 2030](https://iotbusinessnews.com/2026/12/11/iot-connectivity-management-platform-revenues-to-reach-1-8-billion-by-2030/) | **Gọi vốn** | **$1.8B** | Phần cứng & IoT | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 | [Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/) | **Gọi vốn** | **$183M** | Robotics | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
-| [WSF Odds: €724.5m in turnover – what’s driving the growth of football props?](https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/) | **Gọi vốn** | **€724.5M** | iGaming & Betting | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
+| [The back office stack that actually survived our first year (and what we killed) (I will not promote)](https://www.reddit.com/r/startups/comments/1xp20c6/the_back_office_stack_that_actually_survived_our/) | **Gọi vốn** | **N/A** | Công nghệ & Startup | Dòng vốn tập trung vào phần cứng & giải pháp bền vững |
 
 ---
 
@@ -74,15 +74,15 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W53) | Tuần trước (W53) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **74** | 71 | `+4%` | 📈 Tăng nhẹ |
+| **Robotics** | **70** | 71 | `-1%` | ➡️ Ổn định |
 | **ESP32** | **23** | 23 | `0%` | ➡️ Ổn định |
 | **Sensor** | **20** | 20 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
 | **Humanoid** | **12** | 12 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
-| **LoRaWAN** | **9** | 14 | `-36%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
+| **LoRaWAN** | **8** | 14 | `-43%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
 | **BLE** | **4** | 2 | `+100%` | 🚀 Tăng mạnh |
 | **MQTT** | **4** | 4 | `0%` | ➡️ Ổn định |
@@ -98,9 +98,9 @@
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`SinhalaSafe`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`StrictlyVC`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`BeagleBoard`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`PocketBeagle`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 
