@@ -1,8 +1,8 @@
 # Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W53
 
-**Khoảng thời gian:** 2026-12-25 đến 2026-12-31  
+**Khoảng thời gian:** 2026-12-26 đến 2027-01-01  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2026-12-31 20:41 (giờ VN)  
+**Tạo lúc:** 2027-01-01 05:58 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W53) | Tuần này (W53) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 910 | **943** | +33 (+3.6%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 920 | **897** | -23 (-2.5%) | Chất lượng cơ hội ổn định |
-| 🔴 **Build-ready (9/9)** | 3 | **1** | -2 (-66.7%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 139 | **136** | -3 (-2.2%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 778 | **760** | -18 (-2.3%) | Dòng tín hiệu thị trường rộng |
+| **Tổng tín hiệu đầu vào** | 943 | **937** | -6 (-0.6%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 897 | **901** | +4 (+0.4%) | Chất lượng cơ hội ổn định |
+| 🔴 **Build-ready (9/9)** | 1 | **1** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
+| 🟡 **Research (7–8/9)** | 136 | **136** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 760 | **764** | +4 (+0.5%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -74,17 +74,17 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W53) | Tuần trước (W53) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **69** | 71 | `-3%` | ➡️ Ổn định |
-| **Sensor** | **24** | 20 | `+20%` | 📈 Tăng nhẹ |
+| **Robotics** | **69** | 69 | `0%` | ➡️ Ổn định |
+| **Sensor** | **24** | 24 | `0%` | ➡️ Ổn định |
 | **ESP32** | **23** | 23 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
-| **Humanoid** | **14** | 12 | `+17%` | 📈 Tăng nhẹ |
+| **Humanoid** | **14** | 14 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
-| **LoRaWAN** | **8** | 14 | `-43%` | ➡️ Ổn định |
+| **LoRaWAN** | **8** | 8 | `0%` | ➡️ Ổn định |
 | **RP2350** | **8** | 8 | `0%` | ➡️ Ổn định |
-| **BLE** | **4** | 2 | `+100%` | 🚀 Tăng mạnh |
+| **BLE** | **4** | 4 | `0%` | ➡️ Ổn định |
 | **MQTT** | **4** | 4 | `0%` | ➡️ Ổn định |
 | **Computer Vision** | **1** | 1 | `0%` | ➡️ Ổn định |
 | **STM32** | **0** | 0 | `0%` | ➡️ Ổn định |
@@ -98,9 +98,9 @@
 - **`AutoModerator`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`LR2021`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`ChatGPT`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
+- **`GamCare`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`StrictlyVC`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 - **`BeagleBoard`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
-- **`PocketBeagle`**: Thuật ngữ/mô hình phần cứng mới ghi nhận lần đầu trong các bài thảo luận và mã nguồn tuần này.
 
 ---
 
