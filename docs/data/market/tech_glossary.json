@@ -38,17 +38,6 @@
       "ESP32": 8
     }
   },
-  "Drone": {
-    "type": "Robotics",
-    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
-    "mentions_this_week": 15,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {
-      "Computer Vision": 1
-    }
-  },
   "LoRaWAN": {
     "type": "Protocol",
     "description_vi": "Giao thức mạng diện rộng không dây tầm xa, tiêu thụ năng lượng thấp cho cảm biến",
@@ -62,14 +51,16 @@
       "DO (Dissolved Oxygen)": 5
     }
   },
-  "LLM": {
-    "type": "AI/ML",
-    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
+  "Drone": {
+    "type": "Robotics",
+    "description_vi": "Thiết bị bay không người lái (UAV) phục vụ khảo sát địa hình, phun xịt và tuần tra",
     "mentions_this_week": 14,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
-    "co_occurs_with": {}
+    "co_occurs_with": {
+      "Computer Vision": 1
+    }
   },
   "Humanoid": {
     "type": "Robotics",
@@ -81,6 +72,15 @@
     "co_occurs_with": {
       "ROS2": 5
     }
+  },
+  "LLM": {
+    "type": "AI/ML",
+    "description_vi": "Mô hình ngôn ngữ lớn có khả năng hiểu, tạo sinh văn bản và lý luận phức tạp",
+    "mentions_this_week": 12,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "RISC-V": {
     "type": "Hardware",
@@ -188,15 +188,6 @@
       "Ultrasonic": 2
     }
   },
-  "Matter": {
-    "type": "Protocol",
-    "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
-    "mentions_this_week": 4,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "Ultrasonic": {
     "type": "Sensor",
     "description_vi": "Cảm biến sóng siêu âm đo khoảng cách và mực nước bồn chứa/ao nuôi không tiếp xúc",
@@ -221,18 +212,18 @@
     "trend": "new",
     "co_occurs_with": {}
   },
-  "NB-IoT": {
+  "Matter": {
     "type": "Protocol",
-    "description_vi": "Mạng di động băng hẹp chuẩn 3GPP cho truyền dữ liệu cảm biến ngầm và pin lâu",
+    "description_vi": "Tiêu chuẩn kết nối nhà thông minh hợp nhất trên nền tảng IPv6, Thread và WiFi",
     "mentions_this_week": 3,
     "mentions_prev_week": 0,
     "change_pct": 100,
     "trend": "new",
     "co_occurs_with": {}
   },
-  "Transformers": {
-    "type": "AI/ML",
-    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
+  "NB-IoT": {
+    "type": "Protocol",
+    "description_vi": "Mạng di động băng hẹp chuẩn 3GPP cho truyền dữ liệu cảm biến ngầm và pin lâu",
     "mentions_this_week": 3,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -270,6 +261,15 @@
     "co_occurs_with": {
       "Drone": 1
     }
+  },
+  "Transformers": {
+    "type": "AI/ML",
+    "description_vi": "Kiến trúc mạng nơ-ron dựa trên cơ chế Attention làm nền móng cho cuộc cách mạng AI hiện đại",
+    "mentions_this_week": 2,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
   },
   "Node-RED": {
     "type": "Platform",
@@ -316,15 +316,6 @@
       "Ultrasonic": 2
     }
   },
-  "RAG": {
-    "type": "AI/ML",
-    "description_vi": "Kỹ thuật kết hợp truy xuất tri thức ngoài (Retrieval) với mô hình tạo sinh (Generation)",
-    "mentions_this_week": 1,
-    "mentions_prev_week": 0,
-    "change_pct": 100,
-    "trend": "new",
-    "co_occurs_with": {}
-  },
   "SLM": {
     "type": "AI/ML",
     "description_vi": "Mô hình ngôn ngữ nhỏ (<7B tham số) tối ưu để chạy offline trên máy tính cá nhân hoặc chip biên",
@@ -355,6 +346,15 @@
   "Docker": {
     "type": "Platform",
     "description_vi": "Nền tảng ảo hóa container đóng gói ứng dụng chạy đồng nhất từ máy tính đến edge gateway",
+    "mentions_this_week": 1,
+    "mentions_prev_week": 0,
+    "change_pct": 100,
+    "trend": "new",
+    "co_occurs_with": {}
+  },
+  "IMU": {
+    "type": "Sensor",
+    "description_vi": "Khối đo quán tính (gia tốc kế + con quay hồi chuyển) định vị góc nghiêng và chuyển động",
     "mentions_this_week": 1,
     "mentions_prev_week": 0,
     "change_pct": 100,
@@ -447,6 +447,15 @@
   "WebSockets": {
     "type": "Protocol",
     "description_vi": "Kênh liên lạc song công thời gian thực giữa máy chủ và trình duyệt hoặc gateway",
+    "mentions_this_week": 0,
+    "mentions_prev_week": 0,
+    "change_pct": 0,
+    "trend": "stable",
+    "co_occurs_with": {}
+  },
+  "RAG": {
+    "type": "AI/ML",
+    "description_vi": "Kỹ thuật kết hợp truy xuất tri thức ngoài (Retrieval) với mô hình tạo sinh (Generation)",
     "mentions_this_week": 0,
     "mentions_prev_week": 0,
     "change_pct": 0,
@@ -573,15 +582,6 @@
   "Salinity": {
     "type": "Sensor",
     "description_vi": "Cảm biến đo độ mặn của nước lợ và nước biển trong ao tôm cá",
-    "mentions_this_week": 0,
-    "mentions_prev_week": 0,
-    "change_pct": 0,
-    "trend": "stable",
-    "co_occurs_with": {}
-  },
-  "IMU": {
-    "type": "Sensor",
-    "description_vi": "Khối đo quán tính (gia tốc kế + con quay hồi chuyển) định vị góc nghiêng và chuyển động",
     "mentions_this_week": 0,
     "mentions_prev_week": 0,
     "change_pct": 0,
