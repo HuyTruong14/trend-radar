@@ -1,8 +1,8 @@
 # Báo Cáo Xu Hướng Thị Trường & Cơ Hội Tuần W53
 
-**Khoảng thời gian:** 2026-12-26 đến 2027-01-01  
+**Khoảng thời gian:** 2026-12-27 đến 2027-01-02  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2027-01-01 21:11 (giờ VN)  
+**Tạo lúc:** 2027-01-02 06:02 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W53) | Tuần này (W53) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 943 | **903** | -40 (-4.2%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 897 | **874** | -23 (-2.6%) | Chất lượng cơ hội ổn định |
-| 🔴 **Build-ready (9/9)** | 1 | **0** | -1 (-100.0%) | Đúng ngách IoT & cảm biến nước |
+| **Tổng tín hiệu đầu vào** | 903 | **930** | +27 (+3.0%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 874 | **875** | +1 (+0.1%) | Chất lượng cơ hội ổn định |
+| 🔴 **Build-ready (9/9)** | 0 | **0** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
 | 🟡 **Research (7–8/9)** | 136 | **136** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 760 | **738** | -22 (-2.9%) | Dòng tín hiệu thị trường rộng |
+| ⚪ **Watch (4–6/9)** | 738 | **739** | +1 (+0.1%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -74,12 +74,12 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W53) | Tuần trước (W53) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **70** | 69 | `+1%` | 📈 Tăng nhẹ |
-| **Sensor** | **34** | 24 | `+42%` | 🚀 Tăng mạnh |
+| **Robotics** | **70** | 70 | `0%` | ➡️ Ổn định |
+| **Sensor** | **34** | 34 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
-| **ESP32** | **17** | 23 | `-26%` | ➡️ Ổn định |
+| **ESP32** | **18** | 17 | `+6%` | 📈 Tăng nhẹ |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
-| **Humanoid** | **13** | 14 | `-7%` | ➡️ Ổn định |
+| **Humanoid** | **13** | 13 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
 | **ROS2** | **9** | 9 | `0%` | ➡️ Ổn định |
 | **LoRaWAN** | **8** | 8 | `0%` | ➡️ Ổn định |
