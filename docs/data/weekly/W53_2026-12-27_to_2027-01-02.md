@@ -2,7 +2,7 @@
 
 **Khoảng thời gian:** 2026-12-27 đến 2027-01-02  
 **Chu kỳ lưu trữ:** 52 tuần (1 năm)  
-**Tạo lúc:** 2027-01-02 06:02 (giờ VN)  
+**Tạo lúc:** 2027-01-02 11:01 (giờ VN)  
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Chỉ số quan trắc | Tuần trước (W53) | Tuần này (W53) | Tăng trưởng / Thay đổi | Đánh giá xu thế |
 | --- | :---: | :---: | :---: | --- |
-| **Tổng tín hiệu đầu vào** | 903 | **930** | +27 (+3.0%) | Nguồn dữ liệu mở rộng đều đặn |
-| **Tổng số cơ hội lọc được** | 874 | **875** | +1 (+0.1%) | Chất lượng cơ hội ổn định |
+| **Tổng tín hiệu đầu vào** | 903 | **931** | +28 (+3.1%) | Nguồn dữ liệu mở rộng đều đặn |
+| **Tổng số cơ hội lọc được** | 874 | **843** | -31 (-3.5%) | Chất lượng cơ hội ổn định |
 | 🔴 **Build-ready (9/9)** | 0 | **0** | 0 (0.0%) | Đúng ngách IoT & cảm biến nước |
-| 🟡 **Research (7–8/9)** | 136 | **136** | 0 (0.0%) | Khối lượng nghiên cứu dồi dào |
-| ⚪ **Watch (4–6/9)** | 738 | **739** | +1 (+0.1%) | Dòng tín hiệu thị trường rộng |
+| 🟡 **Research (7–8/9)** | 136 | **132** | -4 (-2.9%) | Khối lượng nghiên cứu dồi dào |
+| ⚪ **Watch (4–6/9)** | 738 | **711** | -27 (-3.7%) | Dòng tín hiệu thị trường rộng |
 
 ---
 
@@ -74,10 +74,10 @@
 
 | Công nghệ / Phần cứng | Tần suất tuần này (W53) | Tuần trước (W53) | Tăng trưởng (%) | Đánh giá xu thế |
 |---|:---:|:---:|:---:|---|
-| **Robotics** | **70** | 70 | `0%` | ➡️ Ổn định |
+| **Robotics** | **69** | 70 | `-1%` | ➡️ Ổn định |
 | **Sensor** | **34** | 34 | `0%` | ➡️ Ổn định |
 | **Edge AI** | **19** | 19 | `0%` | ➡️ Ổn định |
-| **ESP32** | **18** | 17 | `+6%` | 📈 Tăng nhẹ |
+| **ESP32** | **17** | 17 | `0%` | ➡️ Ổn định |
 | **TinyML** | **15** | 15 | `0%` | ➡️ Ổn định |
 | **Humanoid** | **13** | 13 | `0%` | ➡️ Ổn định |
 | **RISC-V** | **11** | 11 | `0%` | ➡️ Ổn định |
